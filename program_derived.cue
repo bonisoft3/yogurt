@@ -10,24 +10,6 @@ code: surface: screens: {
 			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [], embeds: [], limit: 1, orders: []},
 			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
 			{table: "membership", kind: "live", nested: true, lists: [4], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [6], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [8], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [10], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [12], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [14], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [16], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [18], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [20], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
-			{table: "community", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"category","op":"eq"}], embeds: [], orders: ["created_at","id"]},
-			{table: "membership", kind: "live", nested: true, lists: [22], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
 		]
 		writes: [
 			{table: "community_search", op: "upsert"},
@@ -44,11 +26,10 @@ code: surface: screens: {
 			{table: "me", kind: "live", nested: true, lists: [0], route: "whole", clauses: [], embeds: [], orders: []},
 			{table: "membership", kind: "live", nested: true, lists: [0,3], route: "view", clauses: [{"col":"user_id","op":"eq"},{"col":"community_id","op":"eq"}], embeds: [], orders: []},
 			{table: "me", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
-			{table: "membership", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"community_id","op":"eq"}], embeds: [], orders: []},
 			{table: "membership", kind: "live", nested: true, lists: [0], route: "server", clauses: [{"col":"community_id","op":"eq"}], embeds: ["app_user"], limit: 12, orders: ["created_at","id"]},
-			{table: "me", kind: "live", nested: true, lists: [0,7], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
+			{table: "me", kind: "live", nested: true, lists: [0,6], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
 			{table: "topic", kind: "live", nested: true, lists: [0], route: "server", clauses: [{"col":"community_id","op":"eq"}], embeds: ["app_user"], orders: ["created_at","id"]},
-			{table: "post", kind: "live", nested: true, lists: [0,9], route: "view", clauses: [{"col":"topic_id","op":"eq"}], embeds: [], orders: []},
+			{table: "post", kind: "live", nested: true, lists: [0,8], route: "view", clauses: [{"col":"topic_id","op":"eq"}], embeds: [], orders: []},
 		]
 		writes: [
 			{table: "membership", op: "delete"},
@@ -180,7 +161,6 @@ code: surface: screens: {
 			{table: "testimonial", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"subject_id","op":"eq"}], embeds: [], orders: []},
 			{table: "testimonial", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"subject_id","op":"eq"}], embeds: [], limit: 3, orders: ["created_at","id"]},
 			{table: "app_user", kind: "live", nested: true, lists: [0,20], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
-			{table: "friendship", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"user_id","op":"eq"}], embeds: [], orders: []},
 			{table: "friendship", kind: "live", nested: true, lists: [0], route: "server", clauses: [{"col":"user_id","op":"eq"}], embeds: ["app_user"], limit: 12, orders: ["created_at","id"]},
 		]
 		writes: [
@@ -203,7 +183,6 @@ code: surface: screens: {
 			{table: "app_user", kind: "live", nested: false, lists: [], route: "view", clauses: [{"col":"handle","op":"eq"}], embeds: [], orders: []},
 			{table: "scrap", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"owner_id","op":"eq"}], embeds: [], orders: []},
 			{table: "scrap", kind: "live", nested: true, lists: [0], route: "server", clauses: [{"col":"owner_id","op":"eq"}], embeds: ["app_user"], orders: ["created_at","id"]},
-			{table: "me", kind: "live", nested: true, lists: [0,2], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
 			{table: "me", kind: "live", nested: true, lists: [0,2], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
 		]
 		writes: [
@@ -241,7 +220,6 @@ code: surface: screens: {
 			{table: "testimonial_draft", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"subject_id","op":"eq"}], embeds: [], orders: ["created_at","id"]},
 			{table: "testimonial", kind: "live", nested: true, lists: [0], route: "view", clauses: [{"col":"subject_id","op":"eq"}], embeds: [], orders: ["created_at","id"]},
 			{table: "app_user", kind: "live", nested: true, lists: [0,9], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
-			{table: "me", kind: "live", nested: true, lists: [0,9], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
 			{table: "me", kind: "live", nested: true, lists: [0,9], route: "view", clauses: [{"col":"id","op":"eq"}], embeds: [], orders: []},
 		]
 		writes: [
