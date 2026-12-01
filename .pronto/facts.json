@@ -222,8 +222,8 @@
     {"path":"ir.html","sha256":"6a254caa9827985d51f539c21f8bca550b9a24660d2ce6c1029d76e0abc89797","derived":false},
     {"path":"acceptance.md","sha256":"73e6d60a1aa7c83b9c6484436bec4aa9a54b29b9a5e29c77aa7dc255e10e90d1","derived":false},
     {"path":".pronto/cel.json","sha256":"76665646209b49bb85b2af009f2c442da85b2d276002e9946fd2f0ca46e58c84","derived":true},
-    {"path":"program_cel.cue","sha256":"92f5d2172a10dea3cad6fa3329a43904dec7a4dbc0bac30c0ad38b73e5a056c9","derived":true},
-    {"path":"program_derived.cue","sha256":"a1b8e9f5e2a3740c99b0785a34381ee2e30e5d96bdb2b366d5e1c17630f8afff","derived":true},
+    {"path":"program_cel.cue","sha256":"c5e38878d84fa878cf9cc2d1af0609b292ed642550903db174029720434a4ea8","derived":true},
+    {"path":"program_derived.cue","sha256":"770c7f87f69b57440d81aefaaaebc4a62fea679fffd041137f7fe6470e637030","derived":true},
     {"path":"shell/screens/communities.css","sha256":"2c8b944ece7f76067c69b6961467a1f21c9154f2c527fe41db3f2d69abf00d95","derived":false},
     {"path":"shell/screens/community.css","sha256":"45f7ef6501efee0b2e0b78bfd31426150aff854232170e849191ebef6ff19ed9","derived":false},
     {"path":"shell/screens/credits.css","sha256":"100d690c254da2411adc6069bca0d6c60152eba9dec9ab647dfda2f99824e618","derived":false},
@@ -240,7 +240,7 @@
     {"path":"shell/screens/topic.css","sha256":"bc4bd2befabc215c157ceb8cfe3f16ccebf165578618acadefad8adc3a053aab","derived":false},
     {"path":"shell/shared/chrome.css","sha256":"79d5e8a023c8f3634a54e2bd31af5bc1c1ed31402a08a63b00abf756faadac83","derived":false},
     {"path":"shell/shared/yogurt.css","sha256":"4469cc10733b3dda3896c0955476ffd87ec6092660eeddb96c96809fa21cb218","derived":false},
-    {"path":"shell/design.css","sha256":"aeb5f41888575869cb2d36b084b2e7aa8d11a4e021b49790d68be5ae81304e2d","derived":true}
+    {"path":"shell/design.css","sha256":"c2b11fa5e7dbb1b41b0fa812a8a98d517f0a2a1f8a77ba88270771e511e14375","derived":true}
   ],
   "cel_ir": [
     {"cel":"this >= 0 && this <= 3"},
@@ -1454,6 +1454,7 @@
     {"name":"Intl","reason":"only an adapter or a module granted Intl via manifest endowments is endowed with Intl","except_role":"adapter"},
     {"name":"Crypto","reason":"safe platform primitives require opt-in via manifest endowments","except_role":""},
     {"name":"Cheerio","reason":"safe platform primitives require opt-in via manifest endowments","except_role":""},
+    {"name":"Xml","reason":"safe platform primitives require opt-in via manifest endowments","except_role":""},
     {"name":"Pdf","reason":"safe platform primitives require opt-in via manifest endowments","except_role":""},
     {"name":"Xlsx","reason":"safe platform primitives require opt-in via manifest endowments","except_role":""},
     {"name":"TextEncoder","reason":"safe platform primitives require opt-in via manifest endowments","except_role":""},
