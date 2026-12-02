@@ -43,6 +43,7 @@
     "services/database/migrations/053_karma_smiley.sql",
     "services/database/migrations/054_feed.sql",
     "services/database/migrations/055_feed_inbox.sql",
+    "services/database/migrations/805_type_aggregates.sql",
     "shell/boot.js",
     "shell/design.css",
     "shell/index.html",
