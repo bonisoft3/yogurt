@@ -4,7 +4,7 @@ services:
     build:
       additional_contexts:
         yogurt-database: service:yogurt-database
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.electric
       target: electric
       tags:
@@ -45,7 +45,7 @@ services:
     build:
       additional_contexts:
         yogurt-database_bayt: service:yogurt-database_bayt
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.electric
       target: electric_bayt
       args:

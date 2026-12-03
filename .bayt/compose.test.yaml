@@ -4,7 +4,7 @@ services:
     build:
       additional_contexts:
         yogurt-build: service:yogurt-build
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.test
       target: test
       tags:
@@ -22,7 +22,7 @@ services:
         yogurt-build_bayt: service:yogurt-build_bayt
         yogurt-generate_bayt: service:yogurt-generate_bayt
         yogurt-setup_bayt: service:yogurt-setup_bayt
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.test
       target: test_bayt
       args:
@@ -37,7 +37,7 @@ services:
         yogurt-build_srcs: service:yogurt-build_srcs
         yogurt-generate_srcs: service:yogurt-generate_srcs
         yogurt-setup_srcs: service:yogurt-setup_srcs
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.test
       target: test_srcs
       args:

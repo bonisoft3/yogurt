@@ -1,0 +1,31 @@
+{
+  "deployments": {
+    "dev": {
+      "identity": {
+        "providers": []
+      },
+      "tier": "dev",
+      "target": "compose"
+    },
+    "docker": {
+      "identity": {
+        "providers": [
+          "google",
+          "email"
+        ]
+      },
+      "tier": "production",
+      "target": "docker"
+    },
+    "cloudflare": {
+      "identity": {
+        "providers": [
+          "google",
+          "email"
+        ]
+      },
+      "tier": "production",
+      "target": "cloudflare"
+    }
+  }
+}

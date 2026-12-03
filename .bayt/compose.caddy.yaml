@@ -5,8 +5,8 @@ services:
       additional_contexts:
         yogurt-crud: service:yogurt-crud
         yogurt-served: service:yogurt-served
-        root: ..
-      context: ..
+        root: ".."
+      context: ".."
       dockerfile: .bayt/Dockerfile.caddy
       target: caddy
       tags:
@@ -406,7 +406,7 @@ services:
       additional_contexts:
         yogurt-crud_bayt: service:yogurt-crud_bayt
         yogurt-served_bayt: service:yogurt-served_bayt
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.caddy
       target: caddy_bayt
       args:
@@ -417,7 +417,7 @@ services:
     scale: 0
   yogurt-caddy_srcs:
     build:
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.caddy
       target: caddy_srcs
       args:

@@ -4,7 +4,7 @@ services:
     build:
       additional_contexts:
         yogurt-database: service:yogurt-database
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.crud
       target: crud
       tags:
@@ -49,7 +49,7 @@ services:
     build:
       additional_contexts:
         yogurt-database_bayt: service:yogurt-database_bayt
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.crud
       target: crud_bayt
       args:

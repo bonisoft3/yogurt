@@ -8,7 +8,7 @@ services:
         yogurt-crud: service:yogurt-crud
         yogurt-electric: service:yogurt-electric
         yogurt-auth: service:yogurt-auth
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.launch
       target: launch
       tags:
@@ -55,7 +55,7 @@ services:
         yogurt-crud_bayt: service:yogurt-crud_bayt
         yogurt-electric_bayt: service:yogurt-electric_bayt
         yogurt-auth_bayt: service:yogurt-auth_bayt
-      context: ..
+      context: ".."
       dockerfile: .bayt/Dockerfile.launch
       target: launch_bayt
       args:
