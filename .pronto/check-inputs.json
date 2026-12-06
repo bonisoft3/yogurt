@@ -462,7 +462,7 @@
       },
       "name": "Me",
       "ir": "Me",
-      "read": "eager",
+      "read": "lazy",
       "table": "me",
       "id": "0xc9deaa990cf202e7",
       "fields": [
@@ -511,7 +511,7 @@
       },
       "name": "FriendRequestSent",
       "ir": "FriendRequestSent",
-      "read": "eager",
+      "read": "lazy",
       "table": "friend_request_sent",
       "id": "0xaaa2f719850c2eec",
       "fields": [
@@ -600,7 +600,7 @@
       },
       "name": "FriendRequest",
       "ir": "FriendRequest",
-      "read": "eager",
+      "read": "lazy",
       "table": "friend_request",
       "id": "0xbd0cefd7711f6892",
       "fields": [
@@ -886,7 +886,7 @@
       },
       "name": "TestimonialDraft",
       "ir": "TestimonialDraft",
-      "read": "eager",
+      "read": "lazy",
       "table": "testimonial_draft",
       "id": "0xe64974d71dfe174c",
       "fields": [
@@ -991,7 +991,7 @@
       },
       "name": "TestimonialPending",
       "ir": "TestimonialPending",
-      "read": "eager",
+      "read": "lazy",
       "table": "testimonial_pending",
       "id": "0x9682bb96df74eb95",
       "fields": [
@@ -1326,7 +1326,7 @@
       },
       "name": "Karma",
       "ir": "Karma",
-      "read": "eager",
+      "read": "lazy",
       "table": "karma",
       "id": "0xc854cd2195559e5b",
       "fields": [
@@ -1725,7 +1725,7 @@
       },
       "name": "FeedItem",
       "ir": "FeedItem",
-      "read": "eager",
+      "read": "lazy",
       "table": "feed_item",
       "id": "0xdfb645e37c351c71",
       "fields": [

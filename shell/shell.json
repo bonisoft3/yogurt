@@ -96,11 +96,18 @@
     "search": "tab"
   },
   "read": {
+    "me": "lazy",
+    "friend_request_sent": "lazy",
+    "friend_request": "lazy",
     "friendship": "lazy",
     "scrap": "lazy",
+    "testimonial_draft": "lazy",
+    "testimonial_pending": "lazy",
     "testimonial": "lazy",
     "fan": "lazy",
+    "karma": "lazy",
     "karma_smiley": "lazy",
+    "feed_item": "lazy",
     "community": "lazy",
     "membership": "lazy",
     "topic": "lazy",
@@ -728,6 +735,7 @@
           "defaulted": true,
           "name": "from_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -858,6 +866,7 @@
           "defaulted": true,
           "name": "author_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -898,6 +907,7 @@
           "defaulted": true,
           "name": "author_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -1033,6 +1043,7 @@
           "defaulted": true,
           "name": "fan_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -1073,6 +1084,7 @@
           "defaulted": true,
           "name": "rater_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -1331,6 +1343,7 @@
           "defaulted": true,
           "name": "owner_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -1371,6 +1384,7 @@
           "defaulted": true,
           "name": "user_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -1455,6 +1469,7 @@
           "defaulted": true,
           "name": "author_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },
@@ -1504,6 +1519,7 @@
           "defaulted": true,
           "name": "author_id",
           "ref": "app_user",
+          "subject": true,
           "type": "uuid",
           "required": true
         },

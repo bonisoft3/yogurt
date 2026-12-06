@@ -16,6 +16,13 @@ code: surface: screens: {
 			{table: "community", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "community_search", name: "id", type: "hidden", required: false},
+			{table: "community_search", name: "q", type: "search", required: false, maxlength: 80},
+			{table: "community", name: "name", type: "text", required: true, maxlength: 80},
+			{table: "community", name: "category", type: "select", required: true},
+			{table: "community", name: "description", type: "textarea", required: false, maxlength: 1000},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	community: {
@@ -39,12 +46,22 @@ code: surface: screens: {
 			{table: "topic", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "membership", name: "community_id", type: "hidden", required: false},
+			{table: "community", name: "description", type: "textarea", required: false, maxlength: 1000},
+			{table: "community", name: "photo_url", type: "text", required: false, maxlength: 2048},
+			{table: "fan", name: "idol_id", type: "hidden", required: false},
+			{table: "topic", name: "community_id", type: "hidden", required: false},
+			{table: "topic", name: "title", type: "text", required: true, maxlength: 120},
+			{table: "topic", name: "body", type: "textarea", required: true, maxlength: 4000},
+		]
 		files: {handlers: [], adapters: ["shell/handlers/editing-text.js"]}
 	}
 	credits: {
 		reads: []
 		writes: []
 		charts: []
+		controls: []
 		files: {handlers: [], adapters: []}
 	}
 	edit: {
@@ -56,6 +73,19 @@ code: surface: screens: {
 			{table: "app_user", op: "update"},
 		]
 		charts: []
+		controls: [
+			{table: "app_user", name: "display_name", type: "text", required: false, maxlength: 60},
+			{table: "app_user", name: "photo_url", type: "text", required: false, maxlength: 2048},
+			{table: "app_user", name: "about", type: "textarea", required: false, maxlength: 1000},
+			{table: "app_user", name: "relationship", type: "select", required: false},
+			{table: "app_user", name: "city", type: "text", required: false, maxlength: 80},
+			{table: "app_user", name: "country", type: "text", required: false, maxlength: 60},
+			{table: "app_user", name: "birthday", type: "date", required: false},
+			{table: "app_user", name: "passions", type: "text", required: false, maxlength: 300},
+			{table: "app_user", name: "music", type: "text", required: false, maxlength: 300},
+			{table: "app_user", name: "movies", type: "text", required: false, maxlength: 300},
+			{table: "app_user", name: "books", type: "text", required: false, maxlength: 300},
+		]
 		files: {handlers: [], adapters: ["shell/handlers/editing-text.js"]}
 	}
 	fans: {
@@ -69,6 +99,9 @@ code: surface: screens: {
 			{table: "fan", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "fan", name: "idol_id", type: "hidden", required: false},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	friends: {
@@ -82,6 +115,9 @@ code: surface: screens: {
 			{table: "fan", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "fan", name: "idol_id", type: "hidden", required: false},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	home: {
@@ -113,6 +149,10 @@ code: surface: screens: {
 			{table: "fan", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "friend_request", name: "accepted", type: "checkbox", required: false},
+			{table: "fan", name: "idol_id", type: "hidden", required: false},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	members: {
@@ -126,6 +166,9 @@ code: surface: screens: {
 			{table: "fan", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "fan", name: "idol_id", type: "hidden", required: false},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	news: {
@@ -135,6 +178,7 @@ code: surface: screens: {
 		]
 		writes: []
 		charts: []
+		controls: []
 		files: {handlers: [], adapters: []}
 	}
 	profile: {
@@ -176,6 +220,15 @@ code: surface: screens: {
 			{table: "fan", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "karma", name: "trust", type: "radio", required: true},
+			{table: "karma", name: "cool", type: "radio", required: true},
+			{table: "karma", name: "sexy", type: "radio", required: true},
+			{table: "karma", name: "rated_id", type: "hidden", required: false},
+			{table: "friend_request", name: "accepted", type: "checkbox", required: false},
+			{table: "friend_request_sent", name: "to_id", type: "hidden", required: false},
+			{table: "fan", name: "idol_id", type: "hidden", required: false},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	scrapbook: {
@@ -190,6 +243,10 @@ code: surface: screens: {
 			{table: "scrap", op: "delete"},
 		]
 		charts: []
+		controls: [
+			{table: "scrap", name: "owner_id", type: "hidden", required: false},
+			{table: "scrap", name: "body", type: "textarea", required: true, maxlength: 1000},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	search: {
@@ -205,6 +262,11 @@ code: surface: screens: {
 			{table: "fan", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "search", name: "id", type: "hidden", required: false},
+			{table: "search", name: "q", type: "search", required: false, maxlength: 80},
+			{table: "fan", name: "idol_id", type: "hidden", required: false},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	testimonials: {
@@ -230,6 +292,11 @@ code: surface: screens: {
 			{table: "testimonial", op: "delete"},
 		]
 		charts: []
+		controls: [
+			{table: "testimonial_pending", name: "approved", type: "checkbox", required: false},
+			{table: "testimonial_draft", name: "subject_id", type: "hidden", required: false},
+			{table: "testimonial_draft", name: "body", type: "textarea", required: true, maxlength: 1500},
+		]
 		files: {handlers: [], adapters: []}
 	}
 	topic: {
@@ -248,6 +315,10 @@ code: surface: screens: {
 			{table: "post", op: "create"},
 		]
 		charts: []
+		controls: [
+			{table: "post", name: "topic_id", type: "hidden", required: false},
+			{table: "post", name: "body", type: "textarea", required: true, maxlength: 4000},
+		]
 		files: {handlers: [], adapters: []}
 	}
 }
