@@ -1,0 +1,50 @@
+{
+  "durability": "live",
+  "fields": [
+    {
+      "defaulted": true,
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "subject_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "author_id",
+      "ref": "app_user",
+      "subject": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "bounds": {
+        "sizeMin": 1,
+        "sizeMax": 1500
+      },
+      "name": "body",
+      "type": "string",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "created_at",
+      "type": "timestamp",
+      "required": true
+    }
+  ],
+  "uniques": [
+    {
+      "name": "uq_testimonial_draft_pair",
+      "cols": [
+        "author_id",
+        "subject_id"
+      ]
+    }
+  ]
+}

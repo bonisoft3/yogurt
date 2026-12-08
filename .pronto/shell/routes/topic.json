@@ -1,0 +1,34 @@
+{
+  "keep": 2,
+  "path": "/comunidade/:community/topico/:id",
+  "paths": {
+    "pt-BR": "/comunidade/:community/topico/:id",
+    "en": "/community/:community/topico/:id"
+  },
+  "screen": "topic",
+  "nav": {
+    "label": "tópico"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/topic.html",
+    "css": "shell/screens/topic.css"
+  },
+  "slug": "slug_community",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "member",
+    "opener",
+    "deleting",
+    "validation-error",
+    "empty",
+    "populated-dark"
+  ]
+}

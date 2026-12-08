@@ -1,0 +1,196 @@
+{"diagram":1,"source":"login","target":"auth","stroke":"normal","label":"passkey or guest"}
+{"diagram":1,"source":"auth","target":"AppUser","stroke":"normal","label":"mints (id, handle)"}
+{"diagram":1,"source":"AppUser","target":"Me","stroke":"normal","label":"013 trigger, same transaction"}
+{"diagram":1,"source":"auth","target":"home","stroke":"normal","label":"user JWT, role app_user"}
+{"diagram":1,"source":"home","target":"Me","stroke":"dotted","label":"my card: me, then my app_user row"}
+{"diagram":1,"source":"home","target":"AppUser","stroke":"dotted","label":"people to meet"}
+{"diagram":1,"source":"home","target":"Friendship","stroke":"dotted","label":"my counts, my pending requests"}
+{"diagram":1,"source":"home","target":"Fan","stroke":"dotted","label":"my counts"}
+{"diagram":1,"source":"home","target":"Membership","stroke":"dotted","label":"my counts"}
+{"diagram":1,"source":"profile","target":"AppUser","stroke":"dotted","label":"one person by handle"}
+{"diagram":1,"source":"profile","target":"Friendship","stroke":"dotted","label":"their friends, one filter"}
+{"diagram":1,"source":"FriendRequestSent","target":"FriendRequest","stroke":"normal","label":"015 mirror"}
+{"diagram":1,"source":"FriendRequest","target":"Friendship","stroke":"normal","label":"015 trigger on accept"}
+{"diagram":1,"source":"scrapbook","target":"Scrap","stroke":"dotted","label":"a person's scraps, newest first"}
+{"diagram":1,"source":"scrapbook","target":"Scrap","stroke":"normal","label":"leave, delete"}
+{"diagram":1,"source":"Scrap","target":"profile","stroke":"dotted","label":"teaser of three"}
+{"diagram":1,"source":"TestimonialDraft","target":"TestimonialPending","stroke":"normal","label":"015 mirror"}
+{"diagram":1,"source":"TestimonialPending","target":"Testimonial","stroke":"normal","label":"015 trigger on approve"}
+{"diagram":1,"source":"Testimonial","target":"profile","stroke":"dotted","label":"the teaser of three, the depoimentos page"}
+{"diagram":1,"source":"Karma","target":"KarmaSmiley","stroke":"normal","label":"023 trigger"}
+{"diagram":1,"source":"KarmaSmiley","target":"profile","stroke":"dotted","label":"the smileys"}
+{"diagram":1,"source":"communities","target":"Community","stroke":"dotted","label":"every community, by category; search; create"}
+{"diagram":1,"source":"CommunitySearch","target":"communities","stroke":"dotted","label":"the search row, nested results"}
+{"diagram":1,"source":"Search","target":"search","stroke":"dotted","label":"the strip's search row, people and communities nested"}
+{"diagram":1,"source":"community","target":"Community","stroke":"dotted","label":"one community by id; members; join, leave"}
+{"diagram":1,"source":"community","target":"Topic","stroke":"dotted","label":"the forum: topics newest first, replies counted"}
+{"diagram":1,"source":"topic","target":"Post","stroke":"dotted","label":"one topic by id; replies oldest first; reply, delete mine"}
+{"diagram":1,"source":"testimonials","target":"Testimonial","stroke":"dotted","label":"approved about a person; a friend writes; the subject approves or discards"}
+{"diagram":1,"source":"edit","target":"AppUser","stroke":"dotted","label":"my own row, every column I may write"}
+{"diagram":1,"source":"members","target":"Membership","stroke":"dotted","label":"every member of one community"}
+{"diagram":1,"source":"community","target":"Membership","stroke":"normal","label":"join, leave, new topic"}
+{"diagram":1,"source":"Community","target":"Membership","stroke":"normal","label":""}
+{"diagram":1,"source":"Community","target":"Topic","stroke":"normal","label":""}
+{"diagram":1,"source":"Topic","target":"Post","stroke":"normal","label":""}
+{"diagram":1,"source":"Membership","target":"Topic","stroke":"normal","label":"017 guard"}
+{"diagram":1,"source":"Membership","target":"Post","stroke":"normal","label":"017 guard"}
+{"diagram":2,"source":"a1","target":"a2","stroke":"normal","label":""}
+{"diagram":2,"source":"a2","target":"auth","stroke":"normal","label":"passkey tap"}
+{"diagram":2,"source":"a2","target":"auth","stroke":"normal","label":"guest click"}
+{"diagram":2,"source":"auth","target":"AppUser","stroke":"normal","label":"insert (id, handle)"}
+{"diagram":2,"source":"AppUser","target":"Me","stroke":"normal","label":"013 trigger, same transaction"}
+{"diagram":2,"source":"auth","target":"home","stroke":"normal","label":"JWT role app_user"}
+{"diagram":2,"source":"Me","target":"home","stroke":"dotted","label":"my card, on first paint"}
+{"diagram":3,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":3,"source":"b","target":"FriendRequestSent","stroke":"normal","label":""}
+{"diagram":3,"source":"FriendRequestSent","target":"FriendRequest","stroke":"normal","label":"015 mirror, same transaction"}
+{"diagram":3,"source":"FriendRequestSent","target":"profile","stroke":"dotted","label":"my sent probe fills"}
+{"diagram":3,"source":"FriendRequest","target":"theirs","stroke":"dotted","label":"their inbox, on their visit"}
+{"diagram":4,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":4,"source":"b","target":"FriendRequestSent","stroke":"normal","label":""}
+{"diagram":4,"source":"FriendRequestSent","target":"FriendRequest","stroke":"normal","label":"015 mirror"}
+{"diagram":4,"source":"FriendRequestSent","target":"profile","stroke":"dotted","label":"probe empties"}
+{"diagram":5,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":5,"source":"b","target":"FriendRequest","stroke":"normal","label":""}
+{"diagram":5,"source":"FriendRequest","target":"Friendship","stroke":"normal","label":"015: two edges, both halves removed"}
+{"diagram":5,"source":"Friendship","target":"profile","stroke":"dotted","label":"friend probe fills, counts move"}
+{"diagram":6,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":6,"source":"b","target":"FriendRequest","stroke":"normal","label":""}
+{"diagram":6,"source":"FriendRequest","target":"FriendRequestSent","stroke":"normal","label":"015 mirror"}
+{"diagram":6,"source":"FriendRequest","target":"profile","stroke":"dotted","label":"inbox empties"}
+{"diagram":7,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":7,"source":"b","target":"Friendship","stroke":"normal","label":""}
+{"diagram":7,"source":"Friendship","target":"Friendship","stroke":"normal","label":"015 unmirror"}
+{"diagram":7,"source":"Friendship","target":"profile","stroke":"dotted","label":"probe empties, both counts move"}
+{"diagram":8,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":8,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":8,"source":"Fan","target":"profile","stroke":"dotted","label":"my fan probe fills; the idol's count moves for everyone"}
+{"diagram":9,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":9,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":9,"source":"Fan","target":"profile","stroke":"dotted","label":"probe empties, count moves"}
+{"diagram":10,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":10,"source":"b","target":"Scrap","stroke":"normal","label":""}
+{"diagram":10,"source":"Scrap","target":"scrapbook","stroke":"dotted","label":"the list gains its newest row at the top; the count moves on the profile too"}
+{"diagram":10,"source":"b","target":"r","stroke":"normal","label":"blank, over-long or forged writer"}
+{"diagram":11,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":11,"source":"b","target":"Scrap","stroke":"normal","label":""}
+{"diagram":11,"source":"Scrap","target":"scrapbook","stroke":"dotted","label":"the row leaves; the count moves"}
+{"diagram":11,"source":"b","target":"r","stroke":"normal","label":"refused (the row is already gone, or the policy says no)"}
+{"diagram":12,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":12,"source":"b","target":"FriendRequest","stroke":"normal","label":""}
+{"diagram":12,"source":"FriendRequest","target":"Friendship","stroke":"normal","label":"015 trigger: two friendship rows, both halves removed"}
+{"diagram":12,"source":"Friendship","target":"home","stroke":"dotted","label":"live: the row leaves início's list, both friends counts move, the asker's open page moves to friends"}
+{"diagram":13,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":13,"source":"b","target":"FriendRequest","stroke":"normal","label":""}
+{"diagram":13,"source":"FriendRequest","target":"FriendRequestSent","stroke":"normal","label":"015 mirror"}
+{"diagram":13,"source":"FriendRequestSent","target":"home","stroke":"dotted","label":"live: the asker's open page returns to adicionar como amigo"}
+{"diagram":14,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":14,"source":"b","target":"CommunitySearch","stroke":"normal","label":""}
+{"diagram":14,"source":"CommunitySearch","target":"communities","stroke":"dotted","label":"the results region nested in the row re-reads name ilike *q*"}
+{"diagram":15,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":15,"source":"b","target":"Community","stroke":"normal","label":""}
+{"diagram":15,"source":"Community","target":"communities","stroke":"dotted","label":"the category section re-reads and gains the row; the form clears"}
+{"diagram":15,"source":"b","target":"r","stroke":"normal","label":"blank name, a word outside the ten, forged owner"}
+{"diagram":16,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":16,"source":"b","target":"Membership","stroke":"normal","label":""}
+{"diagram":16,"source":"Membership","target":"community","stroke":"dotted","label":"my probe fills: the arm flips to membro; the count moves; the forum shows the form"}
+{"diagram":16,"source":"b","target":"r","stroke":"normal","label":"already a member, forged user"}
+{"diagram":17,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":17,"source":"b","target":"Membership","stroke":"normal","label":""}
+{"diagram":17,"source":"Membership","target":"community","stroke":"dotted","label":"the probe empties: the arm flips to entrar; the count moves; the forum hides the form"}
+{"diagram":18,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":18,"source":"b","target":"Topic","stroke":"normal","label":""}
+{"diagram":18,"source":"Membership","target":"Topic","stroke":"normal","label":"017 guard: the author is a member, or 23514"}
+{"diagram":18,"source":"Topic","target":"community","stroke":"dotted","label":"the forum re-reads: the topic first, 0 respostas; the form clears"}
+{"diagram":18,"source":"b","target":"r","stroke":"normal","label":"blank, over-long, or not a member"}
+{"diagram":19,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":19,"source":"b","target":"Post","stroke":"normal","label":""}
+{"diagram":19,"source":"Membership","target":"Post","stroke":"normal","label":"017 guard: the author is a member of the topic's community, or 23514"}
+{"diagram":19,"source":"Post","target":"topic","stroke":"dotted","label":"the replies re-read: the reply last; the count moves; the box clears"}
+{"diagram":19,"source":"b","target":"r","stroke":"normal","label":"blank, spaces, over-long, or not a member"}
+{"diagram":20,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":20,"source":"b","target":"Post","stroke":"normal","label":""}
+{"diagram":20,"source":"Post","target":"topic","stroke":"dotted","label":"the row leaves; the count moves"}
+{"diagram":20,"source":"b","target":"r","stroke":"normal","label":"refused"}
+{"diagram":21,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":21,"source":"b","target":"Topic","stroke":"normal","label":""}
+{"diagram":21,"source":"Post","target":"b","stroke":"normal","label":"022 guard: no reply exists, or 23514"}
+{"diagram":21,"source":"Topic","target":"topic","stroke":"dotted","label":"the row leaves; the one-row list empties and its copy says so, the back link above it"}
+{"diagram":21,"source":"b","target":"r","stroke":"normal","label":"refused"}
+{"diagram":22,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":22,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":22,"source":"Fan","target":"home","stroke":"dotted","label":"the person's fan count moves; the profile's toggle now offers to stop"}
+{"diagram":22,"source":"b","target":"r","stroke":"normal","label":"refused: uq_fan_pair, or myself"}
+{"diagram":23,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":23,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":23,"source":"Fan","target":"search","stroke":"dotted","label":"the person's fan count moves; the profile's toggle now offers to stop"}
+{"diagram":23,"source":"b","target":"r","stroke":"normal","label":"refused: uq_fan_pair, or myself"}
+{"diagram":24,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":24,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":24,"source":"Fan","target":"friends","stroke":"dotted","label":"the person's fan count moves; the profile's toggle now offers to stop"}
+{"diagram":24,"source":"b","target":"r","stroke":"normal","label":"refused: uq_fan_pair, or myself"}
+{"diagram":25,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":25,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":25,"source":"Fan","target":"fans","stroke":"dotted","label":"the person's fan count moves; the profile's toggle now offers to stop"}
+{"diagram":25,"source":"b","target":"r","stroke":"normal","label":"refused: uq_fan_pair, or myself"}
+{"diagram":26,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":26,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":26,"source":"Fan","target":"community","stroke":"dotted","label":"the person's fan count moves; você é fã shows under the tile for a breath; the profile's toggle now offers to stop"}
+{"diagram":26,"source":"b","target":"r","stroke":"normal","label":"refused: uq_fan_pair, or myself"}
+{"diagram":27,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":27,"source":"b","target":"Fan","stroke":"normal","label":""}
+{"diagram":27,"source":"Fan","target":"members","stroke":"dotted","label":"the person's fan count moves; você é fã shows under the tile for a breath; the profile's toggle now offers to stop"}
+{"diagram":27,"source":"b","target":"r","stroke":"normal","label":"refused: uq_fan_pair, or myself"}
+{"diagram":28,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":28,"source":"b","target":"Karma","stroke":"normal","label":""}
+{"diagram":28,"source":"Karma","target":"S","stroke":"normal","label":"023 trigger, as a definer"}
+{"diagram":28,"source":"S","target":"profile","stroke":"dotted","label":"the smileys move for everyone; my row draws the update form"}
+{"diagram":28,"source":"Friendship","target":"b","stroke":"normal","label":"023 guard: the rater is the rated's friend, or 23514"}
+{"diagram":28,"source":"b","target":"r","stroke":"normal","label":"refused: not a friend, uq_karma_pair, myself, a level off the scale, or a level unchosen"}
+{"diagram":29,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":29,"source":"b","target":"Karma","stroke":"normal","label":""}
+{"diagram":29,"source":"Karma","target":"S","stroke":"normal","label":"023 trigger"}
+{"diagram":29,"source":"S","target":"profile","stroke":"dotted","label":"the smileys move; salvo for a breath"}
+{"diagram":29,"source":"b","target":"r","stroke":"normal","label":"refused"}
+{"diagram":30,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":30,"source":"b","target":"Karma","stroke":"normal","label":""}
+{"diagram":30,"source":"Karma","target":"S","stroke":"normal","label":"023 trigger: recount, or drop the row when none remain"}
+{"diagram":30,"source":"S","target":"profile","stroke":"dotted","label":"the smileys move or leave; the create form returns"}
+{"diagram":31,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":31,"source":"b","target":"D","stroke":"normal","label":""}
+{"diagram":31,"source":"Friendship","target":"b","stroke":"normal","label":"021 guard: writer is the subject's friend, has none about them, or 23514"}
+{"diagram":31,"source":"D","target":"P","stroke":"normal","label":"015 mirror"}
+{"diagram":31,"source":"D","target":"page","stroke":"dotted","label":"live: my waiting row with retirar…; the box leaves"}
+{"diagram":31,"source":"P","target":"own","stroke":"dotted","label":"live: arrives on the subject's open page; início's line counts it"}
+{"diagram":31,"source":"b","target":"r","stroke":"normal","label":"blank, over-long, not a friend, a second one, oneself"}
+{"diagram":32,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":32,"source":"b","target":"D","stroke":"normal","label":""}
+{"diagram":32,"source":"D","target":"P","stroke":"normal","label":"015 withdraw"}
+{"diagram":32,"source":"D","target":"page","stroke":"dotted","label":"the waiting row leaves; the box returns"}
+{"diagram":32,"source":"P","target":"own","stroke":"dotted","label":"leaves the subject's open page"}
+{"diagram":33,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":33,"source":"b","target":"P","stroke":"normal","label":""}
+{"diagram":33,"source":"P","target":"T","stroke":"normal","label":"015 publish: insert the public row, delete both halves"}
+{"diagram":33,"source":"T","target":"page","stroke":"dotted","label":"live: first in the list on both open pages; the counts move"}
+{"diagram":33,"source":"b","target":"r","stroke":"normal","label":"refused"}
+{"diagram":34,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":34,"source":"b","target":"P","stroke":"normal","label":""}
+{"diagram":34,"source":"P","target":"D","stroke":"normal","label":"015 discard"}
+{"diagram":34,"source":"P","target":"own","stroke":"dotted","label":"the row leaves; nothing published"}
+{"diagram":34,"source":"D","target":"page","stroke":"dotted","label":"the writer's waiting row leaves; their box returns"}
+{"diagram":35,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":35,"source":"b","target":"T","stroke":"normal","label":""}
+{"diagram":35,"source":"T","target":"page","stroke":"dotted","label":"the row leaves everywhere; the counts move"}
+{"diagram":35,"source":"b","target":"r","stroke":"normal","label":"refused"}
+{"diagram":36,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":36,"source":"b","target":"U","stroke":"normal","label":""}
+{"diagram":36,"source":"U","target":"page","stroke":"dotted","label":"the row re-reads with what I wrote; profile and strip on their next read"}
+{"diagram":36,"source":"b","target":"r","stroke":"normal","label":"not https, too long, another row"}
+{"diagram":37,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":37,"source":"b","target":"C","stroke":"normal","label":""}
+{"diagram":37,"source":"C","target":"page","stroke":"dotted","label":"quem somos and the picture re-read"}
+{"diagram":37,"source":"b","target":"r","stroke":"normal","label":"not https, too long, not the owner"}
+{"diagram":38,"source":"a","target":"b","stroke":"normal","label":""}
+{"diagram":38,"source":"b","target":"S","stroke":"normal","label":""}
+{"diagram":38,"source":"S","target":"page","stroke":"dotted","label":"the two nested lists re-read on q: people by name or handle, communities by name"}
+{"diagram":38,"source":"S","target":"blank","stroke":"dotted","label":"a blank q: no panel, the hint"}

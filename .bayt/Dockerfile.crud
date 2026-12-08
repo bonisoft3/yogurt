@@ -21,3 +21,4 @@ RUN if [ "${BAYT_CLAMP:-1}" != 0 ]; then { w=$(pwd); mkdir -p /.bayt-clamp && fi
 FROM scratch AS crud_bayt
 COPY --from=crud_bayt_ctxs /monorepo /monorepo
 COPY --from=yogurt-database_bayt /monorepo /monorepo
+COPY --from=yogurt-migrate_bayt /monorepo /monorepo

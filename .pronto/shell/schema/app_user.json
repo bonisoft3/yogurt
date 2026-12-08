@@ -1,0 +1,124 @@
+{
+  "durability": "server",
+  "fields": [
+    {
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "bounds": {
+        "sizeMin": 1
+      },
+      "name": "handle",
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    {
+      "bounds": {
+        "sizeMax": 60
+      },
+      "name": "display_name",
+      "type": "string",
+      "required": false
+    },
+    {
+      "bounds": {
+        "sizeMax": 2048,
+        "regex": "^(https://|/pictures/[0-9a-f]{64}\\.(jpg|png|webp)$)"
+      },
+      "name": "photo_url",
+      "type": "string",
+      "required": false
+    },
+    {
+      "bounds": {
+        "sizeMax": 1000
+      },
+      "name": "about",
+      "type": "string",
+      "required": false
+    },
+    {
+      "default": "rel_unsaid",
+      "defaulted": true,
+      "enum": [
+        "rel_unsaid",
+        "rel_single",
+        "rel_dating",
+        "rel_married",
+        "rel_open",
+        "rel_complicated"
+      ],
+      "name": "relationship",
+      "type": "string",
+      "required": true
+    },
+    {
+      "bounds": {
+        "sizeMax": 80
+      },
+      "name": "city",
+      "type": "string",
+      "required": false
+    },
+    {
+      "bounds": {
+        "sizeMax": 60
+      },
+      "name": "country",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "birthday",
+      "type": "date",
+      "required": false
+    },
+    {
+      "bounds": {
+        "sizeMax": 300
+      },
+      "name": "passions",
+      "type": "string",
+      "required": false
+    },
+    {
+      "bounds": {
+        "sizeMax": 300
+      },
+      "name": "music",
+      "type": "string",
+      "required": false
+    },
+    {
+      "bounds": {
+        "sizeMax": 300
+      },
+      "name": "movies",
+      "type": "string",
+      "required": false
+    },
+    {
+      "bounds": {
+        "sizeMax": 300
+      },
+      "name": "books",
+      "type": "string",
+      "required": false
+    },
+    {
+      "defaulted": true,
+      "name": "created_at",
+      "type": "timestamp",
+      "required": true
+    },
+    {
+      "name": "search_text",
+      "type": "string",
+      "required": true
+    }
+  ]
+}

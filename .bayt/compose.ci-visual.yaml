@@ -49,6 +49,7 @@ services:
         yogurt-caddy_srcs: service:yogurt-caddy_srcs
         yogurt-served-source_srcs: service:yogurt-served-source_srcs
         yogurt-database_srcs: service:yogurt-database_srcs
+        yogurt-migrate_srcs: service:yogurt-migrate_srcs
         yogurt-auth_srcs: service:yogurt-auth_srcs
         bayt: >-
           ${BAYT_RUNTIME:-docker-image://bonitao/bayt-runtime:1.5.5@sha256:62216c5abe99583fccaf1976446ba6cb59619fea047b6109a72dc7195a8e62fe}
@@ -160,6 +161,7 @@ services:
         yogurt-caddy_bayt: service:yogurt-caddy_bayt
         yogurt-served-source_bayt: service:yogurt-served-source_bayt
         yogurt-database_bayt: service:yogurt-database_bayt
+        yogurt-migrate_bayt: service:yogurt-migrate_bayt
         yogurt-auth_bayt: service:yogurt-auth_bayt
       context: ".."
       dockerfile: .bayt/Dockerfile.ci-visual

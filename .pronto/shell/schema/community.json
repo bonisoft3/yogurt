@@ -1,0 +1,69 @@
+{
+  "durability": "server",
+  "fields": [
+    {
+      "defaulted": true,
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "bounds": {
+        "sizeMin": 1,
+        "sizeMax": 80
+      },
+      "name": "name",
+      "type": "string",
+      "required": true
+    },
+    {
+      "bounds": {
+        "sizeMax": 1000
+      },
+      "name": "description",
+      "type": "string",
+      "required": false
+    },
+    {
+      "enum": [
+        "cat_humor",
+        "cat_music",
+        "cat_movies",
+        "cat_food",
+        "cat_tech",
+        "cat_sports",
+        "cat_travel",
+        "cat_cities",
+        "cat_school",
+        "cat_other"
+      ],
+      "name": "category",
+      "type": "string",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "owner_id",
+      "ref": "app_user",
+      "subject": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "bounds": {
+        "sizeMax": 2048,
+        "regex": "^(https://|/pictures/[0-9a-f]{64}\\.(jpg|png|webp)$)"
+      },
+      "name": "photo_url",
+      "type": "string",
+      "required": false
+    },
+    {
+      "defaulted": true,
+      "name": "created_at",
+      "type": "timestamp",
+      "required": true
+    }
+  ]
+}

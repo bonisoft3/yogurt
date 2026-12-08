@@ -1,0 +1,32 @@
+{
+  "path": "/comunidades",
+  "paths": {
+    "pt-BR": "/comunidades",
+    "en": "/communities"
+  },
+  "screen": "communities",
+  "nav": {
+    "key": "nav_communities",
+    "label": "comunidades"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/communities.html",
+    "css": "shell/screens/communities.css"
+  },
+  "slug": "slug_communities",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "searching",
+    "search-none",
+    "validation-error",
+    "populated-dark"
+  ]
+}

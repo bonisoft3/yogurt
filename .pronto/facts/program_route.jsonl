@@ -1,0 +1,14 @@
+{"id":"communities","route":"/comunidades","where":"screens.communities"}
+{"id":"community","route":"/comunidade/:id","where":"screens.community"}
+{"id":"credits","route":"/creditos","where":"screens.credits"}
+{"id":"edit","route":"/editar-perfil","where":"screens.edit"}
+{"id":"fans","route":"/fas/:handle","where":"screens.fans"}
+{"id":"friends","route":"/amigos/:handle","where":"screens.friends"}
+{"id":"home","route":"/","where":"screens.home"}
+{"id":"members","route":"/membros/:id","where":"screens.members"}
+{"id":"news","route":"/novidades","where":"screens.news"}
+{"id":"profile","route":"/perfil/:handle","where":"screens.profile"}
+{"id":"scrapbook","route":"/recados/:handle","where":"screens.scrapbook"}
+{"id":"search","route":"/buscar","where":"screens.search"}
+{"id":"testimonials","route":"/depoimentos/:handle","where":"screens.testimonials"}
+{"id":"topic","route":"/comunidade/:community/topico/:id","where":"screens.topic"}

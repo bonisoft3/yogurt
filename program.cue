@@ -11,6 +11,10 @@ import "github.com/bonisoft3/pronto"
 _designMd:   _ @embed(file="DESIGN.md", type=text)
 _catalogues: _ @embed(glob="messages/*.json")
 _pictures:   _ @embed(file="assets/manifest.json")
+_anonPublicSelectSql: """
+	REVOKE INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public FROM anon;
+	NOTIFY pgrst, 'reload schema';
+	"""
 
 code: pronto.#App & {
 	meta: name:        "yogurt"
@@ -55,7 +59,8 @@ code: pronto.#App & {
 	// decision-me-row, decision-friendship-mirror, decision-pending-private,
 	// decision-demo-network).
 	state: rawMigrations: [
-		{name: "003_rls.sql", src: "services/database/sql/003_rls.txt"},
+		{name: "003_rls.sql", src: "services/database/sql/003_rls.sql"},
+		{name: "008_publication.sql", src: "services/database/baseline/008_publication.sql"},
 		{name: "041_owner_writes.sql", src: "services/database/sql/041_owner_writes.sql"},
 		{name: "042_me_readonly.sql", src: "services/database/sql/042_me_readonly.sql"},
 		{name: "043_me_provision.sql", src: "services/database/sql/043_me_provision.sql"},
@@ -69,6 +74,7 @@ code: pronto.#App & {
 		{name: "054_feed.sql", src: "services/database/sql/054_feed.sql"},
 		{name: "055_feed_inbox.sql", src: "services/database/sql/055_feed_inbox.sql"},
 	]
+	state: migrations: "20261202_anon_public_select": {operations: [{sql: {up: _anonPublicSelectSql, onComplete: true}}]}
 
 	surface: design: (pronto.#DesignMd & {text: _designMd}).design
 

@@ -1,0 +1,22 @@
+{"cel":"this >= 0 && this <= 3"}
+{"cel":"this >= 3"}
+{"cel":"this in ['cat_humor', 'cat_music', 'cat_movies', 'cat_food', 'cat_tech', 'cat_sports', 'cat_travel', 'cat_cities', 'cat_school', 'cat_other']"}
+{"cel":"this in ['rel_unsaid', 'rel_single', 'rel_dating', 'rel_married', 'rel_open', 'rel_complicated']"}
+{"cel":"this in ['scrap', 'testimonial', 'membership']"}
+{"cel":"this.fan_id != this.idol_id"}
+{"cel":"this.from_id != this.to_id"}
+{"cel":"this.matches('^(https://|/pictures/[0-9a-f]{64}\\.(jpg|png|webp)$)') && this.size() <= 2048"}
+{"cel":"this.rater_id != this.rated_id"}
+{"cel":"this.size() <= 1000"}
+{"cel":"this.size() <= 12"}
+{"cel":"this.size() <= 300"}
+{"cel":"this.size() <= 60"}
+{"cel":"this.size() <= 80"}
+{"cel":"this.size() > 0"}
+{"cel":"this.subject_id != this.author_id"}
+{"cel":"this.trim().size() > 0 && this.size() <= 1000"}
+{"cel":"this.trim().size() > 0 && this.size() <= 120"}
+{"cel":"this.trim().size() > 0 && this.size() <= 1500"}
+{"cel":"this.trim().size() > 0 && this.size() <= 4000"}
+{"cel":"this.trim().size() > 0 && this.size() <= 80"}
+{"cel":"this.user_id != this.friend_id"}

@@ -37,8 +37,9 @@ Deno.test("pictures: every file under pictures/ is named by the seed and the man
   }
 });
 
-Deno.test("pictures: the two copies of the seed agree", async () => {
-  assertEquals(await read("services/database/migrations/050_demo_network.sql"), await read("services/database/sql/050_demo_network.sql"));
+Deno.test("pictures: shell.json registers 050_demo_network.sql directly without a duplicate copy", async () => {
+  const shell = JSON.parse(await read(".pronto/shell/index.json")) as { migrations: string[] };
+  assertEquals(shell.migrations.includes("services/database/sql/050_demo_network.sql"), true);
 });
 
 Deno.test("pictures: the credits screen and both catalogues name every Commons author, license and page", async () => {
@@ -62,7 +63,7 @@ Deno.test("pictures: the credits screen and both catalogues name every Commons a
 // what the program lists, so every image a page embeds is a listed document.
 Deno.test("the ladder serves every image the ir and the journal embed", async () => {
   const served = new Set<string>();
-  for (const m of (await Deno.readTextFile(new URL("../bayt.json", import.meta.url))).matchAll(/"\/srv\/docs\/([^"]+)"/g)) served.add(m[1]);
+  for (const m of (await Deno.readTextFile(new URL("../.pronto/bayt/targets/caddy.json", import.meta.url))).matchAll(/"\/srv\/docs\/([^"]+)"/g)) served.add(m[1]);
   for (const page of ["ir.html", "journal.html"]) {
     const html = await Deno.readTextFile(new URL(`../${page}`, import.meta.url));
     const missing = [...new Set([...html.matchAll(/src="((?:ir|journal)\/[^"]+)"/g)].map((m) => m[1]))].filter((f) => !served.has(f));

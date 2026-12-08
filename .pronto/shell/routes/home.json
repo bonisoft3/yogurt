@@ -1,0 +1,26 @@
+{
+  "path": "/",
+  "screen": "home",
+  "nav": {
+    "key": "nav_home",
+    "label": "início"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/home.html",
+    "css": "shell/screens/home.css"
+  },
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "fresh",
+    "populated",
+    "validation-error",
+    "populated-dark"
+  ]
+}

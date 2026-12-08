@@ -1,0 +1,28 @@
+{
+  "path": "/creditos",
+  "paths": {
+    "pt-BR": "/creditos",
+    "en": "/credits"
+  },
+  "screen": "credits",
+  "nav": {
+    "label": "créditos",
+    "strip": false
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/credits.html",
+    "css": "shell/screens/credits.css"
+  },
+  "slug": "slug_credits",
+  "ssr": "spa",
+  "states": [
+    "populated",
+    "populated-dark"
+  ]
+}

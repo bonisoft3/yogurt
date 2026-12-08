@@ -1,0 +1,31 @@
+{
+  "path": "/recados/:handle",
+  "paths": {
+    "pt-BR": "/recados/:handle",
+    "en": "/scraps/:handle"
+  },
+  "screen": "scrapbook",
+  "nav": {
+    "label": "recados"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/scrapbook.html",
+    "css": "shell/screens/scrapbook.css"
+  },
+  "slug": "slug_scrapbook",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "blank",
+    "empty",
+    "validation-error",
+    "populated-dark"
+  ]
+}

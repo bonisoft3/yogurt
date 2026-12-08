@@ -1,0 +1,692 @@
+{"locale":"pt-BR","key":"chrome_signin","arm":"","value":"Continuar com este aparelho"}
+{"locale":"pt-BR","key":"chrome_signin_guest","arm":"","value":"Entrar como visitante"}
+{"locale":"pt-BR","key":"chrome_signin_hint","arm":"","value":"Entre com a chave do seu aparelho, ou como visitante."}
+{"locale":"pt-BR","key":"chrome_signin_failed","arm":"","value":"Não deu certo. Tente de novo."}
+{"locale":"pt-BR","key":"chrome_signout","arm":"","value":"Sair"}
+{"locale":"pt-BR","key":"chrome_profile","arm":"","value":"Minha página"}
+{"locale":"pt-BR","key":"chrome_rename","arm":"","value":"Renomear"}
+{"locale":"pt-BR","key":"chrome_name_label","arm":"","value":"Seu nome"}
+{"locale":"pt-BR","key":"chrome_save","arm":"","value":"Salvar"}
+{"locale":"pt-BR","key":"chrome_name_taken","arm":"","value":"Outra conta aqui já tem esse nome"}
+{"locale":"pt-BR","key":"chrome_keep","arm":"","value":"Guardar com"}
+{"locale":"pt-BR","key":"chrome_forget","arm":"","value":"Esquecer neste aparelho"}
+{"locale":"pt-BR","key":"chrome_this_device","arm":"","value":"Este aparelho"}
+{"locale":"pt-BR","key":"chrome_signed_in_guest","arm":"","value":"Entrou como visitante"}
+{"locale":"pt-BR","key":"chrome_delete_account","arm":"","value":"Excluir conta"}
+{"locale":"pt-BR","key":"chrome_delete_confirm","arm":"","value":"Excluir de vez"}
+{"locale":"pt-BR","key":"chrome_signin_google","arm":"","value":"Continuar com o Google"}
+{"locale":"pt-BR","key":"chrome_signin_email","arm":"","value":"Mais opções"}
+{"locale":"pt-BR","key":"chrome_ways","arm":"","value":"Formas de entrar"}
+{"locale":"pt-BR","key":"chrome_way_add","arm":"","value":"Adicionar uma forma"}
+{"locale":"pt-BR","key":"chrome_way_remove","arm":"","value":"Remover"}
+{"locale":"pt-BR","key":"chrome_way_taken","arm":"","value":"Essa já entra em outra conta."}
+{"locale":"pt-BR","key":"chrome_ways_stale","arm":"","value":"Entre de novo para alterá-las."}
+{"locale":"pt-BR","key":"chrome_recovery","arm":"","value":"Configure a recuperação"}
+{"locale":"pt-BR","key":"chrome_recovery_hint","arm":"","value":"Adicione outra forma de entrar, para conseguir voltar se perder esta."}
+{"locale":"pt-BR","key":"chrome_later","arm":"","value":"Agora não"}
+{"locale":"pt-BR","key":"chrome_create_passkey","arm":"","value":"Criar chave de acesso"}
+{"locale":"pt-BR","key":"chrome_passkey","arm":"","value":"entrar"}
+{"locale":"pt-BR","key":"chrome_signin_with","arm":"","value":"Continuar com"}
+{"locale":"pt-BR","key":"chrome_device","arm":"","value":"Chave de acesso"}
+{"locale":"pt-BR","key":"chrome_close","arm":"","value":"Fechar"}
+{"locale":"pt-BR","key":"chrome_guest","arm":"","value":"Convidado"}
+{"locale":"pt-BR","key":"chrome_guest_signout_hint","arm":"","value":"O que ele fez não poderá ser recuperado"}
+{"locale":"pt-BR","key":"chrome_passkey_failed","arm":"","value":"A chave de acesso não funcionou. Tente de novo."}
+{"locale":"pt-BR","key":"chrome_taken","arm":"","value":"Já é uma conta"}
+{"locale":"pt-BR","key":"chrome_switch","arm":"","value":"Mudar para ela"}
+{"locale":"pt-BR","key":"chrome_stay","arm":"","value":"Ficar aqui"}
+{"locale":"pt-BR","key":"chrome_name_title","arm":"","value":"Como devemos te chamar?"}
+{"locale":"pt-BR","key":"chrome_continue","arm":"","value":"Continuar"}
+{"locale":"pt-BR","key":"chrome_back","arm":"","value":"Voltar"}
+{"locale":"pt-BR","key":"chrome_account_security","arm":"","value":"Conta e segurança"}
+{"locale":"pt-BR","key":"chrome_account_security_menu","arm":"","value":"Segurança"}
+{"locale":"pt-BR","key":"chrome_danger_zone","arm":"","value":"Zona de perigo"}
+{"locale":"pt-BR","key":"chrome_way_manage","arm":"","value":"Gerenciar"}
+{"locale":"pt-BR","key":"chrome_way_reauth","arm":"","value":"Entrar de novo"}
+{"locale":"pt-BR","key":"chrome_signed_in_as","arm":"","value":"Conectado como"}
+{"locale":"pt-BR","key":"chrome_passkey_hint","arm":"","value":"Digital, rosto ou bloqueio de tela"}
+{"locale":"pt-BR","key":"chrome_way_only","arm":"","value":"Sua única forma de entrar — não pode ser removida"}
+{"locale":"pt-BR","key":"chrome_recovery_codes_hint","arm":"","value":"Cada um permite entrar uma vez se você perder sua chave de acesso."}
+{"locale":"pt-BR","key":"chrome_delete_hint","arm":"","value":"Remove sua conta e tudo o que há nela."}
+{"locale":"pt-BR","key":"chrome_delete_start","arm":"","value":"Excluir…"}
+{"locale":"pt-BR","key":"chrome_delete_title","arm":"","value":"Excluir sua conta?"}
+{"locale":"pt-BR","key":"chrome_delete_body","arm":"","value":"Isso remove sua conta e tudo o que há nela, e encerra a sessão em todos os aparelhos. Não dá para desfazer."}
+{"locale":"pt-BR","key":"chrome_delete_keep","arm":"","value":"Manter minha conta"}
+{"locale":"pt-BR","key":"nav_home","arm":"","value":"início"}
+{"locale":"pt-BR","key":"slug_profile","arm":"","value":"perfil"}
+{"locale":"pt-BR","key":"brand_name","arm":"","value":"yogurt"}
+{"locale":"pt-BR","key":"tagline","arm":"","value":"quem você conhece?"}
+{"locale":"pt-BR","key":"offline","arm":"","value":"O yogurt não está respondendo. Continuamos tentando — isso vai aparecer quando voltar."}
+{"locale":"pt-BR","key":"my_card_label","arm":"","value":"meu perfil"}
+{"locale":"pt-BR","key":"friends_label","arm":"","value":"amigos"}
+{"locale":"pt-BR","key":"fans_label","arm":"","value":"fãs"}
+{"locale":"pt-BR","key":"communities_label","arm":"","value":"comunidades"}
+{"locale":"pt-BR","key":"edit_profile_cta","arm":"","value":"editar perfil →"}
+{"locale":"pt-BR","key":"view_profile_cta","arm":"","value":"ver meu perfil →"}
+{"locale":"pt-BR","key":"people_title","arm":"","value":"pessoas para conhecer"}
+{"locale":"pt-BR","key":"people_empty","arm":"","value":"Ninguém por aqui ainda."}
+{"locale":"pt-BR","key":"about_label","arm":"","value":"quem sou eu"}
+{"locale":"pt-BR","key":"about_empty","arm":"","value":"Ainda não contou quem é."}
+{"locale":"pt-BR","key":"details_label","arm":"","value":"informações"}
+{"locale":"pt-BR","key":"relationship_label","arm":"","value":"relacionamento"}
+{"locale":"pt-BR","key":"lives_in_label","arm":"","value":"mora em"}
+{"locale":"pt-BR","key":"birthday_label","arm":"","value":"aniversário"}
+{"locale":"pt-BR","key":"interests_label","arm":"","value":"interesses"}
+{"locale":"pt-BR","key":"passions_label","arm":"","value":"paixões"}
+{"locale":"pt-BR","key":"music_label","arm":"","value":"música"}
+{"locale":"pt-BR","key":"movies_label","arm":"","value":"filmes"}
+{"locale":"pt-BR","key":"books_label","arm":"","value":"livros"}
+{"locale":"pt-BR","key":"friends_title","arm":"","value":"amigos"}
+{"locale":"pt-BR","key":"friends_empty","arm":"","value":"Ainda não tem amigos."}
+{"locale":"pt-BR","key":"profile_not_found","arm":"","value":"Ninguém com esse nome por aqui."}
+{"locale":"pt-BR","key":"back_home","arm":"","value":"← início"}
+{"locale":"pt-BR","key":"rel_unsaid","arm":"","value":"não disse"}
+{"locale":"pt-BR","key":"rel_single","arm":"","value":"solteiro(a)"}
+{"locale":"pt-BR","key":"rel_dating","arm":"","value":"namorando"}
+{"locale":"pt-BR","key":"rel_married","arm":"","value":"casado(a)"}
+{"locale":"pt-BR","key":"rel_open","arm":"","value":"relacionamento aberto"}
+{"locale":"pt-BR","key":"rel_complicated","arm":"","value":"é complicado"}
+{"locale":"pt-BR","key":"cat_humor","arm":"","value":"humor"}
+{"locale":"pt-BR","key":"cat_music","arm":"","value":"música"}
+{"locale":"pt-BR","key":"cat_sports","arm":"","value":"esportes"}
+{"locale":"pt-BR","key":"cat_food","arm":"","value":"comida e bebida"}
+{"locale":"pt-BR","key":"cat_tech","arm":"","value":"computadores e internet"}
+{"locale":"pt-BR","key":"cat_movies","arm":"","value":"cinema e TV"}
+{"locale":"pt-BR","key":"cat_travel","arm":"","value":"viagens"}
+{"locale":"pt-BR","key":"cat_cities","arm":"","value":"cidades e bairros"}
+{"locale":"pt-BR","key":"cat_school","arm":"","value":"escolas e faculdades"}
+{"locale":"pt-BR","key":"cat_other","arm":"","value":"outros"}
+{"locale":"pt-BR","key":"my_friends_label","arm":"","value":"meus amigos"}
+{"locale":"pt-BR","key":"my_friends_empty","arm":"","value":"Você ainda não tem amigos. Comece pelas pessoas para conhecer."}
+{"locale":"pt-BR","key":"my_communities_label","arm":"","value":"minhas comunidades"}
+{"locale":"pt-BR","key":"my_communities_empty","arm":"","value":"Você ainda não entrou em nenhuma comunidade. Escolha uma na lista de comunidades."}
+{"locale":"pt-BR","key":"network_scraps_title","arm":"","value":"recados recentes na rede"}
+{"locale":"pt-BR","key":"network_scraps_empty","arm":"","value":"Ninguém deixou recado ainda."}
+{"locale":"pt-BR","key":"scrap_for","arm":"","value":"para"}
+{"locale":"pt-BR","key":"communities_title","arm":"","value":"comunidades"}
+{"locale":"pt-BR","key":"communities_empty","arm":"","value":"Nenhuma comunidade ainda."}
+{"locale":"pt-BR","key":"members_label","arm":"","value":"membros"}
+{"locale":"pt-BR","key":"add_friend_button","arm":"","value":"adicionar como amigo"}
+{"locale":"pt-BR","key":"request_sent_label","arm":"","value":"pedido enviado"}
+{"locale":"pt-BR","key":"withdraw_button","arm":"","value":"cancelar pedido"}
+{"locale":"pt-BR","key":"wants_friend_label","arm":"","value":"quer ser seu amigo"}
+{"locale":"pt-BR","key":"accept_button","arm":"","value":"aceitar"}
+{"locale":"pt-BR","key":"decline_button","arm":"","value":"recusar"}
+{"locale":"pt-BR","key":"friends_state_label","arm":"","value":"vocês são amigos"}
+{"locale":"pt-BR","key":"unfriend_button","arm":"","value":"desfazer amizade…"}
+{"locale":"pt-BR","key":"be_fan_button","arm":"","value":"ser fã"}
+{"locale":"pt-BR","key":"fan_state_label","arm":"","value":"você é fã"}
+{"locale":"pt-BR","key":"unfan_button","arm":"","value":"deixar de ser fã"}
+{"locale":"pt-BR","key":"own_page_note","arm":"","value":"Este é o seu perfil."}
+{"locale":"pt-BR","key":"request_failed","arm":"","value":"Não deu pra enviar o pedido."}
+{"locale":"pt-BR","key":"answer_failed","arm":"","value":"Não deu pra responder. Tente de novo."}
+{"locale":"pt-BR","key":"fan_failed","arm":"","value":"Não deu pra virar fã. Tente de novo."}
+{"locale":"pt-BR","key":"unfriend_confirm","arm":"","value":"sim, desfazer a amizade"}
+{"locale":"pt-BR","key":"slug_scrapbook","arm":"","value":"recados"}
+{"locale":"pt-BR","key":"scrapbook_label","arm":"","value":"recados"}
+{"locale":"pt-BR","key":"back_profile","arm":"","value":"← perfil"}
+{"locale":"pt-BR","key":"scrapbook_empty","arm":"","value":"Ninguém deixou recado aqui ainda. Seja a primeira pessoa."}
+{"locale":"pt-BR","key":"leave_scrap_label","arm":"","value":"deixar um recado"}
+{"locale":"pt-BR","key":"scrap_placeholder","arm":"","value":"Escreva um recado…"}
+{"locale":"pt-BR","key":"send_scrap_button","arm":"","value":"enviar recado"}
+{"locale":"pt-BR","key":"scrap_failed","arm":"","value":"Não deu pra enviar o recado. Confira o texto e tente de novo."}
+{"locale":"pt-BR","key":"delete_scrap_button","arm":"","value":"apagar…"}
+{"locale":"pt-BR","key":"delete_scrap_failed","arm":"","value":"Não deu pra apagar. Tente de novo."}
+{"locale":"pt-BR","key":"see_all_scraps","arm":"","value":"ver todos os recados"}
+{"locale":"pt-BR","key":"teaser_empty","arm":"","value":"Nenhum recado ainda."}
+{"locale":"pt-BR","key":"reply_link","arm":"","value":"responder"}
+{"locale":"pt-BR","key":"delete_scrap_confirm","arm":"","value":"sim, apagar"}
+{"locale":"pt-BR","key":"scrap_blank","arm":"","value":"Escreva alguma coisa antes de enviar."}
+{"locale":"pt-BR","key":"pending_requests_label","arm":"","value":"pedidos de amizade"}
+{"locale":"pt-BR","key":"pending_requests_empty","arm":"","value":"Nenhum pedido esperando sua resposta."}
+{"locale":"pt-BR","key":"slug_friends","arm":"","value":"amigos"}
+{"locale":"pt-BR","key":"see_all_friends","arm":"","value":"ver todos os amigos"}
+{"locale":"pt-BR","key":"slug_communities","arm":"","value":"comunidades"}
+{"locale":"pt-BR","key":"nav_communities","arm":"","value":"comunidades"}
+{"locale":"pt-BR","key":"see_all_communities","arm":"","value":"ver todas as comunidades"}
+{"locale":"pt-BR","key":"search_label","arm":"","value":"buscar comunidade"}
+{"locale":"pt-BR","key":"search_placeholder","arm":"","value":"nome da comunidade"}
+{"locale":"pt-BR","key":"search_button","arm":"","value":"buscar"}
+{"locale":"pt-BR","key":"search_results_label","arm":"","value":"resultado da busca"}
+{"locale":"pt-BR","key":"search_empty","arm":"","value":"Nenhuma comunidade com esse nome."}
+{"locale":"pt-BR","key":"create_community_label","arm":"","value":"criar comunidade"}
+{"locale":"pt-BR","key":"community_name_label","arm":"","value":"nome"}
+{"locale":"pt-BR","key":"community_category_label","arm":"","value":"categoria"}
+{"locale":"pt-BR","key":"community_description_label","arm":"","value":"descrição"}
+{"locale":"pt-BR","key":"community_description_placeholder","arm":"","value":"Do que ela trata, em uma ou duas linhas."}
+{"locale":"pt-BR","key":"create_community_button","arm":"","value":"criar comunidade"}
+{"locale":"pt-BR","key":"create_community_failed","arm":"","value":"Não deu pra criar a comunidade. Confira o nome e a categoria."}
+{"locale":"pt-BR","key":"community_name_blank","arm":"","value":"Dê um nome e escolha uma categoria."}
+{"locale":"pt-BR","key":"communities_intro","arm":"","value":"Toda comunidade, por categoria. Entre nas suas ou crie a que falta."}
+{"locale":"pt-BR","key":"directory_empty","arm":"","value":"Ninguém criou uma comunidade ainda. A primeira pode ser sua."}
+{"locale":"pt-BR","key":"choose_category","arm":"","value":"escolha uma categoria"}
+{"locale":"pt-BR","key":"slug_community","arm":"","value":"comunidade"}
+{"locale":"pt-BR","key":"back_communities","arm":"","value":"← comunidades"}
+{"locale":"pt-BR","key":"community_not_found","arm":"","value":"Nenhuma comunidade com esse endereço."}
+{"locale":"pt-BR","key":"owner_label","arm":"","value":"dono(a)"}
+{"locale":"pt-BR","key":"join_button","arm":"","value":"entrar na comunidade"}
+{"locale":"pt-BR","key":"leave_button","arm":"","value":"sair da comunidade"}
+{"locale":"pt-BR","key":"member_state_label","arm":"","value":"você é membro"}
+{"locale":"pt-BR","key":"join_failed","arm":"","value":"Não deu pra entrar na comunidade. Tente de novo."}
+{"locale":"pt-BR","key":"members_title","arm":"","value":"membros"}
+{"locale":"pt-BR","key":"members_empty","arm":"","value":"Ninguém entrou ainda."}
+{"locale":"pt-BR","key":"forum_title","arm":"","value":"fórum"}
+{"locale":"pt-BR","key":"topics_empty","arm":"","value":"Nenhum tópico ainda. Quem é membro pode abrir o primeiro."}
+{"locale":"pt-BR","key":"topic_title_label","arm":"","value":"título"}
+{"locale":"pt-BR","key":"topic_body_label","arm":"","value":"mensagem"}
+{"locale":"pt-BR","key":"post_topic_button","arm":"","value":"publicar tópico"}
+{"locale":"pt-BR","key":"topic_failed","arm":"","value":"Não deu pra publicar. Só quem é membro abre tópico."}
+{"locale":"pt-BR","key":"topic_blank","arm":"","value":"Dê um título e uma mensagem."}
+{"locale":"pt-BR","key":"replies_label","arm":"","value":"respostas"}
+{"locale":"pt-BR","key":"members_only_note","arm":"","value":"Entre na comunidade para abrir um tópico."}
+{"locale":"pt-BR","key":"topic_by","arm":"","value":"por"}
+{"locale":"pt-BR","key":"community_about_label","arm":"","value":"quem somos"}
+{"locale":"pt-BR","key":"community_about_empty","arm":"","value":"Esta comunidade ainda não tem descrição."}
+{"locale":"pt-BR","key":"leave_failed","arm":"","value":"Não deu pra sair da comunidade. Tente de novo."}
+{"locale":"pt-BR","key":"back_community","arm":"","value":"← comunidade"}
+{"locale":"pt-BR","key":"topic_not_found","arm":"","value":"Nenhum tópico com esse endereço: apagado, ou nunca existiu."}
+{"locale":"pt-BR","key":"opened_by","arm":"","value":"aberto por"}
+{"locale":"pt-BR","key":"replies_title","arm":"","value":"respostas"}
+{"locale":"pt-BR","key":"replies_empty","arm":"","value":"Ninguém respondeu ainda."}
+{"locale":"pt-BR","key":"reply_label","arm":"","value":"sua resposta"}
+{"locale":"pt-BR","key":"reply_placeholder","arm":"","value":"Escreva sua resposta…"}
+{"locale":"pt-BR","key":"post_reply_button","arm":"","value":"responder"}
+{"locale":"pt-BR","key":"reply_blank","arm":"","value":"Escreva uma resposta."}
+{"locale":"pt-BR","key":"reply_failed","arm":"","value":"Não deu pra responder. Só membros respondem, e com texto de verdade."}
+{"locale":"pt-BR","key":"members_only_reply","arm":"","value":"Entre na comunidade para responder."}
+{"locale":"pt-BR","key":"delete_reply_button","arm":"","value":"apagar…"}
+{"locale":"pt-BR","key":"delete_reply_confirm","arm":"","value":"sim, apagar"}
+{"locale":"pt-BR","key":"delete_reply_failed","arm":"","value":"Não deu pra apagar. Tente de novo."}
+{"locale":"pt-BR","key":"slug_testimonials","arm":"","value":"depoimentos"}
+{"locale":"pt-BR","key":"testimonials_label","arm":"","value":"depoimentos"}
+{"locale":"pt-BR","key":"see_all_testimonials","arm":"","value":"ver todos os depoimentos"}
+{"locale":"pt-BR","key":"testimonials_empty","arm":"","value":"Ninguém deixou um depoimento ainda."}
+{"locale":"pt-BR","key":"testimonials_teaser_empty","arm":"","value":"Nenhum depoimento ainda."}
+{"locale":"pt-BR","key":"write_testimonial_label","arm":"","value":"escrever depoimento"}
+{"locale":"pt-BR","key":"testimonial_placeholder","arm":"","value":"Conte quem essa pessoa é pra você…"}
+{"locale":"pt-BR","key":"send_testimonial_button","arm":"","value":"enviar depoimento"}
+{"locale":"pt-BR","key":"testimonial_blank","arm":"","value":"Escreva um depoimento antes de enviar."}
+{"locale":"pt-BR","key":"testimonial_failed","arm":"","value":"Não deu pra enviar. Escreva um depoimento de verdade; só amigos escrevem, e um por pessoa."}
+{"locale":"pt-BR","key":"friends_only_testimonial","arm":"","value":"Só amigos escrevem depoimentos. Peça amizade primeiro."}
+{"locale":"pt-BR","key":"awaiting_approval_label","arm":"","value":"esperando aprovação"}
+{"locale":"pt-BR","key":"awaiting_note","arm":"","value":"Só aparece no perfil depois que a pessoa aprovar."}
+{"locale":"pt-BR","key":"withdraw_testimonial_button","arm":"","value":"retirar…"}
+{"locale":"pt-BR","key":"withdraw_testimonial_confirm","arm":"","value":"sim, retirar"}
+{"locale":"pt-BR","key":"withdraw_testimonial_failed","arm":"","value":"Não deu pra retirar. Tente de novo."}
+{"locale":"pt-BR","key":"pending_for_you_label","arm":"","value":"esperando sua aprovação"}
+{"locale":"pt-BR","key":"approve_button","arm":"","value":"aprovar"}
+{"locale":"pt-BR","key":"approve_failed","arm":"","value":"Não deu pra aprovar. Tente de novo."}
+{"locale":"pt-BR","key":"discard_button","arm":"","value":"recusar…"}
+{"locale":"pt-BR","key":"discard_confirm","arm":"","value":"sim, recusar"}
+{"locale":"pt-BR","key":"discard_failed","arm":"","value":"Não deu pra recusar. Tente de novo."}
+{"locale":"pt-BR","key":"delete_testimonial_button","arm":"","value":"apagar…"}
+{"locale":"pt-BR","key":"delete_testimonial_confirm","arm":"","value":"sim, apagar"}
+{"locale":"pt-BR","key":"delete_testimonial_failed","arm":"","value":"Não deu pra apagar. Tente de novo."}
+{"locale":"pt-BR","key":"communities_panel_label","arm":"","value":"comunidades"}
+{"locale":"pt-BR","key":"communities_panel_empty","arm":"","value":"Ainda não entrou em nenhuma comunidade."}
+{"locale":"pt-BR","key":"pending_testimonials_line","arm":"","value":"depoimentos esperando sua aprovação"}
+{"locale":"pt-BR","key":"already_wrote_testimonial","arm":"","value":"Você já deixou um depoimento aqui. É um por pessoa."}
+{"locale":"pt-BR","key":"slug_edit","arm":"","value":"editar-perfil"}
+{"locale":"pt-BR","key":"edit_profile_title","arm":"","value":"editar perfil"}
+{"locale":"pt-BR","key":"edit_note","arm":"","value":"Tudo aqui aparece no seu perfil. Deixe em branco o que não quiser contar; sem nome, aparece seu nome de usuário."}
+{"locale":"pt-BR","key":"name_label","arm":"","value":"nome"}
+{"locale":"pt-BR","key":"photo_label","arm":"","value":"foto (link https)"}
+{"locale":"pt-BR","key":"city_label","arm":"","value":"cidade"}
+{"locale":"pt-BR","key":"country_label","arm":"","value":"país"}
+{"locale":"pt-BR","key":"save_button","arm":"","value":"salvar"}
+{"locale":"pt-BR","key":"edit_blank","arm":"","value":"Confira os campos marcados."}
+{"locale":"pt-BR","key":"edit_failed","arm":"","value":"Não deu pra salvar. Confira os campos e tente de novo."}
+{"locale":"pt-BR","key":"back_my_profile","arm":"","value":"← meu perfil"}
+{"locale":"pt-BR","key":"edit_community_label","arm":"","value":"editar comunidade"}
+{"locale":"pt-BR","key":"community_photo_label","arm":"","value":"foto (link https)"}
+{"locale":"pt-BR","key":"edit_community_failed","arm":"","value":"Não deu pra salvar a comunidade. Confira os campos e tente de novo."}
+{"locale":"pt-BR","key":"slug_members","arm":"","value":"membros"}
+{"locale":"pt-BR","key":"see_all_members","arm":"","value":"ver todos os membros"}
+{"locale":"pt-BR","key":"nav_search","arm":"","value":"buscar"}
+{"locale":"pt-BR","key":"slug_search","arm":"","value":"buscar"}
+{"locale":"pt-BR","key":"search_title","arm":"","value":"buscar"}
+{"locale":"pt-BR","key":"global_search_label","arm":"","value":"buscar pessoas e comunidades"}
+{"locale":"pt-BR","key":"global_search_placeholder","arm":"","value":"nome, nome de usuário ou comunidade"}
+{"locale":"pt-BR","key":"search_hint","arm":"","value":"Digite um nome, um nome de usuário ou o nome de uma comunidade. Aparecem os primeiros 24 de cada lista; refine se faltar alguém."}
+{"locale":"pt-BR","key":"people_results_label","arm":"","value":"pessoas"}
+{"locale":"pt-BR","key":"communities_results_label","arm":"","value":"comunidades"}
+{"locale":"pt-BR","key":"people_none","arm":"","value":"Ninguém com esse nome."}
+{"locale":"pt-BR","key":"friends_count","arm":"","value":"{n, plural, =0 {0 amigos} one {{n} amigo} many {{n} amigos} other {{n} amigos}}"}
+{"locale":"pt-BR","key":"friends_zero","arm":"","value":"0 amigos"}
+{"locale":"pt-BR","key":"fans_count","arm":"","value":"{n, plural, =0 {0 fãs} one {{n} fã} many {{n} fãs} other {{n} fãs}}"}
+{"locale":"pt-BR","key":"fans_zero","arm":"","value":"0 fãs"}
+{"locale":"pt-BR","key":"communities_count","arm":"","value":"{n, plural, =0 {0 comunidades} one {{n} comunidade} many {{n} comunidades} other {{n} comunidades}}"}
+{"locale":"pt-BR","key":"communities_zero","arm":"","value":"0 comunidades"}
+{"locale":"pt-BR","key":"members_count","arm":"","value":"{n, plural, =0 {0 membros} one {{n} membro} many {{n} membros} other {{n} membros}}"}
+{"locale":"pt-BR","key":"members_zero","arm":"","value":"0 membros"}
+{"locale":"pt-BR","key":"delete_topic_button","arm":"","value":"apagar tópico…"}
+{"locale":"pt-BR","key":"delete_topic_confirm","arm":"","value":"sim, apagar o tópico"}
+{"locale":"pt-BR","key":"delete_topic_failed","arm":"","value":"Não deu pra apagar o tópico."}
+{"locale":"pt-BR","key":"saved_line","arm":"","value":"salvo"}
+{"locale":"pt-BR","key":"fans_title","arm":"","value":"fãs"}
+{"locale":"pt-BR","key":"fans_empty","arm":"","value":"Essa pessoa ainda não tem fãs."}
+{"locale":"pt-BR","key":"my_fans_label","arm":"","value":"meus fãs"}
+{"locale":"pt-BR","key":"see_all_fans","arm":"","value":"ver todos os fãs"}
+{"locale":"pt-BR","key":"my_fans_empty","arm":"","value":"Ninguém é seu fã ainda. Deixe recados, apareça."}
+{"locale":"pt-BR","key":"slug_fans","arm":"","value":"fas"}
+{"locale":"pt-BR","key":"fan_tile_failed","arm":"","value":"Não deu. Talvez você já seja fã."}
+{"locale":"pt-BR","key":"karma_unrated","arm":"","value":"poucas avaliações ainda"}
+{"locale":"pt-BR","key":"trust_label","arm":"","value":"confiável"}
+{"locale":"pt-BR","key":"cool_label","arm":"","value":"legal"}
+{"locale":"pt-BR","key":"sexy_label","arm":"","value":"sexy"}
+{"locale":"pt-BR","key":"karma_raters","arm":"","value":"{raters, plural, one {({raters} avaliação)} many {({raters} avaliações)} other {({raters} avaliações)}}"}
+{"locale":"pt-BR","key":"trust_0","arm":"","value":"○○○"}
+{"locale":"pt-BR","key":"trust_1","arm":"","value":"☺○○"}
+{"locale":"pt-BR","key":"trust_2","arm":"","value":"☺☺○"}
+{"locale":"pt-BR","key":"trust_3","arm":"","value":"☺☺☺"}
+{"locale":"pt-BR","key":"cool_0","arm":"","value":"○○○"}
+{"locale":"pt-BR","key":"cool_1","arm":"","value":"❄○○"}
+{"locale":"pt-BR","key":"cool_2","arm":"","value":"❄❄○"}
+{"locale":"pt-BR","key":"cool_3","arm":"","value":"❄❄❄"}
+{"locale":"pt-BR","key":"sexy_0","arm":"","value":"○○○"}
+{"locale":"pt-BR","key":"sexy_1","arm":"","value":"♥○○"}
+{"locale":"pt-BR","key":"sexy_2","arm":"","value":"♥♥○"}
+{"locale":"pt-BR","key":"sexy_3","arm":"","value":"♥♥♥"}
+{"locale":"pt-BR","key":"karma_mine_none","arm":"","value":"você ainda não avaliou"}
+{"locale":"pt-BR","key":"karma_mine_label","arm":"","value":"sua avaliação"}
+{"locale":"pt-BR","key":"karma_new_label","arm":"","value":"como essa pessoa é pra você?"}
+{"locale":"pt-BR","key":"karma_level_0","arm":"","value":"nada"}
+{"locale":"pt-BR","key":"karma_level_1","arm":"","value":"um pouco"}
+{"locale":"pt-BR","key":"karma_level_2","arm":"","value":"bastante"}
+{"locale":"pt-BR","key":"karma_level_3","arm":"","value":"muito"}
+{"locale":"pt-BR","key":"rate_button","arm":"","value":"avaliar"}
+{"locale":"pt-BR","key":"rate_blank","arm":"","value":"Escolha os três."}
+{"locale":"pt-BR","key":"rate_failed","arm":"","value":"Não deu pra avaliar. Tente de novo."}
+{"locale":"pt-BR","key":"trust_of_three","arm":"","value":"{trust, plural, one {{trust} de 3} many {{trust} de 3} other {{trust} de 3}}"}
+{"locale":"pt-BR","key":"cool_of_three","arm":"","value":"{cool, plural, one {{cool} de 3} many {{cool} de 3} other {{cool} de 3}}"}
+{"locale":"pt-BR","key":"sexy_of_three","arm":"","value":"{sexy, plural, one {{sexy} de 3} many {{sexy} de 3} other {{sexy} de 3}}"}
+{"locale":"pt-BR","key":"unrate_button","arm":"","value":"desfazer avaliação"}
+{"locale":"pt-BR","key":"news_title","arm":"","value":"novidades dos amigos"}
+{"locale":"pt-BR","key":"news_empty","arm":"","value":"Nada ainda. Quando seus amigos deixarem recados, escreverem depoimentos ou entrarem em comunidades, aparece aqui."}
+{"locale":"pt-BR","key":"feed_scrap","arm":"","value":"deixou um recado para"}
+{"locale":"pt-BR","key":"feed_testimonial","arm":"","value":"escreveu um depoimento para"}
+{"locale":"pt-BR","key":"feed_membership","arm":"","value":"entrou em"}
+{"locale":"pt-BR","key":"unrate_failed","arm":"","value":"Não deu pra desfazer. Tente de novo."}
+{"locale":"pt-BR","key":"see_all_news","arm":"","value":"ver mais"}
+{"locale":"pt-BR","key":"news_you","arm":"","value":"você"}
+{"locale":"pt-BR","key":"slug_news","arm":"","value":"novidades"}
+{"locale":"pt-BR","key":"slug_credits","arm":"","value":"creditos"}
+{"locale":"pt-BR","key":"credits_title","arm":"","value":"créditos das imagens"}
+{"locale":"pt-BR","key":"credits_portraits","arm":"","value":"Os retratos das pessoas são de randomuser.me, livres para uso. As fotos das comunidades vêm do Wikimedia Commons, cada uma com seu autor e sua licença:"}
+{"locale":"pt-BR","key":"credits_link","arm":"","value":"créditos das imagens"}
+{"locale":"pt-BR","key":"credit_title_1","arm":"","value":"Piccolo at filter coffee at Wood St Coffee, Walthamstow"}
+{"locale":"pt-BR","key":"credit_title_2","arm":"","value":"Carnaval de Olinda 2019 (Terça) (04)"}
+{"locale":"pt-BR","key":"credit_title_3","arm":"","value":"Flamengo Bandeira Maracanã"}
+{"locale":"pt-BR","key":"credit_title_4","arm":"","value":"Cinema São Luiz"}
+{"locale":"pt-BR","key":"credit_title_5","arm":"","value":"Classic alarm clock 20180513"}
+{"locale":"pt-BR","key":"credit_title_6","arm":"","value":"Livreto Legião Urbana (cropped)"}
+{"locale":"pt-BR","key":"credit_title_7","arm":"","value":"Mechanical keyboard example"}
+{"locale":"pt-BR","key":"credit_title_8","arm":"","value":"Traditional Churrasco at South Brazil"}
+{"locale":"pt-BR","key":"credit_title_9","arm":"","value":"Margherita Originale"}
+{"locale":"pt-BR","key":"credit_title_10","arm":"","value":"Salar De Uyuni Train (177170457)"}
+{"locale":"pt-BR","key":"credit_author_1","arm":"","value":"— Bex Walton,"}
+{"locale":"pt-BR","key":"credit_license_1","arm":"","value":"CC BY 2.0"}
+{"locale":"pt-BR","key":"credit_author_2","arm":"","value":"— Prefeitura de Olinda,"}
+{"locale":"pt-BR","key":"credit_license_2","arm":"","value":"CC BY 2.0"}
+{"locale":"pt-BR","key":"credit_author_3","arm":"","value":"— Ivan Hernández from Toronto, Canada,"}
+{"locale":"pt-BR","key":"credit_license_3","arm":"","value":"CC BY 2.0"}
+{"locale":"pt-BR","key":"credit_author_4","arm":"","value":"— Hilary Shirley Carneiro dos Santos,"}
+{"locale":"pt-BR","key":"credit_license_4","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"pt-BR","key":"credit_author_5","arm":"","value":"— Santeri Viinamäki,"}
+{"locale":"pt-BR","key":"credit_license_5","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"pt-BR","key":"credit_author_6","arm":"","value":"— Cassio Sabacão,"}
+{"locale":"pt-BR","key":"credit_license_6","arm":"","value":"CC BY 4.0"}
+{"locale":"pt-BR","key":"credit_author_7","arm":"","value":"— Thanasis Termitzoglou,"}
+{"locale":"pt-BR","key":"credit_license_7","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"pt-BR","key":"credit_author_8","arm":"","value":"— GSelau,"}
+{"locale":"pt-BR","key":"credit_license_8","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"pt-BR","key":"credit_author_9","arm":"","value":"— Mario56,"}
+{"locale":"pt-BR","key":"credit_license_9","arm":"","value":"CC BY-SA 3.0"}
+{"locale":"pt-BR","key":"credit_author_10","arm":"","value":"— Pedro Henrique Santos,"}
+{"locale":"pt-BR","key":"credit_license_10","arm":"","value":"CC BY 3.0"}
+{"locale":"en","key":"chrome_signin","arm":"","value":"Continue with this device"}
+{"locale":"en","key":"chrome_signin_guest","arm":"","value":"Continue as guest"}
+{"locale":"en","key":"chrome_signin_hint","arm":"","value":"Sign in with your device's key, or as a guest."}
+{"locale":"en","key":"chrome_signin_failed","arm":"","value":"That did not go through. Try again."}
+{"locale":"en","key":"chrome_signout","arm":"","value":"Sign out"}
+{"locale":"en","key":"chrome_profile","arm":"","value":"My page"}
+{"locale":"en","key":"chrome_rename","arm":"","value":"Rename"}
+{"locale":"en","key":"chrome_name_label","arm":"","value":"Your name"}
+{"locale":"en","key":"chrome_save","arm":"","value":"Save"}
+{"locale":"en","key":"chrome_name_taken","arm":"","value":"Another account here has that name"}
+{"locale":"en","key":"chrome_keep","arm":"","value":"Keep it with"}
+{"locale":"en","key":"chrome_forget","arm":"","value":"Forget on this device"}
+{"locale":"en","key":"chrome_this_device","arm":"","value":"This device"}
+{"locale":"en","key":"chrome_signed_in_guest","arm":"","value":"Signed in as guest"}
+{"locale":"en","key":"chrome_delete_account","arm":"","value":"Delete account"}
+{"locale":"en","key":"chrome_delete_confirm","arm":"","value":"Delete for good"}
+{"locale":"en","key":"chrome_signin_google","arm":"","value":"Continue with Google"}
+{"locale":"en","key":"chrome_signin_email","arm":"","value":"More options"}
+{"locale":"en","key":"chrome_ways","arm":"","value":"Ways to sign in"}
+{"locale":"en","key":"chrome_way_add","arm":"","value":"Add a way"}
+{"locale":"en","key":"chrome_way_remove","arm":"","value":"Remove"}
+{"locale":"en","key":"chrome_way_taken","arm":"","value":"That one already signs in to another account."}
+{"locale":"en","key":"chrome_ways_stale","arm":"","value":"Sign in again to change these."}
+{"locale":"en","key":"chrome_recovery","arm":"","value":"Set up recovery"}
+{"locale":"en","key":"chrome_recovery_hint","arm":"","value":"Add another way to sign in, so you can get back in if you lose this one."}
+{"locale":"en","key":"chrome_later","arm":"","value":"Not now"}
+{"locale":"en","key":"chrome_create_passkey","arm":"","value":"Create a passkey"}
+{"locale":"en","key":"chrome_passkey","arm":"","value":"sign in"}
+{"locale":"en","key":"chrome_signin_with","arm":"","value":"Continue with"}
+{"locale":"en","key":"chrome_device","arm":"","value":"Passkey"}
+{"locale":"en","key":"chrome_close","arm":"","value":"Close"}
+{"locale":"en","key":"chrome_guest","arm":"","value":"Guest"}
+{"locale":"en","key":"chrome_guest_signout_hint","arm":"","value":"Its work can't be recovered"}
+{"locale":"en","key":"chrome_passkey_failed","arm":"","value":"That passkey did not work. Try again."}
+{"locale":"en","key":"chrome_taken","arm":"","value":"Already an account"}
+{"locale":"en","key":"chrome_switch","arm":"","value":"Switch to it"}
+{"locale":"en","key":"chrome_stay","arm":"","value":"Stay here"}
+{"locale":"en","key":"chrome_name_title","arm":"","value":"What should we call you?"}
+{"locale":"en","key":"chrome_continue","arm":"","value":"Continue"}
+{"locale":"en","key":"chrome_back","arm":"","value":"Back"}
+{"locale":"en","key":"chrome_account_security","arm":"","value":"Account & security"}
+{"locale":"en","key":"chrome_account_security_menu","arm":"","value":"Security"}
+{"locale":"en","key":"chrome_danger_zone","arm":"","value":"Danger zone"}
+{"locale":"en","key":"chrome_way_manage","arm":"","value":"Manage"}
+{"locale":"en","key":"chrome_way_reauth","arm":"","value":"Sign in again"}
+{"locale":"en","key":"chrome_signed_in_as","arm":"","value":"Signed in as"}
+{"locale":"en","key":"chrome_passkey_hint","arm":"","value":"Fingerprint, face or screen lock"}
+{"locale":"en","key":"chrome_way_only","arm":"","value":"Your only way in — can't be removed"}
+{"locale":"en","key":"chrome_recovery_codes_hint","arm":"","value":"Each one signs you in once if you lose your passkey."}
+{"locale":"en","key":"chrome_delete_hint","arm":"","value":"Removes your account and everything in it."}
+{"locale":"en","key":"chrome_delete_start","arm":"","value":"Delete…"}
+{"locale":"en","key":"chrome_delete_title","arm":"","value":"Delete your account?"}
+{"locale":"en","key":"chrome_delete_body","arm":"","value":"This removes your account and everything in it, and signs you out on every device. It can't be undone."}
+{"locale":"en","key":"chrome_delete_keep","arm":"","value":"Keep my account"}
+{"locale":"en","key":"nav_home","arm":"","value":"home"}
+{"locale":"en","key":"slug_profile","arm":"","value":"profile"}
+{"locale":"en","key":"brand_name","arm":"","value":"yogurt"}
+{"locale":"en","key":"tagline","arm":"","value":"who do you know?"}
+{"locale":"en","key":"offline","arm":"","value":"yogurt isn't answering. It keeps trying — this will fill in when it does."}
+{"locale":"en","key":"my_card_label","arm":"","value":"my profile"}
+{"locale":"en","key":"friends_label","arm":"","value":"friends"}
+{"locale":"en","key":"fans_label","arm":"","value":"fans"}
+{"locale":"en","key":"communities_label","arm":"","value":"communities"}
+{"locale":"en","key":"edit_profile_cta","arm":"","value":"edit profile →"}
+{"locale":"en","key":"view_profile_cta","arm":"","value":"view my profile →"}
+{"locale":"en","key":"people_title","arm":"","value":"people to meet"}
+{"locale":"en","key":"people_empty","arm":"","value":"Nobody around yet."}
+{"locale":"en","key":"about_label","arm":"","value":"who am I"}
+{"locale":"en","key":"about_empty","arm":"","value":"Hasn't said who they are yet."}
+{"locale":"en","key":"details_label","arm":"","value":"details"}
+{"locale":"en","key":"relationship_label","arm":"","value":"relationship"}
+{"locale":"en","key":"lives_in_label","arm":"","value":"lives in"}
+{"locale":"en","key":"birthday_label","arm":"","value":"birthday"}
+{"locale":"en","key":"interests_label","arm":"","value":"interests"}
+{"locale":"en","key":"passions_label","arm":"","value":"passions"}
+{"locale":"en","key":"music_label","arm":"","value":"music"}
+{"locale":"en","key":"movies_label","arm":"","value":"movies"}
+{"locale":"en","key":"books_label","arm":"","value":"books"}
+{"locale":"en","key":"friends_title","arm":"","value":"friends"}
+{"locale":"en","key":"friends_empty","arm":"","value":"No friends yet."}
+{"locale":"en","key":"profile_not_found","arm":"","value":"No one here by that name."}
+{"locale":"en","key":"back_home","arm":"","value":"← home"}
+{"locale":"en","key":"rel_unsaid","arm":"","value":"didn't say"}
+{"locale":"en","key":"rel_single","arm":"","value":"single"}
+{"locale":"en","key":"rel_dating","arm":"","value":"dating"}
+{"locale":"en","key":"rel_married","arm":"","value":"married"}
+{"locale":"en","key":"rel_open","arm":"","value":"open relationship"}
+{"locale":"en","key":"rel_complicated","arm":"","value":"it's complicated"}
+{"locale":"en","key":"cat_humor","arm":"","value":"humor"}
+{"locale":"en","key":"cat_music","arm":"","value":"music"}
+{"locale":"en","key":"cat_sports","arm":"","value":"sports"}
+{"locale":"en","key":"cat_food","arm":"","value":"food & drink"}
+{"locale":"en","key":"cat_tech","arm":"","value":"computers & internet"}
+{"locale":"en","key":"cat_movies","arm":"","value":"movies & TV"}
+{"locale":"en","key":"cat_travel","arm":"","value":"travel"}
+{"locale":"en","key":"cat_cities","arm":"","value":"cities & neighborhoods"}
+{"locale":"en","key":"cat_school","arm":"","value":"schools & colleges"}
+{"locale":"en","key":"cat_other","arm":"","value":"other"}
+{"locale":"en","key":"my_friends_label","arm":"","value":"my friends"}
+{"locale":"en","key":"my_friends_empty","arm":"","value":"You have no friends yet. Start with the people to meet."}
+{"locale":"en","key":"my_communities_label","arm":"","value":"my communities"}
+{"locale":"en","key":"my_communities_empty","arm":"","value":"You haven't joined a community yet. Pick one from the communities list."}
+{"locale":"en","key":"network_scraps_title","arm":"","value":"latest scraps on the network"}
+{"locale":"en","key":"network_scraps_empty","arm":"","value":"Nobody has left a scrap yet."}
+{"locale":"en","key":"scrap_for","arm":"","value":"for"}
+{"locale":"en","key":"communities_title","arm":"","value":"communities"}
+{"locale":"en","key":"communities_empty","arm":"","value":"No communities yet."}
+{"locale":"en","key":"members_label","arm":"","value":"members"}
+{"locale":"en","key":"add_friend_button","arm":"","value":"add as friend"}
+{"locale":"en","key":"request_sent_label","arm":"","value":"request sent"}
+{"locale":"en","key":"withdraw_button","arm":"","value":"cancel request"}
+{"locale":"en","key":"wants_friend_label","arm":"","value":"wants to be your friend"}
+{"locale":"en","key":"accept_button","arm":"","value":"accept"}
+{"locale":"en","key":"decline_button","arm":"","value":"decline"}
+{"locale":"en","key":"friends_state_label","arm":"","value":"you are friends"}
+{"locale":"en","key":"unfriend_button","arm":"","value":"unfriend…"}
+{"locale":"en","key":"be_fan_button","arm":"","value":"be a fan"}
+{"locale":"en","key":"fan_state_label","arm":"","value":"you are a fan"}
+{"locale":"en","key":"unfan_button","arm":"","value":"stop being a fan"}
+{"locale":"en","key":"own_page_note","arm":"","value":"This is your profile."}
+{"locale":"en","key":"request_failed","arm":"","value":"Couldn't send the request."}
+{"locale":"en","key":"answer_failed","arm":"","value":"Couldn't answer. Try again."}
+{"locale":"en","key":"fan_failed","arm":"","value":"Couldn't become a fan. Try again."}
+{"locale":"en","key":"unfriend_confirm","arm":"","value":"yes, unfriend"}
+{"locale":"en","key":"slug_scrapbook","arm":"","value":"scraps"}
+{"locale":"en","key":"scrapbook_label","arm":"","value":"scraps"}
+{"locale":"en","key":"back_profile","arm":"","value":"← profile"}
+{"locale":"en","key":"scrapbook_empty","arm":"","value":"Nobody has left a scrap here yet. Be the first."}
+{"locale":"en","key":"leave_scrap_label","arm":"","value":"leave a scrap"}
+{"locale":"en","key":"scrap_placeholder","arm":"","value":"Write a scrap…"}
+{"locale":"en","key":"send_scrap_button","arm":"","value":"send scrap"}
+{"locale":"en","key":"scrap_failed","arm":"","value":"Couldn't send the scrap. Check the text and try again."}
+{"locale":"en","key":"delete_scrap_button","arm":"","value":"delete…"}
+{"locale":"en","key":"delete_scrap_failed","arm":"","value":"Couldn't delete it. Try again."}
+{"locale":"en","key":"see_all_scraps","arm":"","value":"see all scraps"}
+{"locale":"en","key":"teaser_empty","arm":"","value":"No scraps yet."}
+{"locale":"en","key":"reply_link","arm":"","value":"reply"}
+{"locale":"en","key":"delete_scrap_confirm","arm":"","value":"yes, delete"}
+{"locale":"en","key":"scrap_blank","arm":"","value":"Write something before sending."}
+{"locale":"en","key":"pending_requests_label","arm":"","value":"friend requests"}
+{"locale":"en","key":"pending_requests_empty","arm":"","value":"No requests waiting for your answer."}
+{"locale":"en","key":"slug_friends","arm":"","value":"friends"}
+{"locale":"en","key":"see_all_friends","arm":"","value":"see all friends"}
+{"locale":"en","key":"slug_communities","arm":"","value":"communities"}
+{"locale":"en","key":"nav_communities","arm":"","value":"communities"}
+{"locale":"en","key":"see_all_communities","arm":"","value":"see all communities"}
+{"locale":"en","key":"search_label","arm":"","value":"find a community"}
+{"locale":"en","key":"search_placeholder","arm":"","value":"community name"}
+{"locale":"en","key":"search_button","arm":"","value":"search"}
+{"locale":"en","key":"search_results_label","arm":"","value":"search results"}
+{"locale":"en","key":"search_empty","arm":"","value":"No community by that name."}
+{"locale":"en","key":"create_community_label","arm":"","value":"create a community"}
+{"locale":"en","key":"community_name_label","arm":"","value":"name"}
+{"locale":"en","key":"community_category_label","arm":"","value":"category"}
+{"locale":"en","key":"community_description_label","arm":"","value":"description"}
+{"locale":"en","key":"community_description_placeholder","arm":"","value":"What it is about, in a line or two."}
+{"locale":"en","key":"create_community_button","arm":"","value":"create community"}
+{"locale":"en","key":"create_community_failed","arm":"","value":"Couldn't create the community. Check the name and the category."}
+{"locale":"en","key":"community_name_blank","arm":"","value":"Give it a name and choose a category."}
+{"locale":"en","key":"communities_intro","arm":"","value":"Every community, by category. Join yours or create the one that is missing."}
+{"locale":"en","key":"directory_empty","arm":"","value":"Nobody has created a community yet. The first one can be yours."}
+{"locale":"en","key":"choose_category","arm":"","value":"choose a category"}
+{"locale":"en","key":"slug_community","arm":"","value":"community"}
+{"locale":"en","key":"back_communities","arm":"","value":"← communities"}
+{"locale":"en","key":"community_not_found","arm":"","value":"No community at this address."}
+{"locale":"en","key":"owner_label","arm":"","value":"owner"}
+{"locale":"en","key":"join_button","arm":"","value":"join the community"}
+{"locale":"en","key":"leave_button","arm":"","value":"leave the community"}
+{"locale":"en","key":"member_state_label","arm":"","value":"you're a member"}
+{"locale":"en","key":"join_failed","arm":"","value":"Couldn't join the community. Try again."}
+{"locale":"en","key":"members_title","arm":"","value":"members"}
+{"locale":"en","key":"members_empty","arm":"","value":"Nobody has joined yet."}
+{"locale":"en","key":"forum_title","arm":"","value":"forum"}
+{"locale":"en","key":"topics_empty","arm":"","value":"No topics yet. A member can open the first."}
+{"locale":"en","key":"topic_title_label","arm":"","value":"title"}
+{"locale":"en","key":"topic_body_label","arm":"","value":"message"}
+{"locale":"en","key":"post_topic_button","arm":"","value":"post topic"}
+{"locale":"en","key":"topic_failed","arm":"","value":"Couldn't post. Only members open topics."}
+{"locale":"en","key":"topic_blank","arm":"","value":"Give it a title and a message."}
+{"locale":"en","key":"replies_label","arm":"","value":"replies"}
+{"locale":"en","key":"members_only_note","arm":"","value":"Join the community to open a topic."}
+{"locale":"en","key":"topic_by","arm":"","value":"by"}
+{"locale":"en","key":"community_about_label","arm":"","value":"about us"}
+{"locale":"en","key":"community_about_empty","arm":"","value":"This community has no description yet."}
+{"locale":"en","key":"leave_failed","arm":"","value":"Couldn't leave the community. Try again."}
+{"locale":"en","key":"back_community","arm":"","value":"← community"}
+{"locale":"en","key":"topic_not_found","arm":"","value":"No topic at this address: deleted, or never there."}
+{"locale":"en","key":"opened_by","arm":"","value":"opened by"}
+{"locale":"en","key":"replies_title","arm":"","value":"replies"}
+{"locale":"en","key":"replies_empty","arm":"","value":"Nobody has replied yet."}
+{"locale":"en","key":"reply_label","arm":"","value":"your reply"}
+{"locale":"en","key":"reply_placeholder","arm":"","value":"Write your reply…"}
+{"locale":"en","key":"post_reply_button","arm":"","value":"reply"}
+{"locale":"en","key":"reply_blank","arm":"","value":"Write a reply."}
+{"locale":"en","key":"reply_failed","arm":"","value":"Couldn't reply. Only members reply, and with real text."}
+{"locale":"en","key":"members_only_reply","arm":"","value":"Join the community to reply."}
+{"locale":"en","key":"delete_reply_button","arm":"","value":"delete…"}
+{"locale":"en","key":"delete_reply_confirm","arm":"","value":"yes, delete"}
+{"locale":"en","key":"delete_reply_failed","arm":"","value":"Couldn't delete it. Try again."}
+{"locale":"en","key":"slug_testimonials","arm":"","value":"testimonials"}
+{"locale":"en","key":"testimonials_label","arm":"","value":"testimonials"}
+{"locale":"en","key":"see_all_testimonials","arm":"","value":"see all testimonials"}
+{"locale":"en","key":"testimonials_empty","arm":"","value":"Nobody has left a testimonial yet."}
+{"locale":"en","key":"testimonials_teaser_empty","arm":"","value":"No testimonials yet."}
+{"locale":"en","key":"write_testimonial_label","arm":"","value":"write a testimonial"}
+{"locale":"en","key":"testimonial_placeholder","arm":"","value":"Say who this person is to you…"}
+{"locale":"en","key":"send_testimonial_button","arm":"","value":"send testimonial"}
+{"locale":"en","key":"testimonial_blank","arm":"","value":"Write a testimonial before sending."}
+{"locale":"en","key":"testimonial_failed","arm":"","value":"Couldn't send it. Write a real testimonial; only friends write, one per person."}
+{"locale":"en","key":"friends_only_testimonial","arm":"","value":"Only friends write testimonials. Ask to be friends first."}
+{"locale":"en","key":"awaiting_approval_label","arm":"","value":"awaiting approval"}
+{"locale":"en","key":"awaiting_note","arm":"","value":"It shows on the profile only after they approve it."}
+{"locale":"en","key":"withdraw_testimonial_button","arm":"","value":"withdraw…"}
+{"locale":"en","key":"withdraw_testimonial_confirm","arm":"","value":"yes, withdraw"}
+{"locale":"en","key":"withdraw_testimonial_failed","arm":"","value":"Couldn't withdraw it. Try again."}
+{"locale":"en","key":"pending_for_you_label","arm":"","value":"awaiting your approval"}
+{"locale":"en","key":"approve_button","arm":"","value":"approve"}
+{"locale":"en","key":"approve_failed","arm":"","value":"Couldn't approve it. Try again."}
+{"locale":"en","key":"discard_button","arm":"","value":"refuse…"}
+{"locale":"en","key":"discard_confirm","arm":"","value":"yes, refuse"}
+{"locale":"en","key":"discard_failed","arm":"","value":"Couldn't refuse it. Try again."}
+{"locale":"en","key":"delete_testimonial_button","arm":"","value":"delete…"}
+{"locale":"en","key":"delete_testimonial_confirm","arm":"","value":"yes, delete"}
+{"locale":"en","key":"delete_testimonial_failed","arm":"","value":"Couldn't delete it. Try again."}
+{"locale":"en","key":"communities_panel_label","arm":"","value":"communities"}
+{"locale":"en","key":"communities_panel_empty","arm":"","value":"Hasn't joined any community yet."}
+{"locale":"en","key":"pending_testimonials_line","arm":"","value":"testimonials awaiting your approval"}
+{"locale":"en","key":"already_wrote_testimonial","arm":"","value":"You already left a testimonial here. It's one per person."}
+{"locale":"en","key":"slug_edit","arm":"","value":"edit-profile"}
+{"locale":"en","key":"edit_profile_title","arm":"","value":"edit profile"}
+{"locale":"en","key":"edit_note","arm":"","value":"All of this shows on your profile. Leave blank what you'd rather not say; with no name, your username shows."}
+{"locale":"en","key":"name_label","arm":"","value":"name"}
+{"locale":"en","key":"photo_label","arm":"","value":"photo (https link)"}
+{"locale":"en","key":"city_label","arm":"","value":"city"}
+{"locale":"en","key":"country_label","arm":"","value":"country"}
+{"locale":"en","key":"save_button","arm":"","value":"save"}
+{"locale":"en","key":"edit_blank","arm":"","value":"Check the marked fields."}
+{"locale":"en","key":"edit_failed","arm":"","value":"Couldn't save. Check the fields and try again."}
+{"locale":"en","key":"back_my_profile","arm":"","value":"← my profile"}
+{"locale":"en","key":"edit_community_label","arm":"","value":"edit community"}
+{"locale":"en","key":"community_photo_label","arm":"","value":"photo (https link)"}
+{"locale":"en","key":"edit_community_failed","arm":"","value":"Couldn't save the community. Check the fields and try again."}
+{"locale":"en","key":"slug_members","arm":"","value":"members"}
+{"locale":"en","key":"see_all_members","arm":"","value":"see all members"}
+{"locale":"en","key":"nav_search","arm":"","value":"search"}
+{"locale":"en","key":"slug_search","arm":"","value":"search"}
+{"locale":"en","key":"search_title","arm":"","value":"search"}
+{"locale":"en","key":"global_search_label","arm":"","value":"search people and communities"}
+{"locale":"en","key":"global_search_placeholder","arm":"","value":"name, username or community"}
+{"locale":"en","key":"search_hint","arm":"","value":"Type a name, a username or the name of a community. The first 24 of each list show; refine if someone is missing."}
+{"locale":"en","key":"people_results_label","arm":"","value":"people"}
+{"locale":"en","key":"communities_results_label","arm":"","value":"communities"}
+{"locale":"en","key":"people_none","arm":"","value":"No one by that name."}
+{"locale":"en","key":"friends_count","arm":"","value":"{n, plural, =0 {0 friends} one {{n} friend} other {{n} friends}}"}
+{"locale":"en","key":"friends_zero","arm":"","value":"0 friends"}
+{"locale":"en","key":"fans_count","arm":"","value":"{n, plural, =0 {0 fans} one {{n} fan} other {{n} fans}}"}
+{"locale":"en","key":"fans_zero","arm":"","value":"0 fans"}
+{"locale":"en","key":"communities_count","arm":"","value":"{n, plural, =0 {0 communities} one {{n} community} other {{n} communities}}"}
+{"locale":"en","key":"communities_zero","arm":"","value":"0 communities"}
+{"locale":"en","key":"members_count","arm":"","value":"{n, plural, =0 {0 members} one {{n} member} other {{n} members}}"}
+{"locale":"en","key":"members_zero","arm":"","value":"0 members"}
+{"locale":"en","key":"delete_topic_button","arm":"","value":"delete topic…"}
+{"locale":"en","key":"delete_topic_confirm","arm":"","value":"yes, delete the topic"}
+{"locale":"en","key":"delete_topic_failed","arm":"","value":"Couldn't delete the topic."}
+{"locale":"en","key":"saved_line","arm":"","value":"saved"}
+{"locale":"en","key":"fans_title","arm":"","value":"fans"}
+{"locale":"en","key":"fans_empty","arm":"","value":"Nobody is a fan of them yet."}
+{"locale":"en","key":"my_fans_label","arm":"","value":"my fans"}
+{"locale":"en","key":"see_all_fans","arm":"","value":"see all fans"}
+{"locale":"en","key":"my_fans_empty","arm":"","value":"Nobody is your fan yet. Leave some scraps and show up."}
+{"locale":"en","key":"slug_fans","arm":"","value":"fans"}
+{"locale":"en","key":"fan_tile_failed","arm":"","value":"Couldn't do that. You may already be a fan."}
+{"locale":"en","key":"karma_unrated","arm":"","value":"too few ratings yet"}
+{"locale":"en","key":"trust_label","arm":"","value":"trustworthy"}
+{"locale":"en","key":"cool_label","arm":"","value":"cool"}
+{"locale":"en","key":"sexy_label","arm":"","value":"sexy"}
+{"locale":"en","key":"karma_raters","arm":"","value":"{raters, plural, one {({raters} rating)} other {({raters} ratings)}}"}
+{"locale":"en","key":"trust_0","arm":"","value":"○○○"}
+{"locale":"en","key":"trust_1","arm":"","value":"☺○○"}
+{"locale":"en","key":"trust_2","arm":"","value":"☺☺○"}
+{"locale":"en","key":"trust_3","arm":"","value":"☺☺☺"}
+{"locale":"en","key":"cool_0","arm":"","value":"○○○"}
+{"locale":"en","key":"cool_1","arm":"","value":"❄○○"}
+{"locale":"en","key":"cool_2","arm":"","value":"❄❄○"}
+{"locale":"en","key":"cool_3","arm":"","value":"❄❄❄"}
+{"locale":"en","key":"sexy_0","arm":"","value":"○○○"}
+{"locale":"en","key":"sexy_1","arm":"","value":"♥○○"}
+{"locale":"en","key":"sexy_2","arm":"","value":"♥♥○"}
+{"locale":"en","key":"sexy_3","arm":"","value":"♥♥♥"}
+{"locale":"en","key":"karma_mine_none","arm":"","value":"you haven't rated yet"}
+{"locale":"en","key":"karma_mine_label","arm":"","value":"your rating"}
+{"locale":"en","key":"karma_new_label","arm":"","value":"what is this person like to you?"}
+{"locale":"en","key":"karma_level_0","arm":"","value":"not at all"}
+{"locale":"en","key":"karma_level_1","arm":"","value":"a little"}
+{"locale":"en","key":"karma_level_2","arm":"","value":"quite"}
+{"locale":"en","key":"karma_level_3","arm":"","value":"very"}
+{"locale":"en","key":"rate_button","arm":"","value":"rate"}
+{"locale":"en","key":"rate_blank","arm":"","value":"Pick all three."}
+{"locale":"en","key":"rate_failed","arm":"","value":"Couldn't rate. Try again."}
+{"locale":"en","key":"trust_of_three","arm":"","value":"{trust, plural, one {{trust} of 3} other {{trust} of 3}}"}
+{"locale":"en","key":"cool_of_three","arm":"","value":"{cool, plural, one {{cool} of 3} other {{cool} of 3}}"}
+{"locale":"en","key":"sexy_of_three","arm":"","value":"{sexy, plural, one {{sexy} of 3} other {{sexy} of 3}}"}
+{"locale":"en","key":"unrate_button","arm":"","value":"undo rating"}
+{"locale":"en","key":"news_title","arm":"","value":"friends' news"}
+{"locale":"en","key":"news_empty","arm":"","value":"Nothing yet. When your friends leave scraps, write testimonials or join communities, it shows here."}
+{"locale":"en","key":"feed_scrap","arm":"","value":"left a scrap for"}
+{"locale":"en","key":"feed_testimonial","arm":"","value":"wrote a testimonial for"}
+{"locale":"en","key":"feed_membership","arm":"","value":"joined"}
+{"locale":"en","key":"unrate_failed","arm":"","value":"Couldn't undo it. Try again."}
+{"locale":"en","key":"see_all_news","arm":"","value":"see more"}
+{"locale":"en","key":"news_you","arm":"","value":"you"}
+{"locale":"en","key":"slug_news","arm":"","value":"news"}
+{"locale":"en","key":"slug_credits","arm":"","value":"credits"}
+{"locale":"en","key":"credits_title","arm":"","value":"picture credits"}
+{"locale":"en","key":"credits_portraits","arm":"","value":"The people's portraits are randomuser.me's, free to use. The communities' photos come from Wikimedia Commons, each with its author and license:"}
+{"locale":"en","key":"credits_link","arm":"","value":"picture credits"}
+{"locale":"en","key":"credit_title_1","arm":"","value":"Piccolo at filter coffee at Wood St Coffee, Walthamstow"}
+{"locale":"en","key":"credit_title_2","arm":"","value":"Carnaval de Olinda 2019 (Terça) (04)"}
+{"locale":"en","key":"credit_title_3","arm":"","value":"Flamengo Bandeira Maracanã"}
+{"locale":"en","key":"credit_title_4","arm":"","value":"Cinema São Luiz"}
+{"locale":"en","key":"credit_title_5","arm":"","value":"Classic alarm clock 20180513"}
+{"locale":"en","key":"credit_title_6","arm":"","value":"Livreto Legião Urbana (cropped)"}
+{"locale":"en","key":"credit_title_7","arm":"","value":"Mechanical keyboard example"}
+{"locale":"en","key":"credit_title_8","arm":"","value":"Traditional Churrasco at South Brazil"}
+{"locale":"en","key":"credit_title_9","arm":"","value":"Margherita Originale"}
+{"locale":"en","key":"credit_title_10","arm":"","value":"Salar De Uyuni Train (177170457)"}
+{"locale":"en","key":"credit_author_1","arm":"","value":"— Bex Walton,"}
+{"locale":"en","key":"credit_license_1","arm":"","value":"CC BY 2.0"}
+{"locale":"en","key":"credit_author_2","arm":"","value":"— Prefeitura de Olinda,"}
+{"locale":"en","key":"credit_license_2","arm":"","value":"CC BY 2.0"}
+{"locale":"en","key":"credit_author_3","arm":"","value":"— Ivan Hernández from Toronto, Canada,"}
+{"locale":"en","key":"credit_license_3","arm":"","value":"CC BY 2.0"}
+{"locale":"en","key":"credit_author_4","arm":"","value":"— Hilary Shirley Carneiro dos Santos,"}
+{"locale":"en","key":"credit_license_4","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"en","key":"credit_author_5","arm":"","value":"— Santeri Viinamäki,"}
+{"locale":"en","key":"credit_license_5","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"en","key":"credit_author_6","arm":"","value":"— Cassio Sabacão,"}
+{"locale":"en","key":"credit_license_6","arm":"","value":"CC BY 4.0"}
+{"locale":"en","key":"credit_author_7","arm":"","value":"— Thanasis Termitzoglou,"}
+{"locale":"en","key":"credit_license_7","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"en","key":"credit_author_8","arm":"","value":"— GSelau,"}
+{"locale":"en","key":"credit_license_8","arm":"","value":"CC BY-SA 4.0"}
+{"locale":"en","key":"credit_author_9","arm":"","value":"— Mario56,"}
+{"locale":"en","key":"credit_license_9","arm":"","value":"CC BY-SA 3.0"}
+{"locale":"en","key":"credit_author_10","arm":"","value":"— Pedro Henrique Santos,"}
+{"locale":"en","key":"credit_license_10","arm":"","value":"CC BY 3.0"}

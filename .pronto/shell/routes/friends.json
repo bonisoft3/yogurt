@@ -1,0 +1,30 @@
+{
+  "path": "/amigos/:handle",
+  "paths": {
+    "pt-BR": "/amigos/:handle",
+    "en": "/friends/:handle"
+  },
+  "screen": "friends",
+  "nav": {
+    "label": "amigos"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/friends.html",
+    "css": "shell/screens/friends.css"
+  },
+  "slug": "slug_friends",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "validation-error",
+    "empty",
+    "populated-dark"
+  ]
+}

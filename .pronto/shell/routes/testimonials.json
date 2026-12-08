@@ -1,0 +1,34 @@
+{
+  "keep": 2,
+  "path": "/depoimentos/:handle",
+  "paths": {
+    "pt-BR": "/depoimentos/:handle",
+    "en": "/testimonials/:handle"
+  },
+  "screen": "testimonials",
+  "nav": {
+    "label": "depoimentos"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/testimonials.html",
+    "css": "shell/screens/testimonials.css"
+  },
+  "slug": "slug_testimonials",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "friend",
+    "awaiting",
+    "own-page",
+    "validation-error",
+    "empty",
+    "populated-dark"
+  ]
+}

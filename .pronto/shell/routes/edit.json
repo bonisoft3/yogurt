@@ -1,0 +1,32 @@
+{
+  "path": "/editar-perfil",
+  "paths": {
+    "pt-BR": "/editar-perfil",
+    "en": "/edit-profile"
+  },
+  "screen": "edit",
+  "nav": {
+    "label": "editar perfil",
+    "strip": false
+  },
+  "files": {
+    "adapters": [
+      "shell/handlers/editing-text.js"
+    ],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/edit.html",
+    "css": "shell/screens/edit.css"
+  },
+  "slug": "slug_edit",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "validation-error",
+    "populated-dark"
+  ]
+}

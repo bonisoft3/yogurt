@@ -2397,7 +2397,11 @@
   "rawMigrations": [
     {
       "name": "003_rls.sql",
-      "src": "services/database/sql/003_rls.txt"
+      "src": "services/database/sql/003_rls.sql"
+    },
+    {
+      "name": "008_publication.sql",
+      "src": "services/database/baseline/008_publication.sql"
     },
     {
       "name": "041_owner_writes.sql",

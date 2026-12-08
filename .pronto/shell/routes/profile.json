@@ -1,0 +1,36 @@
+{
+  "keep": 2,
+  "path": "/perfil/:handle",
+  "paths": {
+    "pt-BR": "/perfil/:handle",
+    "en": "/profile/:handle"
+  },
+  "screen": "profile",
+  "nav": {
+    "label": "perfil"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/profile.html",
+    "css": "shell/screens/profile.css"
+  },
+  "slug": "slug_profile",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "requested",
+    "pending",
+    "friends",
+    "rated",
+    "own-profile",
+    "validation-error",
+    "empty",
+    "populated-dark"
+  ]
+}

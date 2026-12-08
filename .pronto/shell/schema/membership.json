@@ -1,0 +1,41 @@
+{
+  "durability": "server",
+  "fields": [
+    {
+      "defaulted": true,
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "community_id",
+      "ref": "community",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "user_id",
+      "ref": "app_user",
+      "subject": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "created_at",
+      "type": "timestamp",
+      "required": true
+    }
+  ],
+  "uniques": [
+    {
+      "name": "uq_membership_pair",
+      "cols": [
+        "community_id",
+        "user_id"
+      ]
+    }
+  ]
+}

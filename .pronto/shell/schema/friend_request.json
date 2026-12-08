@@ -1,0 +1,45 @@
+{
+  "durability": "live",
+  "fields": [
+    {
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "from_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "to_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "default": false,
+      "defaulted": true,
+      "name": "accepted",
+      "type": "bool",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "created_at",
+      "type": "timestamp",
+      "required": true
+    }
+  ],
+  "uniques": [
+    {
+      "name": "uq_friend_request_pair",
+      "cols": [
+        "from_id",
+        "to_id"
+      ]
+    }
+  ]
+}

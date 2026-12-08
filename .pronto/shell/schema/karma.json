@@ -1,0 +1,68 @@
+{
+  "durability": "server",
+  "fields": [
+    {
+      "defaulted": true,
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "rater_id",
+      "ref": "app_user",
+      "subject": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "rated_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "bounds": {
+        "intMin": 0,
+        "intMax": 3
+      },
+      "name": "trust",
+      "type": "int32",
+      "required": true
+    },
+    {
+      "bounds": {
+        "intMin": 0,
+        "intMax": 3
+      },
+      "name": "cool",
+      "type": "int32",
+      "required": true
+    },
+    {
+      "bounds": {
+        "intMin": 0,
+        "intMax": 3
+      },
+      "name": "sexy",
+      "type": "int32",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "created_at",
+      "type": "timestamp",
+      "required": true
+    }
+  ],
+  "uniques": [
+    {
+      "name": "uq_karma_pair",
+      "cols": [
+        "rater_id",
+        "rated_id"
+      ]
+    }
+  ]
+}

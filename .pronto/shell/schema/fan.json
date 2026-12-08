@@ -1,0 +1,41 @@
+{
+  "durability": "server",
+  "fields": [
+    {
+      "defaulted": true,
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "fan_id",
+      "ref": "app_user",
+      "subject": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "idol_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "defaulted": true,
+      "name": "created_at",
+      "type": "timestamp",
+      "required": true
+    }
+  ],
+  "uniques": [
+    {
+      "name": "uq_fan_pair",
+      "cols": [
+        "fan_id",
+        "idol_id"
+      ]
+    }
+  ]
+}

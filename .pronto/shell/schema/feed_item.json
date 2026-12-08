@@ -1,0 +1,76 @@
+{
+  "durability": "server",
+  "fields": [
+    {
+      "defaulted": true,
+      "name": "id",
+      "pk": true,
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "reader_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "name": "at",
+      "type": "timestamp",
+      "required": true
+    },
+    {
+      "name": "actor_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": true
+    },
+    {
+      "enum": [
+        "scrap",
+        "testimonial",
+        "membership"
+      ],
+      "name": "kind",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "kind_key",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "about_user_id",
+      "ref": "app_user",
+      "type": "uuid",
+      "required": false
+    },
+    {
+      "name": "about_community_id",
+      "ref": "community",
+      "type": "uuid",
+      "required": false
+    },
+    {
+      "name": "excerpt",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "source_id",
+      "type": "uuid",
+      "required": true
+    }
+  ],
+  "uniques": [
+    {
+      "name": "uq_feed_item",
+      "cols": [
+        "reader_id",
+        "kind",
+        "source_id"
+      ]
+    }
+  ]
+}

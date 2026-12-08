@@ -1,0 +1,18 @@
+{"entity":"AppUser","table":"app_user","mode":"eager","reason":"the strip reads the signed-in person's name from it"}
+{"entity":"Me","table":"me","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"FriendRequestSent","table":"friend_request_sent","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"FriendRequest","table":"friend_request","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Friendship","table":"friendship","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Scrap","table":"scrap","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"TestimonialDraft","table":"testimonial_draft","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"TestimonialPending","table":"testimonial_pending","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Testimonial","table":"testimonial","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Fan","table":"fan","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Karma","table":"karma","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"KarmaSmiley","table":"karma_smiley","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Feed","table":"feed","mode":"eager","reason":"no screen reads it"}
+{"entity":"FeedItem","table":"feed_item","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Community","table":"community","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Membership","table":"membership","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Topic","table":"topic","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}
+{"entity":"Post","table":"post","mode":"lazy","reason":"each active query demands its own subset or complete snapshot"}

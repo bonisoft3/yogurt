@@ -1,0 +1,117 @@
+{"entity":"AppUser","name":"id","type":"uuid","cel":null}
+{"entity":"AppUser","name":"handle","type":"string","cel":"this.size() > 0"}
+{"entity":"AppUser","name":"display_name","type":"string","cel":"this.size() <= 60"}
+{"entity":"AppUser","name":"photo_url","type":"string","cel":"this.matches('^(https://|/pictures/[0-9a-f]{64}\\.(jpg|png|webp)$)') && this.size() <= 2048"}
+{"entity":"AppUser","name":"about","type":"string","cel":"this.size() <= 1000"}
+{"entity":"AppUser","name":"relationship","type":"string","cel":"this in ['rel_unsaid', 'rel_single', 'rel_dating', 'rel_married', 'rel_open', 'rel_complicated']"}
+{"entity":"AppUser","name":"city","type":"string","cel":"this.size() <= 80"}
+{"entity":"AppUser","name":"country","type":"string","cel":"this.size() <= 60"}
+{"entity":"AppUser","name":"birthday","type":"date","cel":null}
+{"entity":"AppUser","name":"passions","type":"string","cel":"this.size() <= 300"}
+{"entity":"AppUser","name":"music","type":"string","cel":"this.size() <= 300"}
+{"entity":"AppUser","name":"movies","type":"string","cel":"this.size() <= 300"}
+{"entity":"AppUser","name":"books","type":"string","cel":"this.size() <= 300"}
+{"entity":"AppUser","name":"created_at","type":"timestamp","cel":null}
+{"entity":"AppUser","name":"search_text","type":"string","cel":null}
+{"entity":"Me","name":"id","type":"uuid","cel":null}
+{"entity":"Me","name":"handle","type":"string","cel":"this.size() > 0"}
+{"entity":"FriendRequestSent","name":"id","type":"uuid","cel":null}
+{"entity":"FriendRequestSent","name":"from_id","type":"uuid","cel":null}
+{"entity":"FriendRequestSent","name":"to_id","type":"uuid","cel":null}
+{"entity":"FriendRequestSent","name":"created_at","type":"timestamp","cel":null}
+{"entity":"FriendRequest","name":"id","type":"uuid","cel":null}
+{"entity":"FriendRequest","name":"from_id","type":"uuid","cel":null}
+{"entity":"FriendRequest","name":"to_id","type":"uuid","cel":null}
+{"entity":"FriendRequest","name":"accepted","type":"bool","cel":null}
+{"entity":"FriendRequest","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Friendship","name":"id","type":"uuid","cel":null}
+{"entity":"Friendship","name":"user_id","type":"uuid","cel":null}
+{"entity":"Friendship","name":"friend_id","type":"uuid","cel":null}
+{"entity":"Friendship","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Scrap","name":"id","type":"uuid","cel":null}
+{"entity":"Scrap","name":"owner_id","type":"uuid","cel":null}
+{"entity":"Scrap","name":"author_id","type":"uuid","cel":null}
+{"entity":"Scrap","name":"body","type":"string","cel":"this.trim().size() > 0 && this.size() <= 1000"}
+{"entity":"Scrap","name":"created_at","type":"timestamp","cel":null}
+{"entity":"TestimonialDraft","name":"id","type":"uuid","cel":null}
+{"entity":"TestimonialDraft","name":"subject_id","type":"uuid","cel":null}
+{"entity":"TestimonialDraft","name":"author_id","type":"uuid","cel":null}
+{"entity":"TestimonialDraft","name":"body","type":"string","cel":"this.trim().size() > 0 && this.size() <= 1500"}
+{"entity":"TestimonialDraft","name":"created_at","type":"timestamp","cel":null}
+{"entity":"TestimonialPending","name":"id","type":"uuid","cel":null}
+{"entity":"TestimonialPending","name":"subject_id","type":"uuid","cel":null}
+{"entity":"TestimonialPending","name":"author_id","type":"uuid","cel":null}
+{"entity":"TestimonialPending","name":"body","type":"string","cel":"this.trim().size() > 0 && this.size() <= 1500"}
+{"entity":"TestimonialPending","name":"approved","type":"bool","cel":null}
+{"entity":"TestimonialPending","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Testimonial","name":"id","type":"uuid","cel":null}
+{"entity":"Testimonial","name":"subject_id","type":"uuid","cel":null}
+{"entity":"Testimonial","name":"author_id","type":"uuid","cel":null}
+{"entity":"Testimonial","name":"body","type":"string","cel":"this.trim().size() > 0 && this.size() <= 1500"}
+{"entity":"Testimonial","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Fan","name":"id","type":"uuid","cel":null}
+{"entity":"Fan","name":"fan_id","type":"uuid","cel":null}
+{"entity":"Fan","name":"idol_id","type":"uuid","cel":null}
+{"entity":"Fan","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Karma","name":"id","type":"uuid","cel":null}
+{"entity":"Karma","name":"rater_id","type":"uuid","cel":null}
+{"entity":"Karma","name":"rated_id","type":"uuid","cel":null}
+{"entity":"Karma","name":"trust","type":"int32","cel":"this >= 0 && this <= 3"}
+{"entity":"Karma","name":"cool","type":"int32","cel":"this >= 0 && this <= 3"}
+{"entity":"Karma","name":"sexy","type":"int32","cel":"this >= 0 && this <= 3"}
+{"entity":"Karma","name":"created_at","type":"timestamp","cel":null}
+{"entity":"KarmaSmiley","name":"id","type":"uuid","cel":null}
+{"entity":"KarmaSmiley","name":"rated_id","type":"uuid","cel":null}
+{"entity":"KarmaSmiley","name":"trust","type":"int32","cel":"this >= 0 && this <= 3"}
+{"entity":"KarmaSmiley","name":"cool","type":"int32","cel":"this >= 0 && this <= 3"}
+{"entity":"KarmaSmiley","name":"sexy","type":"int32","cel":"this >= 0 && this <= 3"}
+{"entity":"KarmaSmiley","name":"raters","type":"int32","cel":"this >= 3"}
+{"entity":"KarmaSmiley","name":"trust_key","type":"string","cel":null}
+{"entity":"KarmaSmiley","name":"cool_key","type":"string","cel":null}
+{"entity":"KarmaSmiley","name":"sexy_key","type":"string","cel":null}
+{"entity":"KarmaSmiley","name":"updated_at","type":"timestamp","cel":null}
+{"entity":"Feed","name":"id","type":"uuid","cel":null}
+{"entity":"Feed","name":"at","type":"timestamp","cel":null}
+{"entity":"Feed","name":"actor_id","type":"uuid","cel":null}
+{"entity":"Feed","name":"kind","type":"string","cel":"this in ['scrap', 'testimonial', 'membership']"}
+{"entity":"Feed","name":"kind_key","type":"string","cel":null}
+{"entity":"Feed","name":"about_user_id","type":"uuid","cel":null}
+{"entity":"Feed","name":"about_community_id","type":"uuid","cel":null}
+{"entity":"Feed","name":"excerpt","type":"string","cel":null}
+{"entity":"Feed","name":"source_id","type":"uuid","cel":null}
+{"entity":"FeedItem","name":"id","type":"uuid","cel":null}
+{"entity":"FeedItem","name":"reader_id","type":"uuid","cel":null}
+{"entity":"FeedItem","name":"at","type":"timestamp","cel":null}
+{"entity":"FeedItem","name":"actor_id","type":"uuid","cel":null}
+{"entity":"FeedItem","name":"kind","type":"string","cel":"this in ['scrap', 'testimonial', 'membership']"}
+{"entity":"FeedItem","name":"kind_key","type":"string","cel":null}
+{"entity":"FeedItem","name":"about_user_id","type":"uuid","cel":null}
+{"entity":"FeedItem","name":"about_community_id","type":"uuid","cel":null}
+{"entity":"FeedItem","name":"excerpt","type":"string","cel":null}
+{"entity":"FeedItem","name":"source_id","type":"uuid","cel":null}
+{"entity":"Community","name":"id","type":"uuid","cel":null}
+{"entity":"Community","name":"name","type":"string","cel":"this.trim().size() > 0 && this.size() <= 80"}
+{"entity":"Community","name":"description","type":"string","cel":"this.size() <= 1000"}
+{"entity":"Community","name":"category","type":"string","cel":"this in ['cat_humor', 'cat_music', 'cat_movies', 'cat_food', 'cat_tech', 'cat_sports', 'cat_travel', 'cat_cities', 'cat_school', 'cat_other']"}
+{"entity":"Community","name":"owner_id","type":"uuid","cel":null}
+{"entity":"Community","name":"photo_url","type":"string","cel":"this.matches('^(https://|/pictures/[0-9a-f]{64}\\.(jpg|png|webp)$)') && this.size() <= 2048"}
+{"entity":"Community","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Membership","name":"id","type":"uuid","cel":null}
+{"entity":"Membership","name":"community_id","type":"uuid","cel":null}
+{"entity":"Membership","name":"user_id","type":"uuid","cel":null}
+{"entity":"Membership","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Search","name":"id","type":"string","cel":"this.size() <= 12"}
+{"entity":"Search","name":"q","type":"string","cel":"this.size() <= 80"}
+{"entity":"CommunitySearch","name":"id","type":"string","cel":"this.size() <= 12"}
+{"entity":"CommunitySearch","name":"q","type":"string","cel":"this.size() <= 80"}
+{"entity":"Topic","name":"id","type":"uuid","cel":null}
+{"entity":"Topic","name":"community_id","type":"uuid","cel":null}
+{"entity":"Topic","name":"author_id","type":"uuid","cel":null}
+{"entity":"Topic","name":"title","type":"string","cel":"this.trim().size() > 0 && this.size() <= 120"}
+{"entity":"Topic","name":"body","type":"string","cel":"this.trim().size() > 0 && this.size() <= 4000"}
+{"entity":"Topic","name":"created_at","type":"timestamp","cel":null}
+{"entity":"Post","name":"id","type":"uuid","cel":null}
+{"entity":"Post","name":"topic_id","type":"uuid","cel":null}
+{"entity":"Post","name":"author_id","type":"uuid","cel":null}
+{"entity":"Post","name":"body","type":"string","cel":"this.trim().size() > 0 && this.size() <= 4000"}
+{"entity":"Post","name":"created_at","type":"timestamp","cel":null}

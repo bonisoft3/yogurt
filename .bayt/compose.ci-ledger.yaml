@@ -49,6 +49,7 @@ services:
         yogurt-caddy_srcs: service:yogurt-caddy_srcs
         yogurt-served-source_srcs: service:yogurt-served-source_srcs
         yogurt-database_srcs: service:yogurt-database_srcs
+        yogurt-migrate_srcs: service:yogurt-migrate_srcs
         yogurt-auth_srcs: service:yogurt-auth_srcs
         yogurt-setup_srcs: service:yogurt-setup_srcs
         bayt: >-
@@ -161,6 +162,7 @@ services:
         yogurt-caddy_bayt: service:yogurt-caddy_bayt
         yogurt-served-source_bayt: service:yogurt-served-source_bayt
         yogurt-database_bayt: service:yogurt-database_bayt
+        yogurt-migrate_bayt: service:yogurt-migrate_bayt
         yogurt-auth_bayt: service:yogurt-auth_bayt
         yogurt-setup_bayt: service:yogurt-setup_bayt
       context: ".."

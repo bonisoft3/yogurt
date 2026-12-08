@@ -1,0 +1,30 @@
+{
+  "path": "/membros/:id",
+  "paths": {
+    "pt-BR": "/membros/:id",
+    "en": "/members/:id"
+  },
+  "screen": "members",
+  "nav": {
+    "label": "membros"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/members.html",
+    "css": "shell/screens/members.css"
+  },
+  "slug": "slug_members",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "validation-error",
+    "empty",
+    "populated-dark"
+  ]
+}

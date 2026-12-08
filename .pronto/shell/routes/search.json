@@ -1,0 +1,32 @@
+{
+  "path": "/buscar",
+  "paths": {
+    "pt-BR": "/buscar",
+    "en": "/search"
+  },
+  "screen": "search",
+  "nav": {
+    "key": "nav_search",
+    "label": "buscar"
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/search.html",
+    "css": "shell/screens/search.css"
+  },
+  "slug": "slug_search",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "searching",
+    "search-none",
+    "validation-error",
+    "populated-dark"
+  ]
+}

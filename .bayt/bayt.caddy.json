@@ -71,7 +71,7 @@
       "watch": [
         {
           "action": "sync+restart",
-          "path": "../docker/Caddyfile",
+          "path": "../.pronto/docker/Caddyfile",
           "target": "/etc/caddy/Caddyfile"
         },
         {
@@ -101,13 +101,173 @@
         },
         {
           "action": "rebuild",
-          "path": "../shell/shell.yaml",
-          "target": "/srv/shell/shell.yaml"
+          "path": "../.pronto/shell/index.json",
+          "target": "/srv/.pronto/shell/index.json"
         },
         {
           "action": "rebuild",
-          "path": "../shell/shell.json",
-          "target": "/srv/shell/shell.json"
+          "path": "../.pronto/shell/schema/app_user.json",
+          "target": "/srv/.pronto/shell/schema/app_user.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/community.json",
+          "target": "/srv/.pronto/shell/schema/community.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/community_search.json",
+          "target": "/srv/.pronto/shell/schema/community_search.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/fan.json",
+          "target": "/srv/.pronto/shell/schema/fan.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/feed_item.json",
+          "target": "/srv/.pronto/shell/schema/feed_item.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/friend_request.json",
+          "target": "/srv/.pronto/shell/schema/friend_request.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/friend_request_sent.json",
+          "target": "/srv/.pronto/shell/schema/friend_request_sent.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/friendship.json",
+          "target": "/srv/.pronto/shell/schema/friendship.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/karma.json",
+          "target": "/srv/.pronto/shell/schema/karma.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/karma_smiley.json",
+          "target": "/srv/.pronto/shell/schema/karma_smiley.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/me.json",
+          "target": "/srv/.pronto/shell/schema/me.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/membership.json",
+          "target": "/srv/.pronto/shell/schema/membership.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/post.json",
+          "target": "/srv/.pronto/shell/schema/post.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/scrap.json",
+          "target": "/srv/.pronto/shell/schema/scrap.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/search.json",
+          "target": "/srv/.pronto/shell/schema/search.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/testimonial.json",
+          "target": "/srv/.pronto/shell/schema/testimonial.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/testimonial_draft.json",
+          "target": "/srv/.pronto/shell/schema/testimonial_draft.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/testimonial_pending.json",
+          "target": "/srv/.pronto/shell/schema/testimonial_pending.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/schema/topic.json",
+          "target": "/srv/.pronto/shell/schema/topic.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/home.json",
+          "target": "/srv/.pronto/shell/routes/home.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/profile.json",
+          "target": "/srv/.pronto/shell/routes/profile.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/scrapbook.json",
+          "target": "/srv/.pronto/shell/routes/scrapbook.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/communities.json",
+          "target": "/srv/.pronto/shell/routes/communities.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/community.json",
+          "target": "/srv/.pronto/shell/routes/community.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/topic.json",
+          "target": "/srv/.pronto/shell/routes/topic.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/testimonials.json",
+          "target": "/srv/.pronto/shell/routes/testimonials.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/edit.json",
+          "target": "/srv/.pronto/shell/routes/edit.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/members.json",
+          "target": "/srv/.pronto/shell/routes/members.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/search.json",
+          "target": "/srv/.pronto/shell/routes/search.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/friends.json",
+          "target": "/srv/.pronto/shell/routes/friends.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/credits.json",
+          "target": "/srv/.pronto/shell/routes/credits.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/news.json",
+          "target": "/srv/.pronto/shell/routes/news.json"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/shell/routes/fans.json",
+          "target": "/srv/.pronto/shell/routes/fans.json"
         },
         {
           "action": "rebuild",
@@ -301,8 +461,18 @@
         },
         {
           "action": "rebuild",
-          "path": "../ir/card.css",
-          "target": "/srv/docs/ir/card.css"
+          "path": "../.pronto/ir/card.css",
+          "target": "/srv/docs/.pronto/ir/card.css"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/ir/cards.js",
+          "target": "/srv/docs/.pronto/ir/cards.js"
+        },
+        {
+          "action": "rebuild",
+          "path": "../.pronto/ir/cards.json",
+          "target": "/srv/docs/.pronto/ir/cards.json"
         },
         {
           "action": "rebuild",
@@ -316,73 +486,73 @@
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-app.svg",
-          "target": "/srv/docs/ir/neighbourhood-app.svg"
+          "path": "../.pronto/ir/neighbourhood-app.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-app.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-communities.svg",
-          "target": "/srv/docs/ir/neighbourhood-communities.svg"
+          "path": "../.pronto/ir/neighbourhood-communities.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-communities.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-community.svg",
-          "target": "/srv/docs/ir/neighbourhood-community.svg"
+          "path": "../.pronto/ir/neighbourhood-community.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-community.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-edit.svg",
-          "target": "/srv/docs/ir/neighbourhood-edit.svg"
+          "path": "../.pronto/ir/neighbourhood-edit.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-edit.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-fans.svg",
-          "target": "/srv/docs/ir/neighbourhood-fans.svg"
+          "path": "../.pronto/ir/neighbourhood-fans.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-fans.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-friends.svg",
-          "target": "/srv/docs/ir/neighbourhood-friends.svg"
+          "path": "../.pronto/ir/neighbourhood-friends.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-friends.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-home.svg",
-          "target": "/srv/docs/ir/neighbourhood-home.svg"
+          "path": "../.pronto/ir/neighbourhood-home.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-home.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-members.svg",
-          "target": "/srv/docs/ir/neighbourhood-members.svg"
+          "path": "../.pronto/ir/neighbourhood-members.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-members.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-news.svg",
-          "target": "/srv/docs/ir/neighbourhood-news.svg"
+          "path": "../.pronto/ir/neighbourhood-news.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-news.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-profile.svg",
-          "target": "/srv/docs/ir/neighbourhood-profile.svg"
+          "path": "../.pronto/ir/neighbourhood-profile.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-profile.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-scrapbook.svg",
-          "target": "/srv/docs/ir/neighbourhood-scrapbook.svg"
+          "path": "../.pronto/ir/neighbourhood-scrapbook.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-scrapbook.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-search.svg",
-          "target": "/srv/docs/ir/neighbourhood-search.svg"
+          "path": "../.pronto/ir/neighbourhood-search.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-search.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-testimonials.svg",
-          "target": "/srv/docs/ir/neighbourhood-testimonials.svg"
+          "path": "../.pronto/ir/neighbourhood-testimonials.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-testimonials.svg"
         },
         {
           "action": "rebuild",
-          "path": "../ir/neighbourhood-topic.svg",
-          "target": "/srv/docs/ir/neighbourhood-topic.svg"
+          "path": "../.pronto/ir/neighbourhood-topic.svg",
+          "target": "/srv/docs/.pronto/ir/neighbourhood-topic.svg"
         },
         {
           "action": "rebuild",
@@ -675,7 +845,7 @@
       {
         "from": null,
         "srcs": [
-          "docker/Caddyfile"
+          ".pronto/docker/Caddyfile"
         ],
         "dst": "/etc/caddy/Caddyfile",
         "link": true,
@@ -773,7 +943,7 @@
     "cmd": null
   },
   "entrypoint": {
-    "do": "let origin = ($env.ORIGIN? | default \"\"); let h = ($origin | str replace -r '^https?://' ''); if ($h == $origin) or ($h | is-empty) or ($h !~ '^[A-Za-z0-9.:-]+$') { print -e $\"ORIGIN '($origin)' is no origin: set it to the scheme and host readers reach the door at, as https://app.example\"; exit 1 }; let p = (if ($h | str contains \":\") { $h | split row \":\" | last } else { \"8443\" }); let tls_port = (if (($env.CADDY_TLS_HOST_PORT? | default \"\") != \"\") { $env.CADDY_TLS_HOST_PORT } else { $p }); let work = ($env.BAYT_LOCAL_WORK_DIR? | default $nu.temp-dir); let cdir = ($work | path join $\"caddy-($nu.pid)-(random int 1000..9999)\"); mkdir ($cdir | path join \"data\") ($cdir | path join \"config\"); let env_file = ($cdir | path join \"env\"); let certs = (($env.CADDY_CERT_DIR? | default \".certs\") | path expand | str replace -a (char -u 5c) '/'); let served_dir = ($env.BAYT_LOCAL_SERVED_DIR? | default \"\"); let is_local = (($served_dir != \"\") and (($served_dir | path join \"srv\") | path exists)); let cfg_src = (if $is_local { 'docker/Caddyfile' } else { ($env.CADDY_CONFIG_FILE? | default (if ('docker/Caddyfile' | path exists) { 'docker/Caddyfile' } else { \"/etc/caddy/Caddyfile\" })) }); mut env_lines = [$\"CADDY_TLS_HOST_PORT=($tls_port)\"]; mut extra_env = { XDG_DATA_HOME: ($env.CADDY_DATA_HOME? | default ($cdir | path join \"data\")), XDG_CONFIG_HOME: ($cdir | path join \"config\"), CADDY_TLS_HOST_PORT: $tls_port }; if $is_local { let served_fwd = ($served_dir | path expand | str replace -a (char -u 5c) '/'); let srv_root = $\"($served_fwd)/srv\"; let omni_root = $\"($served_fwd)/omnishell\"; $env_lines = ($env_lines | append [$\"CADDY_DOOR_PORT=($tls_port)\" $\"PRONTO_SRV_ROOT=($srv_root)\" $\"PRONTO_OMNISHELL_ROOT=($omni_root)\"]); $extra_env = ($extra_env | merge { CADDY_DOOR_PORT: $tls_port, PRONTO_SRV_ROOT: $srv_root, PRONTO_OMNISHELL_ROOT: $omni_root }) }; if (($certs | path join \"localhost.pem\") | path exists) { let tv = $\"($certs)/localhost.pem ($certs)/localhost-key.pem\"; $env_lines = ($env_lines | append $\"CADDY_TLS=($tv)\"); $extra_env = ($extra_env | merge { CADDY_TLS: $tv }) }; let sfile = ($env.CADDY_SCRIPTS_FILE? | default (if (($env.BAYT_LOCAL_SERVED_DIR? | default \"\") != \"\") { ($env.BAYT_LOCAL_SERVED_DIR | path join \"caddy/release-scripts\") } else { \"/etc/caddy/release-scripts\" })); let rel = (if ($sfile | path exists) { open --raw $sfile | str trim } else { \"\" }); $env_lines = ($env_lines | append $\"PRONTO_RELEASE_SCRIPTS=($rel)\"); $extra_env = ($extra_env | merge { PRONTO_RELEASE_SCRIPTS: $rel }); ($env_lines | str join (char nl)) + (char nl) | save -f $env_file; def roots [v: any] { match ($v | describe | str replace -r '<.*' '') { \"record\" => { $v | items {|k, x| if $k == \"root\" and ($x | describe) == \"string\" { [$x] } else { roots $x } } | flatten }, \"list\" | \"table\" => { $v | each {|x| roots $x } | flatten }, _ => [] } }; with-env $extra_env { let adapted = (^caddy adapt --envfile $env_file --config $cfg_src --adapter caddyfile); for r in (roots ($adapted | from json | get -o apps.http) | uniq) { if ($r | path exists) { do { cd $r; glob \"**/*\" --no-dir } | where ($it | path type) == \"file\" and (not ($it | str ends-with \".etag\")) | each {|f| let etag = $\"($f).etag\"; if (not ($etag | path exists)) { let d = (open --raw $f | hash sha256); ((char dquote) + $d + (char dquote)) | save --raw -f $etag } } | ignore } }; exec caddy run --envfile $env_file --config $cfg_src --adapter caddyfile }",
+    "do": "let origin = ($env.ORIGIN? | default \"\"); let h = ($origin | str replace -r '^https?://' ''); if ($h == $origin) or ($h | is-empty) or ($h !~ '^[A-Za-z0-9.:-]+$') { print -e $\"ORIGIN '($origin)' is no origin: set it to the scheme and host readers reach the door at, as https://app.example\"; exit 1 }; let p = (if ($h | str contains \":\") { $h | split row \":\" | last } else { \"8443\" }); let tls_port = (if (($env.CADDY_TLS_HOST_PORT? | default \"\") != \"\") { $env.CADDY_TLS_HOST_PORT } else { $p }); let work = ($env.BAYT_LOCAL_WORK_DIR? | default $nu.temp-dir); let cdir = ($work | path join $\"caddy-($nu.pid)-(random int 1000..9999)\"); mkdir ($cdir | path join \"data\") ($cdir | path join \"config\"); let env_file = ($cdir | path join \"env\"); let certs = (($env.CADDY_CERT_DIR? | default \".certs\") | path expand | str replace -a (char -u 5c) '/'); let served_dir = ($env.BAYT_LOCAL_SERVED_DIR? | default \"\"); let is_local = (($served_dir != \"\") and (($served_dir | path join \"srv\") | path exists)); let cfg_src = (if $is_local { '.pronto/docker/Caddyfile' } else { ($env.CADDY_CONFIG_FILE? | default (if ('.pronto/docker/Caddyfile' | path exists) { '.pronto/docker/Caddyfile' } else { \"/etc/caddy/Caddyfile\" })) }); mut env_lines = [$\"CADDY_TLS_HOST_PORT=($tls_port)\"]; mut extra_env = { XDG_DATA_HOME: ($env.CADDY_DATA_HOME? | default ($cdir | path join \"data\")), XDG_CONFIG_HOME: ($cdir | path join \"config\"), CADDY_TLS_HOST_PORT: $tls_port }; if $is_local { let served_fwd = ($served_dir | path expand | str replace -a (char -u 5c) '/'); let srv_root = $\"($served_fwd)/srv\"; let omni_root = $\"($served_fwd)/omnishell\"; $env_lines = ($env_lines | append [$\"CADDY_DOOR_PORT=($tls_port)\" $\"PRONTO_SRV_ROOT=($srv_root)\" $\"PRONTO_OMNISHELL_ROOT=($omni_root)\"]); $extra_env = ($extra_env | merge { CADDY_DOOR_PORT: $tls_port, PRONTO_SRV_ROOT: $srv_root, PRONTO_OMNISHELL_ROOT: $omni_root }) }; if (($certs | path join \"localhost.pem\") | path exists) { let tv = $\"($certs)/localhost.pem ($certs)/localhost-key.pem\"; $env_lines = ($env_lines | append $\"CADDY_TLS=($tv)\"); $extra_env = ($extra_env | merge { CADDY_TLS: $tv }) }; let sfile = ($env.CADDY_SCRIPTS_FILE? | default (if (($env.BAYT_LOCAL_SERVED_DIR? | default \"\") != \"\") { ($env.BAYT_LOCAL_SERVED_DIR | path join \"caddy/release-scripts\") } else { \"/etc/caddy/release-scripts\" })); let rel = (if ($sfile | path exists) { open --raw $sfile | str trim } else { \"\" }); $env_lines = ($env_lines | append $\"PRONTO_RELEASE_SCRIPTS=($rel)\"); $extra_env = ($extra_env | merge { PRONTO_RELEASE_SCRIPTS: $rel }); ($env_lines | str join (char nl)) + (char nl) | save -f $env_file; def roots [v: any] { match ($v | describe | str replace -r '<.*' '') { \"record\" => { $v | items {|k, x| if $k == \"root\" and ($x | describe) == \"string\" { [$x] } else { roots $x } } | flatten }, \"list\" | \"table\" => { $v | each {|x| roots $x } | flatten }, _ => [] } }; with-env $extra_env { let adapted = (^caddy adapt --envfile $env_file --config $cfg_src --adapter caddyfile); for r in (roots ($adapted | from json | get -o apps.http) | uniq) { if ($r | path exists) { do { cd $r; glob \"**/*\" --no-dir } | where ($it | path type) == \"file\" and (not ($it | str ends-with \".etag\")) | each {|f| let etag = $\"($f).etag\"; if (not ($etag | path exists)) { let d = (open --raw $f | hash sha256); ((char dquote) + $d + (char dquote)) | save --raw -f $etag } } | ignore } }; exec caddy run --envfile $env_file --config $cfg_src --adapter caddyfile }",
     "dockerfile": {
       "do": "case \"${ORIGIN#http://}\" in \"$ORIGIN\") h=${ORIGIN#https://};; *) h=${ORIGIN#http://};; esac; case \"$h\" in \"$ORIGIN\"|\"\"|*[!A-Za-z0-9.:-]*) echo \"ORIGIN '$ORIGIN' is no origin: set it to the scheme and host readers reach the door at, as https://app.example\" >&2; exit 1;; esac; : > /etc/caddy/env; case \"$h\" in *:*) _p=${h##*:};; *) _p=8443;; esac; export CADDY_TLS_HOST_PORT=\"${CADDY_TLS_HOST_PORT:-$_p}\"; printf 'CADDY_TLS_HOST_PORT=%s\\n' \"$CADDY_TLS_HOST_PORT\" >> /etc/caddy/env; if [ -f /certs/localhost.pem ]; then export CADDY_TLS='/certs/localhost.pem /certs/localhost-key.pem'; printf 'CADDY_TLS=%s\\n' \"$CADDY_TLS\" >> /etc/caddy/env; fi; PRONTO_RELEASE_SCRIPTS=$(cat /etc/caddy/release-scripts); export PRONTO_RELEASE_SCRIPTS; printf 'PRONTO_RELEASE_SCRIPTS=%s\\n' \"$PRONTO_RELEASE_SCRIPTS\" >> /etc/caddy/env; set -e -o pipefail; roots=$(caddy adapt --envfile /etc/caddy/env --config /etc/caddy/Caddyfile --adapter caddyfile | awk '{ while (match($0, /\"root\":\"[^\"]*\"/)) { print substr($0, RSTART + 8, RLENGTH - 9); $0 = substr($0, RSTART + RLENGTH) } }' | sort -u); if [ -n \"$roots\" ]; then find $roots -type f ! -name '*.etag' -exec sh -c 'set -e; q=$1; shift; for f do h=$(sha256sum < \"$f\"); printf \"$q%s$q\" \"${h%% *}\" > \"$f.etag\"; done' sh '\"' {} +; fi; exec caddy run --envfile /etc/caddy/env --config /etc/caddy/Caddyfile --adapter caddyfile",
       "shell": "sh"
@@ -855,7 +1025,7 @@
   "activate": "",
   "srcs": {
     "globs": [
-      "docker/Caddyfile"
+      ".pronto/docker/Caddyfile"
     ],
     "exclude": []
   },
@@ -904,6 +1074,7 @@
         "./.bayt/compose.crud.yaml",
         "./.bayt/compose.served.yaml",
         "./.bayt/compose.database.yaml",
+        "./.bayt/compose.migrate.yaml",
         "./.bayt/compose.served-source.yaml"
       ]
     },
@@ -936,6 +1107,7 @@
         "./.bayt/compose.crud.yaml",
         "./.bayt/compose.served.yaml",
         "./.bayt/compose.database.yaml",
+        "./.bayt/compose.migrate.yaml",
         "./.bayt/compose.served-source.yaml"
       ]
     },
@@ -950,7 +1122,7 @@
       },
       "outs": {
         "globs": [
-          "docker/Caddyfile"
+          ".pronto/docker/Caddyfile"
         ],
         "exclude": []
       },
@@ -970,6 +1142,7 @@
         "./.bayt/compose.crud.yaml",
         "./.bayt/compose.served.yaml",
         "./.bayt/compose.database.yaml",
+        "./.bayt/compose.migrate.yaml",
         "./.bayt/compose.served-source.yaml"
       ]
     }
@@ -994,6 +1167,7 @@
     "./.bayt/compose.crud.yaml",
     "./.bayt/compose.served.yaml",
     "./.bayt/compose.database.yaml",
+    "./.bayt/compose.migrate.yaml",
     "./.bayt/compose.served-source.yaml"
   ],
   "chainedDeps": [

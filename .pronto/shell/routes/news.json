@@ -1,0 +1,30 @@
+{
+  "path": "/novidades",
+  "paths": {
+    "pt-BR": "/novidades",
+    "en": "/news"
+  },
+  "screen": "news",
+  "nav": {
+    "label": "novidades",
+    "strip": false
+  },
+  "files": {
+    "adapters": [],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/news.html",
+    "css": "shell/screens/news.css"
+  },
+  "slug": "slug_news",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "empty",
+    "populated-dark"
+  ]
+}

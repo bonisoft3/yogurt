@@ -4,6 +4,7 @@ services:
     build:
       additional_contexts:
         yogurt-database: service:yogurt-database
+        yogurt-migrate: service:yogurt-migrate
       context: ".."
       dockerfile: .bayt/Dockerfile.crud
       target: crud
@@ -18,6 +19,8 @@ services:
       yogurt-database:
         condition: service_healthy
         restart: true
+      yogurt-migrate:
+        condition: service_completed_successfully
     environment:
       PGRST_DB_URI: >-
         postgres://authenticator:${AUTHENTICATOR_PASSWORD:-dev-authenticator-password}@database:5432/${POSTGRES_DB:-yogurt}
@@ -49,6 +52,7 @@ services:
     build:
       additional_contexts:
         yogurt-database_bayt: service:yogurt-database_bayt
+        yogurt-migrate_bayt: service:yogurt-migrate_bayt
       context: ".."
       dockerfile: .bayt/Dockerfile.crud
       target: crud_bayt

@@ -1,0 +1,11 @@
+{"path":"shell/shared/chrome.css","token":"--shell-nav-radius"}
+{"path":"shell/shared/chrome.css","token":"--shell-nav-hover-bg"}
+{"path":"shell/shared/chrome.css","token":"--shell-nav-active-bg"}
+{"path":"shell/shared/chrome.css","token":"--shell-nav-active-shadow"}
+{"path":"shell/shared/chrome.css","token":"--shell-nav-link-pad-x"}
+{"path":"shell/shared/chrome.css","token":"--shell-nav-link-pad-y"}
+{"path":"shell/shared/chrome.css","token":"--shell-nav-me-pad"}
+{"path":"shell/shared/chrome.css","token":"--shell-nav-me-rule"}
+{"path":"shell/shared/chrome.css","token":"--gate-split"}
+{"path":"shell/shared/chrome.css","token":"--gate-form"}
+{"path":"shell/shared/chrome.css","token":"--gate-gutter"}

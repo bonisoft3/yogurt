@@ -1,0 +1,224 @@
+{"diagram":1,"id":"login","label":"terminal door","shape":"circle","name":null,"kind":null}
+{"diagram":1,"id":"auth","label":"auth (service)","shape":"subroutine","name":"auth","kind":"service"}
+{"diagram":1,"id":"AppUser","label":"AppUser (server)","shape":"cylinder","name":"AppUser","kind":"server"}
+{"diagram":1,"id":"Me","label":"Me (live)","shape":"cylinder","name":"Me","kind":"live"}
+{"diagram":1,"id":"home","label":"home (screen)","shape":"square","name":"home","kind":"screen"}
+{"diagram":1,"id":"Friendship","label":"Friendship (live)","shape":"cylinder","name":"Friendship","kind":"live"}
+{"diagram":1,"id":"Fan","label":"Fan (server)","shape":"cylinder","name":"Fan","kind":"server"}
+{"diagram":1,"id":"Membership","label":"Membership (server)","shape":"cylinder","name":"Membership","kind":"server"}
+{"diagram":1,"id":"profile","label":"profile (screen)","shape":"square","name":"profile","kind":"screen"}
+{"diagram":1,"id":"FriendRequestSent","label":"FriendRequestSent (live)","shape":"cylinder","name":"FriendRequestSent","kind":"live"}
+{"diagram":1,"id":"FriendRequest","label":"FriendRequest (live)","shape":"cylinder","name":"FriendRequest","kind":"live"}
+{"diagram":1,"id":"scrapbook","label":"scrapbook (screen)","shape":"square","name":"scrapbook","kind":"screen"}
+{"diagram":1,"id":"Scrap","label":"Scrap (server)","shape":"cylinder","name":"Scrap","kind":"server"}
+{"diagram":1,"id":"TestimonialDraft","label":"TestimonialDraft (live)","shape":"cylinder","name":"TestimonialDraft","kind":"live"}
+{"diagram":1,"id":"TestimonialPending","label":"TestimonialPending (live)","shape":"cylinder","name":"TestimonialPending","kind":"live"}
+{"diagram":1,"id":"Testimonial","label":"Testimonial (live)","shape":"cylinder","name":"Testimonial","kind":"live"}
+{"diagram":1,"id":"Karma","label":"Karma (server)","shape":"cylinder","name":"Karma","kind":"server"}
+{"diagram":1,"id":"KarmaSmiley","label":"KarmaSmiley (live)","shape":"cylinder","name":"KarmaSmiley","kind":"live"}
+{"diagram":1,"id":"communities","label":"communities (screen)","shape":"square","name":"communities","kind":"screen"}
+{"diagram":1,"id":"Community","label":"Community (server)","shape":"cylinder","name":"Community","kind":"server"}
+{"diagram":1,"id":"CommunitySearch","label":"CommunitySearch (tab)","shape":"cylinder","name":"CommunitySearch","kind":"tab"}
+{"diagram":1,"id":"Search","label":"Search (tab)","shape":"cylinder","name":"Search","kind":"tab"}
+{"diagram":1,"id":"search","label":"search (screen)","shape":"square","name":"search","kind":"screen"}
+{"diagram":1,"id":"community","label":"community (screen)","shape":"square","name":"community","kind":"screen"}
+{"diagram":1,"id":"Topic","label":"Topic (server)","shape":"cylinder","name":"Topic","kind":"server"}
+{"diagram":1,"id":"topic","label":"topic (screen)","shape":"square","name":"topic","kind":"screen"}
+{"diagram":1,"id":"Post","label":"Post (server)","shape":"cylinder","name":"Post","kind":"server"}
+{"diagram":1,"id":"testimonials","label":"testimonials (screen)","shape":"square","name":"testimonials","kind":"screen"}
+{"diagram":1,"id":"edit","label":"edit (screen)","shape":"square","name":"edit","kind":"screen"}
+{"diagram":1,"id":"members","label":"members (screen)","shape":"square","name":"members","kind":"screen"}
+{"diagram":2,"id":"a1","label":"terminal door","shape":"circle","name":null,"kind":null}
+{"diagram":2,"id":"a2","label":"passkey or guest","shape":"diamond","name":null,"kind":null}
+{"diagram":2,"id":"auth","label":"auth (service)","shape":"subroutine","name":"auth","kind":"service"}
+{"diagram":2,"id":"AppUser","label":"AppUser","shape":"cylinder","name":null,"kind":null}
+{"diagram":2,"id":"Me","label":"Me","shape":"cylinder","name":null,"kind":null}
+{"diagram":2,"id":"home","label":"home","shape":"square","name":null,"kind":null}
+{"diagram":3,"id":"a","label":"reader taps adicionar como amigo","shape":"square","name":null,"kind":null}
+{"diagram":3,"id":"b","label":"insert friend_request_sent, from_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":3,"id":"FriendRequestSent","label":"FriendRequestSent","shape":"cylinder","name":null,"kind":null}
+{"diagram":3,"id":"FriendRequest","label":"FriendRequest","shape":"cylinder","name":null,"kind":null}
+{"diagram":3,"id":"profile","label":"profile: requested","shape":"square","name":null,"kind":null}
+{"diagram":3,"id":"theirs","label":"their profile of me: pending","shape":"square","name":null,"kind":null}
+{"diagram":4,"id":"a","label":"reader taps cancelar pedido","shape":"square","name":null,"kind":null}
+{"diagram":4,"id":"b","label":"delete the sent row that names the person","shape":"square","name":null,"kind":null}
+{"diagram":4,"id":"FriendRequestSent","label":"FriendRequestSent","shape":"cylinder","name":null,"kind":null}
+{"diagram":4,"id":"FriendRequest","label":"FriendRequest","shape":"cylinder","name":null,"kind":null}
+{"diagram":4,"id":"profile","label":"profile: populated","shape":"square","name":null,"kind":null}
+{"diagram":5,"id":"a","label":"addressee taps aceitar on the inbox row","shape":"square","name":null,"kind":null}
+{"diagram":5,"id":"b","label":"update friend_request set accepted = true","shape":"square","name":null,"kind":null}
+{"diagram":5,"id":"FriendRequest","label":"FriendRequest","shape":"cylinder","name":null,"kind":null}
+{"diagram":5,"id":"Friendship","label":"Friendship","shape":"cylinder","name":null,"kind":null}
+{"diagram":5,"id":"profile","label":"profile: friends","shape":"square","name":null,"kind":null}
+{"diagram":6,"id":"a","label":"addressee taps recusar","shape":"square","name":null,"kind":null}
+{"diagram":6,"id":"b","label":"delete the inbox row","shape":"square","name":null,"kind":null}
+{"diagram":6,"id":"FriendRequest","label":"FriendRequest","shape":"cylinder","name":null,"kind":null}
+{"diagram":6,"id":"FriendRequestSent","label":"FriendRequestSent","shape":"cylinder","name":null,"kind":null}
+{"diagram":6,"id":"profile","label":"profile: populated","shape":"square","name":null,"kind":null}
+{"diagram":7,"id":"a","label":"reader taps desfazer amizade","shape":"square","name":null,"kind":null}
+{"diagram":7,"id":"b","label":"delete the row my friendship probe drew: my half","shape":"square","name":null,"kind":null}
+{"diagram":7,"id":"Friendship","label":"Friendship","shape":"cylinder","name":null,"kind":null}
+{"diagram":7,"id":"profile","label":"profile: populated","shape":"square","name":null,"kind":null}
+{"diagram":8,"id":"a","label":"reader taps ser fã","shape":"square","name":null,"kind":null}
+{"diagram":8,"id":"b","label":"insert fan, fan_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":8,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":8,"id":"profile","label":"profile","shape":"square","name":null,"kind":null}
+{"diagram":9,"id":"a","label":"reader taps deixar de ser fã","shape":"square","name":null,"kind":null}
+{"diagram":9,"id":"b","label":"delete the row my fan probe drew","shape":"square","name":null,"kind":null}
+{"diagram":9,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":9,"id":"profile","label":"profile","shape":"square","name":null,"kind":null}
+{"diagram":10,"id":"a","label":"reader writes and taps enviar recado","shape":"square","name":null,"kind":null}
+{"diagram":10,"id":"b","label":"insert scrap: owner_id from the page, author_id from the JWT, body","shape":"square","name":null,"kind":null}
+{"diagram":10,"id":"Scrap","label":"Scrap","shape":"cylinder","name":null,"kind":null}
+{"diagram":10,"id":"scrapbook","label":"scrapbook: populated","shape":"square","name":null,"kind":null}
+{"diagram":10,"id":"r","label":"validation-error: the sentence beside the button, the text kept","shape":"square","name":null,"kind":null}
+{"diagram":11,"id":"a","label":"writer or page owner taps apagar…, then sim, apagar","shape":"square","name":null,"kind":null}
+{"diagram":11,"id":"b","label":"delete the enclosing scrap row; 011 admits writer or owner","shape":"square","name":null,"kind":null}
+{"diagram":11,"id":"Scrap","label":"Scrap","shape":"cylinder","name":null,"kind":null}
+{"diagram":11,"id":"scrapbook","label":"scrapbook","shape":"square","name":null,"kind":null}
+{"diagram":11,"id":"r","label":"the sentence beside the button; the row stays","shape":"square","name":null,"kind":null}
+{"diagram":12,"id":"a","label":"addressee taps aceitar on início","shape":"square","name":null,"kind":null}
+{"diagram":12,"id":"b","label":"update friend_request set accepted = true","shape":"square","name":null,"kind":null}
+{"diagram":12,"id":"FriendRequest","label":"FriendRequest","shape":"cylinder","name":null,"kind":null}
+{"diagram":12,"id":"Friendship","label":"Friendship","shape":"cylinder","name":null,"kind":null}
+{"diagram":12,"id":"home","label":"home: populated","shape":"square","name":null,"kind":null}
+{"diagram":13,"id":"a","label":"addressee taps recusar on início","shape":"square","name":null,"kind":null}
+{"diagram":13,"id":"b","label":"delete the inbox row","shape":"square","name":null,"kind":null}
+{"diagram":13,"id":"FriendRequest","label":"FriendRequest","shape":"cylinder","name":null,"kind":null}
+{"diagram":13,"id":"FriendRequestSent","label":"FriendRequestSent","shape":"cylinder","name":null,"kind":null}
+{"diagram":13,"id":"home","label":"home","shape":"square","name":null,"kind":null}
+{"diagram":14,"id":"a","label":"reader types and taps buscar","shape":"square","name":null,"kind":null}
+{"diagram":14,"id":"b","label":"upsert the tab search row, q = what was typed","shape":"square","name":null,"kind":null}
+{"diagram":14,"id":"CommunitySearch","label":"CommunitySearch","shape":"cylinder","name":null,"kind":null}
+{"diagram":14,"id":"communities","label":"communities: searching","shape":"square","name":null,"kind":null}
+{"diagram":15,"id":"a","label":"reader fills name, category, description and taps criar","shape":"square","name":null,"kind":null}
+{"diagram":15,"id":"b","label":"insert community, owner_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":15,"id":"Community","label":"Community","shape":"cylinder","name":null,"kind":null}
+{"diagram":15,"id":"communities","label":"communities: populated","shape":"square","name":null,"kind":null}
+{"diagram":15,"id":"r","label":"validation-error: the sentence beside the button, the text kept","shape":"square","name":null,"kind":null}
+{"diagram":16,"id":"a","label":"reader taps entrar na comunidade","shape":"square","name":null,"kind":null}
+{"diagram":16,"id":"b","label":"insert membership: community_id from the page, user_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":16,"id":"Membership","label":"Membership","shape":"cylinder","name":null,"kind":null}
+{"diagram":16,"id":"community","label":"community: member","shape":"square","name":null,"kind":null}
+{"diagram":16,"id":"r","label":"the sentence under the arm","shape":"square","name":null,"kind":null}
+{"diagram":17,"id":"a","label":"member taps sair da comunidade","shape":"square","name":null,"kind":null}
+{"diagram":17,"id":"b","label":"delete the row my membership probe drew","shape":"square","name":null,"kind":null}
+{"diagram":17,"id":"Membership","label":"Membership","shape":"cylinder","name":null,"kind":null}
+{"diagram":17,"id":"community","label":"community: populated","shape":"square","name":null,"kind":null}
+{"diagram":18,"id":"a","label":"member writes a title and a message and taps publicar tópico","shape":"square","name":null,"kind":null}
+{"diagram":18,"id":"b","label":"insert topic: community_id from the page, author_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":18,"id":"Topic","label":"Topic","shape":"cylinder","name":null,"kind":null}
+{"diagram":18,"id":"Membership","label":"Membership","shape":"cylinder","name":null,"kind":null}
+{"diagram":18,"id":"community","label":"community: member","shape":"square","name":null,"kind":null}
+{"diagram":18,"id":"r","label":"validation-error: the sentence beside the button, the text kept","shape":"square","name":null,"kind":null}
+{"diagram":19,"id":"a","label":"member writes and taps responder","shape":"square","name":null,"kind":null}
+{"diagram":19,"id":"b","label":"insert post: topic_id from the page, author_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":19,"id":"Post","label":"Post","shape":"cylinder","name":null,"kind":null}
+{"diagram":19,"id":"Membership","label":"Membership","shape":"cylinder","name":null,"kind":null}
+{"diagram":19,"id":"topic","label":"topic: member","shape":"square","name":null,"kind":null}
+{"diagram":19,"id":"r","label":"validation-error: the sentence under the box, the text kept","shape":"square","name":null,"kind":null}
+{"diagram":20,"id":"a","label":"writer taps apagar…, then sim, apagar","shape":"square","name":null,"kind":null}
+{"diagram":20,"id":"b","label":"delete the enclosing post row; 011 admits the writer","shape":"square","name":null,"kind":null}
+{"diagram":20,"id":"Post","label":"Post","shape":"cylinder","name":null,"kind":null}
+{"diagram":20,"id":"topic","label":"topic","shape":"square","name":null,"kind":null}
+{"diagram":20,"id":"r","label":"the sentence beside the button; the row stays","shape":"square","name":null,"kind":null}
+{"diagram":21,"id":"a","label":"opener taps apagar tópico…, then sim, apagar o tópico","shape":"square","name":null,"kind":null}
+{"diagram":21,"id":"b","label":"delete the topic's own row; 022 admits the opener","shape":"square","name":null,"kind":null}
+{"diagram":21,"id":"Topic","label":"Topic","shape":"cylinder","name":null,"kind":null}
+{"diagram":21,"id":"Post","label":"Post","shape":"cylinder","name":null,"kind":null}
+{"diagram":21,"id":"topic","label":"topic","shape":"square","name":null,"kind":null}
+{"diagram":21,"id":"r","label":"the sentence beside the button; the thread stays","shape":"square","name":null,"kind":null}
+{"diagram":22,"id":"a","label":"reader taps ser fã under a tile","shape":"square","name":null,"kind":null}
+{"diagram":22,"id":"b","label":"insert fan: idol_id the tile's person, fan_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":22,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":22,"id":"home","label":"home","shape":"square","name":null,"kind":null}
+{"diagram":22,"id":"r","label":"the tile's own line: já é fã","shape":"square","name":null,"kind":null}
+{"diagram":23,"id":"a","label":"reader taps ser fã under a tile","shape":"square","name":null,"kind":null}
+{"diagram":23,"id":"b","label":"insert fan: idol_id the tile's person, fan_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":23,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":23,"id":"search","label":"search","shape":"square","name":null,"kind":null}
+{"diagram":23,"id":"r","label":"the tile's own line: já é fã","shape":"square","name":null,"kind":null}
+{"diagram":24,"id":"a","label":"reader taps ser fã under a tile","shape":"square","name":null,"kind":null}
+{"diagram":24,"id":"b","label":"insert fan: idol_id the tile's friend, fan_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":24,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":24,"id":"friends","label":"friends","shape":"square","name":null,"kind":null}
+{"diagram":24,"id":"r","label":"the tile's own line: já é fã","shape":"square","name":null,"kind":null}
+{"diagram":25,"id":"a","label":"reader taps ser fã under a tile","shape":"square","name":null,"kind":null}
+{"diagram":25,"id":"b","label":"insert fan: idol_id the tile's fan, fan_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":25,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":25,"id":"fans","label":"fans","shape":"square","name":null,"kind":null}
+{"diagram":25,"id":"r","label":"the tile's own line: já é fã","shape":"square","name":null,"kind":null}
+{"diagram":26,"id":"a","label":"reader taps ser fã under a tile","shape":"square","name":null,"kind":null}
+{"diagram":26,"id":"b","label":"insert fan: idol_id the tile's member, fan_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":26,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":26,"id":"community","label":"community","shape":"square","name":null,"kind":null}
+{"diagram":26,"id":"r","label":"the tile's own line, while the screen holds the state","shape":"square","name":null,"kind":null}
+{"diagram":27,"id":"a","label":"reader taps ser fã under a tile","shape":"square","name":null,"kind":null}
+{"diagram":27,"id":"b","label":"insert fan: idol_id the tile's member, fan_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":27,"id":"Fan","label":"Fan","shape":"cylinder","name":null,"kind":null}
+{"diagram":27,"id":"members","label":"members","shape":"square","name":null,"kind":null}
+{"diagram":27,"id":"r","label":"the tile's own line, while the screen holds the state","shape":"square","name":null,"kind":null}
+{"diagram":28,"id":"a","label":"friend picks three levels and taps avaliar","shape":"square","name":null,"kind":null}
+{"diagram":28,"id":"b","label":"insert karma: rated_id the friendship row's friend, rater_id from the JWT, levels as numbers","shape":"square","name":null,"kind":null}
+{"diagram":28,"id":"Karma","label":"Karma","shape":"cylinder","name":null,"kind":null}
+{"diagram":28,"id":"S","label":"KarmaSmiley","shape":"cylinder","name":null,"kind":null}
+{"diagram":28,"id":"profile","label":"profile","shape":"square","name":null,"kind":null}
+{"diagram":28,"id":"Friendship","label":"Friendship","shape":"cylinder","name":null,"kind":null}
+{"diagram":28,"id":"r","label":"the sentence beside the button","shape":"square","name":null,"kind":null}
+{"diagram":29,"id":"a","label":"friend changes a level and taps avaliar","shape":"square","name":null,"kind":null}
+{"diagram":29,"id":"b","label":"update my own karma row: the three levels; 023 lets the rater","shape":"square","name":null,"kind":null}
+{"diagram":29,"id":"Karma","label":"Karma","shape":"cylinder","name":null,"kind":null}
+{"diagram":29,"id":"S","label":"KarmaSmiley","shape":"cylinder","name":null,"kind":null}
+{"diagram":29,"id":"profile","label":"profile","shape":"square","name":null,"kind":null}
+{"diagram":29,"id":"r","label":"the sentence beside the button; the row stays","shape":"square","name":null,"kind":null}
+{"diagram":30,"id":"a","label":"friend taps retirar avaliação","shape":"square","name":null,"kind":null}
+{"diagram":30,"id":"b","label":"delete my own karma row for this friend; 011 lets the rater","shape":"square","name":null,"kind":null}
+{"diagram":30,"id":"Karma","label":"Karma","shape":"cylinder","name":null,"kind":null}
+{"diagram":30,"id":"S","label":"KarmaSmiley","shape":"cylinder","name":null,"kind":null}
+{"diagram":30,"id":"profile","label":"profile","shape":"square","name":null,"kind":null}
+{"diagram":31,"id":"a","label":"friend writes and taps enviar depoimento","shape":"square","name":null,"kind":null}
+{"diagram":31,"id":"b","label":"insert testimonial_draft: subject_id from the page, author_id from the JWT","shape":"square","name":null,"kind":null}
+{"diagram":31,"id":"D","label":"TestimonialDraft","shape":"cylinder","name":null,"kind":null}
+{"diagram":31,"id":"Friendship","label":"Friendship","shape":"cylinder","name":null,"kind":null}
+{"diagram":31,"id":"P","label":"TestimonialPending","shape":"cylinder","name":null,"kind":null}
+{"diagram":31,"id":"page","label":"testimonials: awaiting","shape":"square","name":null,"kind":null}
+{"diagram":31,"id":"own","label":"testimonials: own-page","shape":"square","name":null,"kind":null}
+{"diagram":31,"id":"r","label":"validation-error: the sentence beside the pill, the text kept","shape":"square","name":null,"kind":null}
+{"diagram":32,"id":"a","label":"writer taps retirar…, then sim, retirar","shape":"square","name":null,"kind":null}
+{"diagram":32,"id":"b","label":"delete the enclosing draft row","shape":"square","name":null,"kind":null}
+{"diagram":32,"id":"D","label":"TestimonialDraft","shape":"cylinder","name":null,"kind":null}
+{"diagram":32,"id":"P","label":"TestimonialPending","shape":"cylinder","name":null,"kind":null}
+{"diagram":32,"id":"page","label":"testimonials: friend","shape":"square","name":null,"kind":null}
+{"diagram":32,"id":"own","label":"testimonials: own-page","shape":"square","name":null,"kind":null}
+{"diagram":33,"id":"a","label":"subject taps aprovar","shape":"square","name":null,"kind":null}
+{"diagram":33,"id":"b","label":"update approved = true on the enclosing pending row","shape":"square","name":null,"kind":null}
+{"diagram":33,"id":"P","label":"TestimonialPending","shape":"cylinder","name":null,"kind":null}
+{"diagram":33,"id":"T","label":"Testimonial","shape":"cylinder","name":null,"kind":null}
+{"diagram":33,"id":"page","label":"testimonials · profile teaser","shape":"square","name":null,"kind":null}
+{"diagram":33,"id":"r","label":"the sentence beside the button; the row stays","shape":"square","name":null,"kind":null}
+{"diagram":34,"id":"a","label":"subject taps recusar…, then sim, recusar","shape":"square","name":null,"kind":null}
+{"diagram":34,"id":"b","label":"delete the enclosing pending row","shape":"square","name":null,"kind":null}
+{"diagram":34,"id":"P","label":"TestimonialPending","shape":"cylinder","name":null,"kind":null}
+{"diagram":34,"id":"D","label":"TestimonialDraft","shape":"cylinder","name":null,"kind":null}
+{"diagram":34,"id":"own","label":"testimonials: own-page","shape":"square","name":null,"kind":null}
+{"diagram":34,"id":"page","label":"testimonials: friend","shape":"square","name":null,"kind":null}
+{"diagram":35,"id":"a","label":"writer or subject taps apagar…, then sim, apagar","shape":"square","name":null,"kind":null}
+{"diagram":35,"id":"b","label":"delete the enclosing approved row; 011 admits writer or subject","shape":"square","name":null,"kind":null}
+{"diagram":35,"id":"T","label":"Testimonial","shape":"cylinder","name":null,"kind":null}
+{"diagram":35,"id":"page","label":"testimonials · profile teaser","shape":"square","name":null,"kind":null}
+{"diagram":35,"id":"r","label":"the sentence beside the button; the row stays","shape":"square","name":null,"kind":null}
+{"diagram":36,"id":"a","label":"I change a field and tap salvar","shape":"square","name":null,"kind":null}
+{"diagram":36,"id":"b","label":"update my own app_user row: the granted columns","shape":"square","name":null,"kind":null}
+{"diagram":36,"id":"U","label":"AppUser","shape":"cylinder","name":null,"kind":null}
+{"diagram":36,"id":"page","label":"edit · profile · strip","shape":"square","name":null,"kind":null}
+{"diagram":36,"id":"r","label":"validation-error: the sentence beside salvar, the field marked, the text kept","shape":"square","name":null,"kind":null}
+{"diagram":37,"id":"a","label":"the owner changes the description or the photo link and taps salvar","shape":"square","name":null,"kind":null}
+{"diagram":37,"id":"b","label":"update the community's own row; 011 admits the owner","shape":"square","name":null,"kind":null}
+{"diagram":37,"id":"C","label":"Community","shape":"cylinder","name":null,"kind":null}
+{"diagram":37,"id":"page","label":"community: owner","shape":"square","name":null,"kind":null}
+{"diagram":37,"id":"r","label":"validation-error: the sentence beside salvar","shape":"square","name":null,"kind":null}
+{"diagram":38,"id":"a","label":"reader types and taps buscar","shape":"square","name":null,"kind":null}
+{"diagram":38,"id":"b","label":"upsert the tab row: q","shape":"square","name":null,"kind":null}
+{"diagram":38,"id":"S","label":"Search","shape":"cylinder","name":null,"kind":null}
+{"diagram":38,"id":"page","label":"search: searching","shape":"square","name":null,"kind":null}
+{"diagram":38,"id":"blank","label":"search: populated","shape":"square","name":null,"kind":null}

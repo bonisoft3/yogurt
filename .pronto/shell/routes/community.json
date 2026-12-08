@@ -1,0 +1,35 @@
+{
+  "keep": 2,
+  "path": "/comunidade/:id",
+  "paths": {
+    "pt-BR": "/comunidade/:id",
+    "en": "/community/:id"
+  },
+  "screen": "community",
+  "nav": {
+    "label": "comunidade"
+  },
+  "files": {
+    "adapters": [
+      "shell/handlers/editing-text.js"
+    ],
+    "handlers": [],
+    "shared": [
+      "shell/shared/chrome.css",
+      "shell/shared/yogurt.css"
+    ],
+    "html": "shell/screens/community.html",
+    "css": "shell/screens/community.css"
+  },
+  "slug": "slug_community",
+  "ssr": "spa",
+  "states": [
+    "loading",
+    "populated",
+    "member",
+    "owner",
+    "validation-error",
+    "empty",
+    "populated-dark"
+  ]
+}

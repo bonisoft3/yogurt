@@ -1,0 +1,14 @@
+{"id":"home","route":"/"}
+{"id":"profile","route":"/perfil/:handle"}
+{"id":"scrapbook","route":"/recados/:handle"}
+{"id":"friends","route":"/amigos/:handle"}
+{"id":"fans","route":"/fas/:handle"}
+{"id":"credits","route":"/creditos"}
+{"id":"news","route":"/novidades"}
+{"id":"communities","route":"/comunidades"}
+{"id":"community","route":"/comunidade/:id"}
+{"id":"topic","route":"/comunidade/:community/topico/:id"}
+{"id":"testimonials","route":"/depoimentos/:handle"}
+{"id":"edit","route":"/editar-perfil"}
+{"id":"members","route":"/membros/:id"}
+{"id":"search","route":"/buscar"}
