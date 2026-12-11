@@ -6,6 +6,7 @@
     "en": "/testimonials/:handle"
   },
   "screen": "testimonials",
+  "offlineReads": "online",
   "nav": {
     "label": "depoimentos"
   },

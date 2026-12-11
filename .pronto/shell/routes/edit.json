@@ -5,6 +5,7 @@
     "en": "/edit-profile"
   },
   "screen": "edit",
+  "offlineReads": "online",
   "nav": {
     "label": "editar perfil",
     "strip": false

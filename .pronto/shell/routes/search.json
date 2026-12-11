@@ -5,6 +5,7 @@
     "en": "/search"
   },
   "screen": "search",
+  "offlineReads": "online",
   "nav": {
     "key": "nav_search",
     "label": "buscar"

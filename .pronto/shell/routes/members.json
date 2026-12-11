@@ -5,6 +5,7 @@
     "en": "/members/:id"
   },
   "screen": "members",
+  "offlineReads": "online",
   "nav": {
     "label": "membros"
   },

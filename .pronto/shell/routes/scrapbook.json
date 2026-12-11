@@ -5,6 +5,7 @@
     "en": "/scraps/:handle"
   },
   "screen": "scrapbook",
+  "offlineReads": "online",
   "nav": {
     "label": "recados"
   },

@@ -5,6 +5,7 @@
     "en": "/friends/:handle"
   },
   "screen": "friends",
+  "offlineReads": "online",
   "nav": {
     "label": "amigos"
   },

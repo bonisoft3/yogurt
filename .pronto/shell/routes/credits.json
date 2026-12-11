@@ -5,6 +5,7 @@
     "en": "/credits"
   },
   "screen": "credits",
+  "offlineReads": "local",
   "nav": {
     "label": "créditos",
     "strip": false

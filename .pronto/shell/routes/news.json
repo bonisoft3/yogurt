@@ -5,6 +5,7 @@
     "en": "/news"
   },
   "screen": "news",
+  "offlineReads": "online",
   "nav": {
     "label": "novidades",
     "strip": false

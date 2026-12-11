@@ -6,6 +6,7 @@
     "en": "/community/:community/topico/:id"
   },
   "screen": "topic",
+  "offlineReads": "online",
   "nav": {
     "label": "tópico"
   },

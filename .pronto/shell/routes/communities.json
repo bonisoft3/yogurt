@@ -5,6 +5,7 @@
     "en": "/communities"
   },
   "screen": "communities",
+  "offlineReads": "online",
   "nav": {
     "key": "nav_communities",
     "label": "comunidades"

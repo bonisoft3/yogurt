@@ -5,6 +5,7 @@
     "en": "/fans/:handle"
   },
   "screen": "fans",
+  "offlineReads": "online",
   "nav": {
     "label": "fãs",
     "strip": false

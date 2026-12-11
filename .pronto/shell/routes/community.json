@@ -6,6 +6,7 @@
     "en": "/community/:id"
   },
   "screen": "community",
+  "offlineReads": "online",
   "nav": {
     "label": "comunidade"
   },
