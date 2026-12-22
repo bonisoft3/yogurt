@@ -1523,10 +1523,16 @@ out:      pronto.#emit & {"code": code, "cluster": cluster, "terminal": terminal
 
 // The ledger's clauses a photograph cannot judge, over screens mounted on
 // posed rows (ir decision-driver).
+_screensBattery: pronto.#MachineBattery
+loop: surface: sayYaml: say: setup: rulemap: "screens-battery": {
+	priority: 3
+	cmds: [{do: "\(_screensBattery.rule); deno cache \(_screensBattery.flags) tests/screens.test.ts"}]
+}
+
 loop: surface: checks: "screens": {
 	verb: "test"
 	cmds: [
-		"\(pronto.#Harness.rule); deno test \(pronto.#Harness.flags) --no-check --allow-env --allow-read tests/screens.test.ts",
+		"\(_screensBattery.rule); \(pronto.#DenoGate) test test \(_screensBattery.flags) --no-check tests/screens.test.ts",
 	]
 	note: "the caps of three, twelve, twenty and twenty-four, the plural counts, the tap-to-set karma rows and the saved stamp, over posed rows"
 }
@@ -1542,9 +1548,11 @@ loop: surface: checks: "catalogues": {
 // The clauses no walk reaches, through the cluster with several guest
 // sessions, against the runner's own stack (ir decision-driver).
 build: checks: "ledger": {
+	srcs:     ["tests/ledger.ts"]
 	priority: 1
+	seeded:   false
 	cmds: [
-		"\(pronto.#Harness.check); deno test \(pronto.#Harness.flags) --allow-env --allow-read --allow-net --unsafely-ignore-certificate-errors=caddy tests/ledger.ts",
+		"\(pronto.#ScreenBattery.check); deno test \(pronto.#ScreenBattery.flags) --allow-env --allow-read --allow-net --unsafely-ignore-certificate-errors=caddy tests/ledger.ts",
 	]
 	note: "forged writes refused or filtered, an outsider's reply, a replied topic's delete and its race with the reply, the friend rule on testimonials and ratings, the three-rater mean and its drop on an unfriend, the creator's membership, the edit form's refusals"
 }

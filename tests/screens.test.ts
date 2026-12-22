@@ -6,6 +6,7 @@
 // be mounted here: the harness's select grammar refuses an embed hinted by its
 // foreign key column (the feed's actor, the fan probe's idol), so their caps
 // are read off the markup and their rows are exercised by tests/ledger.ts.
+import { appSuite } from "@bonisoft3/mecha/packages/machine-test/battery-deno.ts";
 import { assert, mountApp, type Row, textOf, writes } from "@bonisoft3/omnishell/test/screen-harness.ts";
 import { parseHTML } from "npm:linkedom@0.18.4";
 
@@ -62,7 +63,10 @@ const world = (over: Record<string, Row[]> = {}): Record<string, Row[]> => ({
 });
 const mount = (screen: string, tables: Record<string, Row[]>, params: Record<string, string> = {}) =>
   mountApp({ appDir: APP, screen, seed: SEED, epoch: EPOCH, params, tables, cluster: { me: ME } });
-const test = (name: string, fn: () => Promise<void>) => Deno.test({ name, sanitizeOps: false, sanitizeResources: false, fn });
+const suite = appSuite("yogurt", APP);
+const screens = suite({ id: "screens", host: "omnishell-dom" });
+const test = (name: string, fn: () => Promise<void>) =>
+  screens({ name, sanitizeOps: false, sanitizeResources: false, fn });
 const shell = async (screen: string) => parseHTML(await Deno.readTextFile(new URL(`../shell/screens/${screen}.html`, import.meta.url))).document;
 /** Every match in the document and inside every <template>, however deep: a
  * region's rows live in templates a plain query does not enter. */

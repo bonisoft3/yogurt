@@ -24,6 +24,21 @@ CREATE TABLE IF NOT EXISTS app_user (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "id" uuid PRIMARY KEY; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''handle'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "handle" text NOT NULL UNIQUE CHECK (char_length(handle) > 0); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''display_name'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "display_name" text CHECK (char_length(display_name) <= 60); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''photo_url'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "photo_url" text CHECK (photo_url ~ ''^(https://|/pictures/[0-9a-f]{64}\.(jpg|png|webp)$)'' AND char_length(photo_url) <= 2048); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''about'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "about" text CHECK (char_length(about) <= 1000); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''relationship'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "relationship" text DEFAULT ''rel_unsaid'' NOT NULL CHECK (relationship IN (''rel_unsaid'', ''rel_single'', ''rel_dating'', ''rel_married'', ''rel_open'', ''rel_complicated'')); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''city'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "city" text CHECK (char_length(city) <= 80); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''country'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "country" text CHECK (char_length(country) <= 60); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''birthday'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "birthday" date CONSTRAINT "app_user_birthday_type" CHECK ("birthday" IS NULL OR public.portable_date_valid("birthday") IS TRUE); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''passions'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "passions" text CHECK (char_length(passions) <= 300); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''music'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "music" text CHECK (char_length(music) <= 300); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''movies'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "movies" text CHECK (char_length(movies) <= 300); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''books'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "books" text CHECK (char_length(books) <= 300); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''app_user''::regclass AND attname = ''search_text'' AND NOT attisdropped) THEN ALTER TABLE app_user ADD COLUMN "search_text" text GENERATED ALWAYS AS (coalesce(display_name, '''') || '' '' || handle) STORED; END IF;
 ALTER TABLE app_user ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -34,6 +49,8 @@ CREATE TABLE IF NOT EXISTS me (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''user:'' || "id") STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''me''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE me ADD COLUMN "id" uuid PRIMARY KEY REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''me''::regclass AND attname = ''handle'' AND NOT attisdropped) THEN ALTER TABLE me ADD COLUMN "handle" text NOT NULL CHECK (char_length(handle) > 0); END IF;
 ALTER TABLE me ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -47,6 +64,10 @@ CREATE TABLE IF NOT EXISTS friend_request_sent (
   "scope_id" TEXT GENERATED ALWAYS AS (''user:'' || "from_id") STORED NOT NULL,
   CHECK (from_id <> to_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request_sent''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE friend_request_sent ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request_sent''::regclass AND attname = ''from_id'' AND NOT attisdropped) THEN ALTER TABLE friend_request_sent ADD COLUMN "from_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request_sent''::regclass AND attname = ''to_id'' AND NOT attisdropped) THEN ALTER TABLE friend_request_sent ADD COLUMN "to_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request_sent''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE friend_request_sent ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE friend_request_sent ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -61,6 +82,11 @@ CREATE TABLE IF NOT EXISTS friend_request (
   "scope_id" TEXT GENERATED ALWAYS AS (''user:'' || "to_id") STORED NOT NULL,
   CHECK (from_id <> to_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE friend_request ADD COLUMN "id" uuid PRIMARY KEY; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request''::regclass AND attname = ''from_id'' AND NOT attisdropped) THEN ALTER TABLE friend_request ADD COLUMN "from_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request''::regclass AND attname = ''to_id'' AND NOT attisdropped) THEN ALTER TABLE friend_request ADD COLUMN "to_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request''::regclass AND attname = ''accepted'' AND NOT attisdropped) THEN ALTER TABLE friend_request ADD COLUMN "accepted" boolean DEFAULT false NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friend_request''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE friend_request ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE friend_request ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -74,6 +100,10 @@ CREATE TABLE IF NOT EXISTS friendship (
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL,
   CHECK (user_id <> friend_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friendship''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE friendship ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friendship''::regclass AND attname = ''user_id'' AND NOT attisdropped) THEN ALTER TABLE friendship ADD COLUMN "user_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friendship''::regclass AND attname = ''friend_id'' AND NOT attisdropped) THEN ALTER TABLE friendship ADD COLUMN "friend_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''friendship''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE friendship ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE friendship ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -87,6 +117,11 @@ CREATE TABLE IF NOT EXISTS scrap (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''scrap''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE scrap ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''scrap''::regclass AND attname = ''owner_id'' AND NOT attisdropped) THEN ALTER TABLE scrap ADD COLUMN "owner_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''scrap''::regclass AND attname = ''author_id'' AND NOT attisdropped) THEN ALTER TABLE scrap ADD COLUMN "author_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''scrap''::regclass AND attname = ''body'' AND NOT attisdropped) THEN ALTER TABLE scrap ADD COLUMN "body" text NOT NULL CHECK (char_length(regexp_replace(body, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(body) <= 1000); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''scrap''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE scrap ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE scrap ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -101,6 +136,11 @@ CREATE TABLE IF NOT EXISTS testimonial_draft (
   "scope_id" TEXT GENERATED ALWAYS AS (''user:'' || "author_id") STORED NOT NULL,
   CHECK (subject_id <> author_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_draft''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE testimonial_draft ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_draft''::regclass AND attname = ''subject_id'' AND NOT attisdropped) THEN ALTER TABLE testimonial_draft ADD COLUMN "subject_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_draft''::regclass AND attname = ''author_id'' AND NOT attisdropped) THEN ALTER TABLE testimonial_draft ADD COLUMN "author_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_draft''::regclass AND attname = ''body'' AND NOT attisdropped) THEN ALTER TABLE testimonial_draft ADD COLUMN "body" text NOT NULL CHECK (char_length(regexp_replace(body, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(body) <= 1500); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_draft''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE testimonial_draft ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE testimonial_draft ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -116,6 +156,12 @@ CREATE TABLE IF NOT EXISTS testimonial_pending (
   "scope_id" TEXT GENERATED ALWAYS AS (''user:'' || "subject_id") STORED NOT NULL,
   CHECK (subject_id <> author_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_pending''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE testimonial_pending ADD COLUMN "id" uuid PRIMARY KEY; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_pending''::regclass AND attname = ''subject_id'' AND NOT attisdropped) THEN ALTER TABLE testimonial_pending ADD COLUMN "subject_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_pending''::regclass AND attname = ''author_id'' AND NOT attisdropped) THEN ALTER TABLE testimonial_pending ADD COLUMN "author_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_pending''::regclass AND attname = ''body'' AND NOT attisdropped) THEN ALTER TABLE testimonial_pending ADD COLUMN "body" text NOT NULL CHECK (char_length(regexp_replace(body, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(body) <= 1500); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_pending''::regclass AND attname = ''approved'' AND NOT attisdropped) THEN ALTER TABLE testimonial_pending ADD COLUMN "approved" boolean DEFAULT false NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial_pending''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE testimonial_pending ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE testimonial_pending ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -130,6 +176,11 @@ CREATE TABLE IF NOT EXISTS testimonial (
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL,
   CHECK (subject_id <> author_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE testimonial ADD COLUMN "id" uuid PRIMARY KEY; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial''::regclass AND attname = ''subject_id'' AND NOT attisdropped) THEN ALTER TABLE testimonial ADD COLUMN "subject_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial''::regclass AND attname = ''author_id'' AND NOT attisdropped) THEN ALTER TABLE testimonial ADD COLUMN "author_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial''::regclass AND attname = ''body'' AND NOT attisdropped) THEN ALTER TABLE testimonial ADD COLUMN "body" text NOT NULL CHECK (char_length(regexp_replace(body, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(body) <= 1500); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''testimonial''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE testimonial ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE testimonial ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -143,6 +194,10 @@ CREATE TABLE IF NOT EXISTS fan (
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL,
   CHECK (fan_id <> idol_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''fan''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE fan ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''fan''::regclass AND attname = ''fan_id'' AND NOT attisdropped) THEN ALTER TABLE fan ADD COLUMN "fan_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''fan''::regclass AND attname = ''idol_id'' AND NOT attisdropped) THEN ALTER TABLE fan ADD COLUMN "idol_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''fan''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE fan ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE fan ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -159,6 +214,13 @@ CREATE TABLE IF NOT EXISTS karma (
   "scope_id" TEXT GENERATED ALWAYS AS (''user:'' || "rater_id") STORED NOT NULL,
   CHECK (rater_id <> rated_id)
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE karma ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma''::regclass AND attname = ''rater_id'' AND NOT attisdropped) THEN ALTER TABLE karma ADD COLUMN "rater_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma''::regclass AND attname = ''rated_id'' AND NOT attisdropped) THEN ALTER TABLE karma ADD COLUMN "rated_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma''::regclass AND attname = ''trust'' AND NOT attisdropped) THEN ALTER TABLE karma ADD COLUMN "trust" integer NOT NULL CHECK (trust >= 0 AND trust <= 3); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma''::regclass AND attname = ''cool'' AND NOT attisdropped) THEN ALTER TABLE karma ADD COLUMN "cool" integer NOT NULL CHECK (cool >= 0 AND cool <= 3); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma''::regclass AND attname = ''sexy'' AND NOT attisdropped) THEN ALTER TABLE karma ADD COLUMN "sexy" integer NOT NULL CHECK (sexy >= 0 AND sexy <= 3); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE karma ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE karma ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -177,6 +239,16 @@ CREATE TABLE IF NOT EXISTS karma_smiley (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "id" uuid PRIMARY KEY; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''rated_id'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "rated_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''trust'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "trust" integer NOT NULL CHECK (trust >= 0 AND trust <= 3); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''cool'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "cool" integer NOT NULL CHECK (cool >= 0 AND cool <= 3); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''sexy'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "sexy" integer NOT NULL CHECK (sexy >= 0 AND sexy <= 3); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''raters'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "raters" integer NOT NULL CHECK (raters >= 3); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''updated_at'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "updated_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''trust_key'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "trust_key" text GENERATED ALWAYS AS (''trust_'' || trust::text) STORED; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''cool_key'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "cool_key" text GENERATED ALWAYS AS (''cool_'' || cool::text) STORED; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''karma_smiley''::regclass AND attname = ''sexy_key'' AND NOT attisdropped) THEN ALTER TABLE karma_smiley ADD COLUMN "sexy_key" text GENERATED ALWAYS AS (''sexy_'' || sexy::text) STORED; END IF;
 ALTER TABLE karma_smiley ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -192,6 +264,13 @@ CREATE TABLE IF NOT EXISTS community (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''community''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE community ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''community''::regclass AND attname = ''name'' AND NOT attisdropped) THEN ALTER TABLE community ADD COLUMN "name" text NOT NULL CHECK (char_length(regexp_replace(name, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(name) <= 80); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''community''::regclass AND attname = ''description'' AND NOT attisdropped) THEN ALTER TABLE community ADD COLUMN "description" text CHECK (char_length(description) <= 1000); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''community''::regclass AND attname = ''category'' AND NOT attisdropped) THEN ALTER TABLE community ADD COLUMN "category" text NOT NULL CHECK (category IN (''cat_humor'', ''cat_music'', ''cat_movies'', ''cat_food'', ''cat_tech'', ''cat_sports'', ''cat_travel'', ''cat_cities'', ''cat_school'', ''cat_other'')); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''community''::regclass AND attname = ''owner_id'' AND NOT attisdropped) THEN ALTER TABLE community ADD COLUMN "owner_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''community''::regclass AND attname = ''photo_url'' AND NOT attisdropped) THEN ALTER TABLE community ADD COLUMN "photo_url" text CHECK (photo_url ~ ''^(https://|/pictures/[0-9a-f]{64}\.(jpg|png|webp)$)'' AND char_length(photo_url) <= 2048); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''community''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE community ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE community ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -204,6 +283,10 @@ CREATE TABLE IF NOT EXISTS membership (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''membership''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE membership ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''membership''::regclass AND attname = ''community_id'' AND NOT attisdropped) THEN ALTER TABLE membership ADD COLUMN "community_id" uuid NOT NULL REFERENCES community(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''membership''::regclass AND attname = ''user_id'' AND NOT attisdropped) THEN ALTER TABLE membership ADD COLUMN "user_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''membership''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE membership ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE membership ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -221,6 +304,15 @@ CREATE TABLE IF NOT EXISTS feed (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''at'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "at" portable_timestamp NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''actor_id'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "actor_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''kind'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "kind" text NOT NULL CHECK (kind IN (''scrap'', ''testimonial'', ''membership'')); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''about_user_id'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "about_user_id" uuid REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''about_community_id'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "about_community_id" uuid REFERENCES community(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''excerpt'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "excerpt" text; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''source_id'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "source_id" uuid NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed''::regclass AND attname = ''kind_key'' AND NOT attisdropped) THEN ALTER TABLE feed ADD COLUMN "kind_key" text GENERATED ALWAYS AS (''feed_'' || kind) STORED; END IF;
 ALTER TABLE feed ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -239,6 +331,16 @@ CREATE TABLE IF NOT EXISTS feed_item (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''user:'' || "reader_id") STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''reader_id'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "reader_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''at'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "at" portable_timestamp NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''actor_id'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "actor_id" uuid NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''kind'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "kind" text NOT NULL CHECK (kind IN (''scrap'', ''testimonial'', ''membership'')); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''about_user_id'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "about_user_id" uuid REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''about_community_id'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "about_community_id" uuid REFERENCES community(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''excerpt'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "excerpt" text; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''source_id'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "source_id" uuid NOT NULL; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''feed_item''::regclass AND attname = ''kind_key'' AND NOT attisdropped) THEN ALTER TABLE feed_item ADD COLUMN "kind_key" text GENERATED ALWAYS AS (''feed_'' || kind) STORED; END IF;
 ALTER TABLE feed_item ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -253,6 +355,12 @@ CREATE TABLE IF NOT EXISTS topic (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''topic''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE topic ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''topic''::regclass AND attname = ''community_id'' AND NOT attisdropped) THEN ALTER TABLE topic ADD COLUMN "community_id" uuid NOT NULL REFERENCES community(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''topic''::regclass AND attname = ''author_id'' AND NOT attisdropped) THEN ALTER TABLE topic ADD COLUMN "author_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''topic''::regclass AND attname = ''title'' AND NOT attisdropped) THEN ALTER TABLE topic ADD COLUMN "title" text NOT NULL CHECK (char_length(regexp_replace(title, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(title) <= 120); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''topic''::regclass AND attname = ''body'' AND NOT attisdropped) THEN ALTER TABLE topic ADD COLUMN "body" text NOT NULL CHECK (char_length(regexp_replace(body, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(body) <= 4000); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''topic''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE topic ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE topic ENABLE ROW LEVEL SECURITY;
 END;';
 
@@ -266,6 +374,11 @@ CREATE TABLE IF NOT EXISTS post (
   "txid" BIGINT DEFAULT pg_current_xact_id()::text::bigint,
   "scope_id" TEXT GENERATED ALWAYS AS (''public:'') STORED NOT NULL
 );
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''post''::regclass AND attname = ''id'' AND NOT attisdropped) THEN ALTER TABLE post ADD COLUMN "id" uuid PRIMARY KEY DEFAULT gen_random_uuid(); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''post''::regclass AND attname = ''topic_id'' AND NOT attisdropped) THEN ALTER TABLE post ADD COLUMN "topic_id" uuid NOT NULL REFERENCES topic(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''post''::regclass AND attname = ''author_id'' AND NOT attisdropped) THEN ALTER TABLE post ADD COLUMN "author_id" uuid DEFAULT auth_uid() NOT NULL REFERENCES app_user(id) ON DELETE CASCADE; END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''post''::regclass AND attname = ''body'' AND NOT attisdropped) THEN ALTER TABLE post ADD COLUMN "body" text NOT NULL CHECK (char_length(regexp_replace(body, ''^[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\s\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$'', '''', ''g'')) > 0 AND char_length(body) <= 4000); END IF;
+IF NOT EXISTS (SELECT FROM pg_attribute WHERE attrelid = ''post''::regclass AND attname = ''created_at'' AND NOT attisdropped) THEN ALTER TABLE post ADD COLUMN "created_at" portable_timestamp DEFAULT now() NOT NULL; END IF;
 ALTER TABLE post ENABLE ROW LEVEL SECURITY;
 END;';
 

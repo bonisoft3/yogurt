@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "kind": "screen",
+      "name": "communities",
+      "path": ".pronto/shell/routes/communities.json"
+    },
+    {
+      "kind": "screen",
+      "name": "community",
+      "path": ".pronto/shell/routes/community.json"
+    },
+    {
+      "kind": "screen",
+      "name": "credits",
+      "path": ".pronto/shell/routes/credits.json"
+    },
+    {
+      "kind": "screen",
+      "name": "edit",
+      "path": ".pronto/shell/routes/edit.json"
+    },
+    {
+      "kind": "screen",
+      "name": "fans",
+      "path": ".pronto/shell/routes/fans.json"
+    },
+    {
+      "kind": "screen",
+      "name": "friends",
+      "path": ".pronto/shell/routes/friends.json"
+    },
+    {
+      "kind": "screen",
+      "name": "home",
+      "path": ".pronto/shell/routes/home.json"
+    },
+    {
+      "kind": "screen",
+      "name": "members",
+      "path": ".pronto/shell/routes/members.json"
+    },
+    {
+      "kind": "screen",
+      "name": "news",
+      "path": ".pronto/shell/routes/news.json"
+    },
+    {
+      "kind": "screen",
+      "name": "profile",
+      "path": ".pronto/shell/routes/profile.json"
+    },
+    {
+      "kind": "screen",
+      "name": "scrapbook",
+      "path": ".pronto/shell/routes/scrapbook.json"
+    },
+    {
+      "kind": "screen",
+      "name": "search",
+      "path": ".pronto/shell/routes/search.json"
+    },
+    {
+      "kind": "screen",
+      "name": "testimonials",
+      "path": ".pronto/shell/routes/testimonials.json"
+    },
+    {
+      "kind": "screen",
+      "name": "topic",
+      "path": ".pronto/shell/routes/topic.json"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "battery": [
+    "screens.test.ts"
+  ],
+  "hatches": {
+    "catalogues.test.ts": "Checks static translations and catalogue structure.",
+    "pictures.test.ts": "Verifies the shipped image files against their manifest and content hashes."
+  }
+}
